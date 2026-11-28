@@ -515,7 +515,7 @@
       { id: "a9", team: "제작팀", role: "품질·리듬 검수관", nickname: "루카리오QC", pokeId: 448, model: "pollinations-flux", collab: "밤티 방지 · 장면 전환·자막 싱크 검수 → 수익지원팀" },
       { id: "a10", team: "수익지원팀", role: "드라이브·성과 매니저", nickname: "잠만보성과", pokeId: 143, model: "openrouter-free", collab: "드라이브 백업 · 2차 승인 연계 · 발행 이력 관리" },
       { id: "a11", team: "수익지원팀", role: "인스타·스레드 발행매니저", nickname: "님피아발행", pokeId: 700, model: "edge-tts-free", collab: "2차 승인 완료 시 인스타 릴스 + 스레드 동시 발행" },
-      { id: "a12", team: "수익지원팀", role: "그로스·팔로워분석관", nickname: "블래키팔로워", pokeId: 197, model: "openrouter-free", collab: "조회수·관심도 분석 및 팔로워 증가 피드백 하달" }
+      { id: "a12", team: "수익지원팀", role: "그로스·팔로워분석관", nickname: "블래키팔로워", pokeId: 197, model: "openrouter-free", collab: "조회수·관심도 분석 및 팔로우 증가 피드백 하달" }
     ];
 
     const INITIAL_SKILLS = [
@@ -1103,6 +1103,22 @@
           }
         }
 
+        const cfgUrl = `https://api.github.com/repos/${state.ghRepo}/contents/config.json?ref=main`;
+        const cfgRes = await fetch(cfgUrl, { headers });
+        if (cfgRes.ok) {
+          const cfgJson = await cfgRes.json();
+          const remoteCfg = JSON.parse(decodeURIComponent(escape(atob(cfgJson.content.replace(/\n/g, "")))));
+          if (Array.isArray(remoteCfg.growth_feedback) && remoteCfg.growth_feedback.length > 0) {
+            state.growthFeedback = remoteCfg.growth_feedback;
+          }
+          if (Array.isArray(remoteCfg.revision_notes) && remoteCfg.revision_notes.length > 0) {
+            const latestNote = remoteCfg.revision_notes[remoteCfg.revision_notes.length - 1];
+            if (latestNote?.feedback && state.approvals[0] && !state.approvals[0].feedback) {
+              state.approvals[0].feedback = latestNote.feedback;
+            }
+          }
+        }
+
         const actRes = await fetch(`https://api.github.com/repos/${state.ghRepo}/actions/runs?per_page=10`, { headers });
         if (actRes.ok) {
           const runs = (await actRes.json()).workflow_runs || [];
@@ -1121,8 +1137,10 @@
         persist();
         renderQuota();
         renderGrowth();
+        renderApprovals();
+        renderOffice();
         document.getElementById("lastSyncLabel").textContent = `동기화: ${new Date().toLocaleTimeString("ko-KR")}`;
-        showToast("GitHub 현황 및 그로스 리포트 동기화 완료");
+        showToast("GitHub 현황·설정·그로스 리포트 동기화 완료");
       } catch (e) {
         document.getElementById("lastSyncLabel").textContent = "로컬 데이터 표시 중";
       }
