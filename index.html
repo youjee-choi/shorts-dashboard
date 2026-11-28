@@ -139,7 +139,7 @@
           </div>
           <div class="flex justify-between text-[11px] text-slate-500">
             <span id="geminiDetailText">0 / 1,500 RPD</span>
-            <span>폴백 체인 내장</span>
+            <span>Cloudflare 폴백</span>
           </div>
         </div>
       </div>
@@ -149,7 +149,7 @@
           <div class="flex items-center gap-2">
             <span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span>
             <span class="font-bold text-sm text-slate-900">20초 쇼츠 · 20~70대</span>
-            <span class="text-[11px] px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold">자동발행+그로스</span>
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold">Cloudflare FLUX+릴스</span>
           </div>
           <span class="text-[11px] text-slate-400">20s 타겟</span>
         </div>
@@ -181,7 +181,7 @@
           </div>
           <div class="flex items-center gap-2 text-xs text-slate-500 flex-wrap">
             <span id="activeSkillPill" class="px-2.5 py-1 rounded-full bg-violet-50 text-violet-700 font-semibold">활성 스킬: 0개</span>
-            <span id="revisionPill" class="px-2.5 py-1 rounded-full bg-amber-50 text-amber-700 font-semibold">반영 대기 피드백: 0건</span>
+            <span id="revisionPill" class="px-2.5 py-1 rounded-full bg-amber-50 text-amber-700 font-semibold">반영 피드백: 0건</span>
             <span id="lastSyncLabel" class="text-[11px] text-slate-400">동기화 대기</span>
           </div>
         </div>
@@ -204,7 +204,7 @@
 
       <div id="officeCommandView" class="hidden bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
         <div class="flex items-center justify-between">
-          <div class="font-bold text-sm text-slate-900">부서 간 20초 쇼츠 · 릴스/스레드 · 그로스 협업 파이프라인</div>
+          <div class="font-bold text-sm text-slate-900">부서 간 20초 쇼츠 · Cloudflare AI · 릴스/스레드 협업 파이프라인</div>
           <span class="text-xs text-slate-500">발행 후 조회수·관심도 분석 → 팔로우 성장 피드백 자동 순환</span>
         </div>
         <div id="collaborationSteps" class="grid grid-cols-1 md:grid-cols-6 gap-3"></div>
@@ -229,9 +229,9 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 class="font-bold text-base text-slate-900">부서별 직원 자리 추가 · 교체 · 협업 역할 설정</h2>
-          <p class="text-xs text-slate-500">수익지원팀에 님피아발행(릴스/스레드)과 블래키팔로워(조회수·팔로우 성장 분석)가 배치되어 있습니다.</p>
+          <p class="text-xs text-slate-500">Cloudflare Workers AI, Groq, Gemini, Pixabay, edge-tts 등 무료 툴을 직원별로 배정할 수 있습니다.</p>
         </div>
-        <button onclick="openAddDeskForTeam('수익지원팀')" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold flex items-center gap-1.5">
+        <button onclick="openAddDeskForTeam('제작팀')" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold flex items-center gap-1.5">
           <i data-lucide="user-plus" class="w-4 h-4"></i> 부서 직원 자리 추가
         </button>
       </div>
@@ -253,7 +253,7 @@
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
           <input id="skillNameInput" type="text" placeholder="스킬명 (예: 3초 도파민 후킹 + 20초 요약)" class="px-3 py-2 rounded-xl border border-slate-200 text-sm" />
-          <input id="skillPromptInput" type="text" placeholder="제작 지침 (예: 첫 문장에 숫자·반전 포함, 20초 분량 75자 내외, 단문 호흡)" class="px-3 py-2 rounded-xl border border-slate-200 text-sm md:col-span-2" />
+          <input id="skillPromptInput" type="text" placeholder="제작 지침 (예: 첫 문장에 숫자·반전 포함, 20초 분량 120자 내외, 구체적 팁)" class="px-3 py-2 rounded-xl border border-slate-200 text-sm md:col-span-2" />
         </div>
         <div class="flex justify-end">
           <button id="addSkillBtn" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">+ 스킬 추가</button>
@@ -362,7 +362,7 @@
       <div class="space-y-3 text-xs">
         <div>
           <label class="block text-slate-700 font-semibold mb-1">실행 코드 GitHub 저장소 (아이디/저장소이름)</label>
-          <input id="ghRepoField" type="text" placeholder="예: myname/my-shorts-bot" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+          <input id="ghRepoField" type="text" placeholder="예: youjee-choi/shorts-agency" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
           <p class="text-[11px] text-slate-500 mt-1">대시보드(shorts-dashboard)가 아니라 <b>파이썬 파일과 Actions가 들어있는 저장소</b>를 입력하세요.</p>
         </div>
         <div>
@@ -438,11 +438,11 @@
         </div>
         <div>
           <label class="block text-slate-600 mb-1">직책/역할</label>
-          <input id="newDeskRole" type="text" placeholder="예: 스레드 트렌드 큐레이터 / 팔로우 성장 코치" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+          <input id="newDeskRole" type="text" placeholder="예: AI 이미지 아트디렉터 / 팔로우 성장 코치" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
         <div>
           <label class="block text-slate-600 mb-1">닉네임</label>
-          <input id="newDeskNickname" type="text" placeholder="예: 에브이그로스" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+          <input id="newDeskNickname" type="text" placeholder="예: 플럭스아트" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
         <div>
           <label class="block text-slate-600 mb-1">포켓몬</label>
@@ -454,7 +454,7 @@
         </div>
         <div>
           <label class="block text-slate-600 mb-1">협업 업무 내용</label>
-          <input id="newDeskCollab" type="text" placeholder="예: 발행 후 조회수·반응 분석 및 팔로우 유도 피드백" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+          <input id="newDeskCollab" type="text" placeholder="예: Cloudflare Workers AI로 고화질 세로 배경 생성" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
       </div>
       <div class="flex justify-end gap-2">
@@ -479,10 +479,18 @@
     ];
 
     const FREE_TOOLS = [
-      "gemini-4-hydrogen", "gemini-3.5-flash-lite", "gemini-3.8-flash-tts",
-      "groq-llama-3.3-70b", "openrouter-free", "pixabay-video-api",
-      "pollinations-flux", "edge-tts-free", "ffmpeg-motion-studio",
-      "crawl4ai-scraper", "yt-dlp-trends"
+      "cloudflare-workers-ai",
+      "groq-llama-3.3-70b",
+      "gemini-4-hydrogen",
+      "gemini-3.5-flash-lite",
+      "gemini-3.8-flash-tts",
+      "openrouter-free",
+      "pixabay-video-api",
+      "pollinations-flux",
+      "edge-tts-free",
+      "ffmpeg-motion-studio",
+      "crawl4ai-scraper",
+      "yt-dlp-trends"
     ];
 
     const TEAMS = ["비서실", "리서치팀", "기획팀", "제작팀", "수익지원팀"];
@@ -500,17 +508,17 @@
       { id: "a3", team: "리서치팀", role: "실시간 이슈 수집관", nickname: "개굴탐정", pokeId: 658, model: "crawl4ai-scraper", collab: "20~70대 세대별 급상승 뉴스 요약 → 기획팀 전달" },
       { id: "a4", team: "기획팀", role: "20초 후킹 대본작가", nickname: "가디안작가", pokeId: 282, model: "groq-llama-3.3-70b", collab: "3초 훅 + 20초 압축 대본 작성 → 제작팀 전달" },
       { id: "a5", team: "기획팀", role: "스킬·성장 튜너", nickname: "에브이스킬", pokeId: 196, model: "gemini-3.5-flash-lite", collab: "활성 스킬·수정 의견·성장 피드백 대본 반영" },
-      { id: "a6", team: "제작팀", role: "비주얼 소스 큐레이터", nickname: "이브이비주얼", pokeId: 133, model: "pixabay-video-api", collab: "장면별 고화질 세로 영상/이미지 수급" },
-      { id: "a7", team: "제작팀", role: "성우·내레이션 디렉터", nickname: "푸린보이스", pokeId: 39, model: "edge-tts-free", collab: "20초 호흡 맞춤 한국어 음성 생성" },
-      { id: "a8", team: "제작팀", role: "수석 컷편집·자막감독", nickname: "리자몽감독", pokeId: 6, model: "ffmpeg-motion-studio", collab: "모션·색보정·가독성 자막 20초 렌더링" },
-      { id: "a9", team: "제작팀", role: "품질·리듬 검수관", nickname: "루카리오QC", pokeId: 448, model: "pollinations-flux", collab: "장면 전환·자막 싱크 검수 → 수익지원팀" },
+      { id: "a6", team: "제작팀", role: "비주얼 영상 큐레이터", nickname: "이브이비주얼", pokeId: 133, model: "pixabay-video-api", collab: "장면별 고화질 세로 영상 수급" },
+      { id: "a7", team: "제작팀", role: "성우·내레이션 디렉터", nickname: "푸린보이스", pokeId: 39, model: "edge-tts-free", collab: "자연스러운 속도(+20%) 한국어 음성 생성" },
+      { id: "a8", team: "제작팀", role: "수석 컷편집·자막감독", nickname: "리자몽감독", pokeId: 6, model: "ffmpeg-motion-studio", collab: "모션·색보정·단어 단위 자막 20초 렌더링" },
+      { id: "a9", team: "제작팀", role: "AI 배경·품질 검수관", nickname: "루카리오QC", pokeId: 448, model: "cloudflare-workers-ai", collab: "Cloudflare FLUX AI 이미지 생성 및 품질 검수 → 수익지원팀" },
       { id: "a10", team: "수익지원팀", role: "드라이브·성과 매니저", nickname: "잠만보성과", pokeId: 143, model: "openrouter-free", collab: "드라이브·텔레그램 영상 전송 · 2차 승인 연계" },
       { id: "a11", team: "수익지원팀", role: "인스타·스레드 발행매니저", nickname: "님피아발행", pokeId: 700, model: "edge-tts-free", collab: "2차 승인 완료 시 인스타 릴스 + 스레드 동시 발행" },
       { id: "a12", team: "수익지원팀", role: "그로스·팔로워분석관", nickname: "블래키팔로워", pokeId: 197, model: "openrouter-free", collab: "조회수·관심도 분석 및 팔로우 증가 피드백 하달" }
     ];
 
     const INITIAL_SKILLS = [
-      { id: "sk1", name: "20초 초압축 도파민 쇼츠", prompt: "전체 길이가 약 19~21초가 되도록 한국어 70~88자 내외(3~4문장)로 작성하고, 첫 2초 안에 숫자 또는 반전 훅을 배치하세요.", enabled: true },
+      { id: "sk1", name: "20초 초압축 도파민 쇼츠", prompt: "전체 길이가 약 19~21초가 되도록 한국어 115~140자 내외(4~5문장)로 작성하고, 첫 2초 안에 숫자 또는 반전 훅을 배치하세요.", enabled: true },
       { id: "sk2", name: "고조회 레퍼런스 벤치마크", prompt: "조회수 상위 쇼츠의 빠른 호흡, 직관적인 한 줄 결론, 마지막 재시청·팔로우 유도 한 문장을 적용하세요.", enabled: true },
       { id: "sk3", name: "시네마틱 자막·색보정 스타일", prompt: "배경 클립에 부드러운 줌/패닝과 살짝 어두운 색보정을 주고, 핵심 키워드가 돋보이는 굵은 자막을 넣으세요.", enabled: true }
     ];
@@ -654,8 +662,8 @@
 
       const steps = [
         { step: "1. 리서치팀 협업", desc: "20~70대 세대별 최신 이슈 및 인기 쇼츠 레퍼런스 수집" },
-        { step: "2. 기획팀 스킬·피드백", desc: "세대별 주제 선정 + 20초 압축 대본 작성" },
-        { step: "3. 제작팀 소스·성우", desc: "Pixabay/Pollinations + edge-tts 한국어 음성" },
+        { step: "2. 기획팀 스킬·피드백", desc: "세대별 주제 선정 + 20초 압축 대본 작성(Groq/Cloudflare)" },
+        { step: "3. 제작팀 소스·성우", desc: "Pixabay + Cloudflare FLUX AI 이미지 + edge-tts(+20%)" },
         { step: "4. 제작팀 20초 렌더링", desc: "FFmpeg 모션·색보정·자막 합성 및 텔레그램 영상 전송" },
         { step: "5. 릴스·스레드 발행", desc: "2차 승인 완료 시 인스타 릴스 + 스레드 동시 발행" },
         { step: "6. 그로스 피드백 루프", desc: "조회수·관심도 분석 후 팔로우 증대 전략 반영" }
@@ -950,6 +958,7 @@
       const researcher = state.agents.find(a => a.team === "리서치팀") || {};
       const editor = state.agents.find(a => a.role.includes("편집")) || {};
       const voice = state.agents.find(a => a.role.includes("성우")) || {};
+      const imgAgent = state.agents.find(a => a.model === "cloudflare-workers-ai" || a.model === "pollinations-flux") || {};
 
       const localRevs = state.approvals
         .filter(a => a.feedback && a.feedback.trim())
@@ -963,6 +972,7 @@
         target_duration_sec: 20,
         research_model: researcher.model || "yt-dlp-trends",
         planning_model: planner.model || "groq-llama-3.3-70b",
+        image_model: imgAgent.model || "cloudflare-workers-ai",
         voice_model: voice.model || "edge-tts-free",
         editor_model: editor.model || "ffmpeg-motion-studio",
         growth_feedback: state.growthFeedback,
@@ -1095,7 +1105,6 @@
           }
         }
 
-        // 실제 1차 브리핑 & 2차 영상 대기 목록 불러오기
         const prevFeedbackMap = {};
         state.approvals.forEach(a => { if (a.feedback) prevFeedbackMap[a.id] = a.feedback; });
         const syncedApprovals = [];
