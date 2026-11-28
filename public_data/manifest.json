@@ -1,4 +1,20 @@
 {
-  "updated_at_kst": "",
-  "items": []
+  "updated_at_kst": "2026-11-28 21:58:29",
+  "items": [
+    {
+      "job_id": "pkg_20261128_215754_0",
+      "title": "포스코 노사 임금교섭 타결",
+      "created_at_kst": "2026-11-28 21:58:29",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_215754_0/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_215754_0/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_215754_0/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_215754_0/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_215754_0/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_215754_0/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_215754_0/slide_07.jpg"
+      ],
+      "published": false
+    }
+  ]
 }
