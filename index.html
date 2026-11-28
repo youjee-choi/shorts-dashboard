@@ -3,1158 +3,442 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI 쇼츠 1인 기업 오피스 오케스트레이션 대시보드</title>
+  <title>AI 쇼츠 1인 기업 — 오피스형 오케스트레이션 대시보드</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --bg-dark: #0f172a;
-      --bg-panel: #1e293b;
-      --bg-card: #263349;
-      --bg-hover: #334155;
-      --border-color: #334155;
-      --text-main: #f8fafc;
-      --text-sub: #94a3b8;
-      --accent-blue: #38bdf8;
-      --accent-green: #4ade80;
-      --accent-yellow: #facc15;
-      --accent-red: #f87171;
-      --accent-purple: #c084fc;
-      --accent-orange: #fb923c;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    }
-
     body {
-      background-color: var(--bg-dark);
-      color: var(--text-main);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
+      font-family: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f4f6f9;
+      color: #1e293b;
     }
-
-    /* Header & Top Gauges */
-    header {
-      background: rgba(30, 41, 59, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-color);
-      padding: 14px 24px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .brand-logo {
-      width: 38px;
-      height: 38px;
-      background: linear-gradient(135deg, #38bdf8, #818cf8);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-      font-weight: bold;
-      box-shadow: 0 4px 12px rgba(56, 189, 248, 0.3);
-    }
-
-    .brand-title h1 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      letter-spacing: -0.3px;
-    }
-
-    .brand-title span {
-      font-size: 0.78rem;
-      color: var(--text-sub);
-    }
-
-    .top-gauges {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-      flex: 1;
-      justify-content: center;
-      max-width: 720px;
-    }
-
-    .gauge-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 10px;
-      padding: 8px 14px;
-      min-width: 190px;
-      flex: 1;
-    }
-
-    .gauge-header {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.78rem;
-      margin-bottom: 6px;
-      color: var(--text-sub);
-    }
-
-    .gauge-header strong {
-      color: var(--text-main);
-    }
-
-    .gauge-bar-bg {
-      height: 7px;
-      background: #0f172a;
-      border-radius: 99px;
-      overflow: hidden;
-    }
-
-    .gauge-bar-fill {
-      height: 100%;
-      border-radius: 99px;
-      transition: width 0.5s ease;
-    }
-
-    .header-actions {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-    }
-
-    /* Buttons */
-    .btn {
-      padding: 8px 14px;
-      border-radius: 8px;
-      border: 1px solid var(--border-color);
-      background: var(--bg-card);
-      color: var(--text-main);
-      font-size: 0.84rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.2s;
-    }
-
-    .btn:hover {
-      background: var(--bg-hover);
-      transform: translateY(-1px);
-    }
-
-    .btn-primary {
-      background: #0284c7;
-      border-color: #0ea5e9;
-      color: #fff;
-    }
-
-    .btn-primary:hover {
-      background: #0369a1;
-    }
-
-    .btn-success {
-      background: #15803d;
-      border-color: #22c55e;
-      color: #fff;
-    }
-
-    .btn-success:hover {
-      background: #166534;
-    }
-
-    .btn-warning {
-      background: #b45309;
-      border-color: #f59e0b;
-      color: #fff;
-    }
-
-    .btn-sm {
-      padding: 5px 10px;
-      font-size: 0.78rem;
-    }
-
-    /* Navigation Tabs */
-    nav.tabs {
-      background: var(--bg-panel);
-      padding: 0 24px;
-      display: flex;
-      gap: 6px;
-      border-bottom: 1px solid var(--border-color);
-      overflow-x: auto;
-    }
-
-    .tab-btn {
-      padding: 12px 16px;
-      background: transparent;
-      border: none;
-      border-bottom: 3px solid transparent;
-      color: var(--text-sub);
-      font-size: 0.9rem;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: all 0.2s;
-    }
-
-    .tab-btn:hover {
-      color: var(--text-main);
-    }
-
     .tab-btn.active {
-      color: var(--accent-blue);
-      border-bottom-color: var(--accent-blue);
+      background-color: #1e293b;
+      color: #ffffff;
     }
-
-    .badge-count {
-      background: var(--accent-red);
-      color: #0f172a;
-      font-size: 0.7rem;
-      font-weight: 800;
-      padding: 1px 6px;
-      border-radius: 99px;
-      margin-left: 4px;
+    .toast-enter {
+      animation: slideUp 0.25s ease-out forwards;
     }
-
-    /* Main Layout */
-    main {
-      flex: 1;
-      padding: 20px 24px;
-      max-width: 1500px;
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    .tab-content {
-      display: none;
-      animation: fadeIn 0.25s ease;
-    }
-
-    .tab-content.active {
-      display: block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(4px); }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(12px); }
       to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* Toolbar inside Office */
-    .view-toolbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 18px;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .mode-switch {
-      display: inline-flex;
-      background: var(--bg-panel);
-      padding: 4px;
-      border-radius: 10px;
-      border: 1px solid var(--border-color);
-    }
-
-    .mode-switch button {
-      padding: 6px 14px;
-      border: none;
-      border-radius: 7px;
-      background: transparent;
-      color: var(--text-sub);
-      font-size: 0.83rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .mode-switch button.active {
-      background: var(--accent-blue);
-      color: #0f172a;
-    }
-
-    /* 5 Teams Office Grid */
-    .office-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-
-    .team-room {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 14px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      position: relative;
-      transition: border-color 0.2s;
-    }
-
-    .team-room:hover {
-      border-color: var(--accent-blue);
-    }
-
-    .room-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px dashed var(--border-color);
-      padding-bottom: 10px;
-    }
-
-    .room-title {
-      font-weight: 700;
-      font-size: 0.98rem;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .room-status {
-      font-size: 0.72rem;
-      padding: 3px 8px;
-      border-radius: 99px;
-      font-weight: 700;
-    }
-
-    .status-working { background: rgba(74, 222, 128, 0.15); color: var(--accent-green); }
-    .status-idle { background: rgba(148, 163, 184, 0.15); color: var(--text-sub); }
-    .status-blocked { background: rgba(248, 113, 113, 0.15); color: var(--accent-red); }
-
-    .desk-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .desk-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 10px;
-      padding: 10px 12px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      transition: transform 0.2s, background 0.2s;
-    }
-
-    .desk-card:hover {
-      background: var(--bg-hover);
-      transform: translateX(3px);
-    }
-
-    .poke-avatar {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: rgba(15, 23, 42, 0.6);
-      border: 1px solid var(--border-color);
-      object-fit: contain;
-      padding: 2px;
-      flex-shrink: 0;
-    }
-
-    .desk-info {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .desk-name-row {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 3px;
-    }
-
-    .desk-name {
-      font-weight: 700;
-      font-size: 0.9rem;
-    }
-
-    .desk-role {
-      font-size: 0.74rem;
-      color: var(--accent-blue);
-      background: rgba(56, 189, 248, 0.12);
-      padding: 1px 6px;
-      border-radius: 4px;
-    }
-
-    .desk-model {
-      font-size: 0.76rem;
-      color: var(--text-sub);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .desk-task {
-      font-size: 0.78rem;
-      color: #e2e8f0;
-      margin-top: 4px;
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      display: inline-block;
-    }
-    .dot-green { background: var(--accent-green); box-shadow: 0 0 6px var(--accent-green); }
-    .dot-yellow { background: var(--accent-yellow); }
-    .dot-red { background: var(--accent-red); box-shadow: 0 0 6px var(--accent-red); }
-
-    /* Command View (지휘형 모드) */
-    .command-view {
-      display: none;
-      background: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 14px;
-      padding: 20px;
-      margin-bottom: 24px;
-    }
-
-    .pipeline-flow {
-      display: flex;
-      align-items: stretch;
-      justify-content: space-between;
-      gap: 12px;
-      overflow-x: auto;
-      padding-bottom: 8px;
-    }
-
-    .pipe-step {
-      flex: 1;
-      min-width: 210px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 14px;
-      position: relative;
-    }
-
-    .pipe-step h4 {
-      font-size: 0.9rem;
-      color: var(--accent-blue);
-      margin-bottom: 8px;
-    }
-
-    .pipe-step p {
-      font-size: 0.8rem;
-      color: var(--text-sub);
-      line-height: 1.45;
-    }
-
-    /* Bottom Status Board (하단 상황판) */
-    .status-board {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 14px;
-      padding: 18px;
-    }
-
-    .status-board-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-    }
-
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .kpi-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 10px;
-      padding: 12px 14px;
-      text-align: center;
-    }
-
-    .kpi-label {
-      font-size: 0.78rem;
-      color: var(--text-sub);
-      margin-bottom: 4px;
-    }
-
-    .kpi-value {
-      font-size: 1.45rem;
-      font-weight: 800;
-    }
-
-    .directive-box {
-      background: #0f172a;
-      border: 1px solid var(--border-color);
-      border-radius: 10px;
-      padding: 12px 14px;
-    }
-
-    .directive-title {
-      font-size: 0.8rem;
-      color: var(--accent-blue);
-      font-weight: 700;
-      margin-bottom: 8px;
-      display: flex;
-      justify-content: space-between;
-    }
-
-    .directive-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      max-height: 150px;
-      overflow-y: auto;
-      font-size: 0.82rem;
-    }
-
-    .directive-list li {
-      display: flex;
-      justify-content: space-between;
-      color: #cbd5e1;
-      border-bottom: 1px solid rgba(51, 65, 85, 0.4);
-      padding-bottom: 4px;
-    }
-
-    /* Staff Directory (직원 소개 탭) */
-    .staff-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 16px;
-    }
-
-    .staff-card {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 14px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .staff-top {
-      display: flex;
-      gap: 14px;
-      align-items: center;
-    }
-
-    .staff-art {
-      width: 72px;
-      height: 72px;
-      background: radial-gradient(circle, rgba(56,189,248,0.18), rgba(15,23,42,0.8));
-      border-radius: 14px;
-      border: 1px solid var(--border-color);
-      object-fit: contain;
-      padding: 4px;
-    }
-
-    .staff-meta h3 {
-      font-size: 1.02rem;
-      margin-bottom: 2px;
-    }
-
-    .staff-meta .team-tag {
-      font-size: 0.75rem;
-      color: var(--accent-purple);
-      font-weight: 600;
-    }
-
-    .staff-model-badge {
-      background: #0f172a;
-      border: 1px solid var(--border-color);
-      padding: 6px 10px;
-      border-radius: 8px;
-      font-size: 0.8rem;
-      color: var(--accent-green);
-      font-weight: 600;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .staff-desc {
-      font-size: 0.82rem;
-      color: var(--text-sub);
-      line-height: 1.45;
-      flex: 1;
-    }
-
-    /* Calendar Tab */
-    .calendar-layout {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-    }
-
-    @media (max-width: 850px) {
-      .calendar-layout { grid-template-columns: 1fr; }
-    }
-
-    .panel-box {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 14px;
-      padding: 18px;
-    }
-
-    .panel-box h3 {
-      font-size: 1rem;
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .schedule-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 10px;
-      padding: 12px 14px;
-      margin-bottom: 10px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .cron-code {
-      font-family: monospace;
-      background: #0f172a;
-      color: var(--accent-yellow);
-      padding: 3px 8px;
-      border-radius: 6px;
-      font-size: 0.8rem;
-    }
-
-    .form-group {
-      margin-bottom: 12px;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.82rem;
-      color: var(--text-sub);
-      margin-bottom: 5px;
-    }
-
-    .form-control {
-      width: 100%;
-      background: #0f172a;
-      border: 1px solid var(--border-color);
-      color: var(--text-main);
-      padding: 9px 12px;
-      border-radius: 8px;
-      font-size: 0.88rem;
-    }
-
-    .form-control:focus {
-      outline: none;
-      border-color: var(--accent-blue);
-    }
-
-    /* Approval Inbox (결제함) */
-    .approval-card {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 12px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    /* Org Chart (조직도) */
-    .org-tree {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .org-ceo {
-      background: linear-gradient(135deg, #1e3a8a, #312e81);
-      border: 2px solid var(--accent-blue);
-      padding: 14px 28px;
-      border-radius: 14px;
-      text-align: center;
-      font-weight: 700;
-    }
-
-    .org-branches {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
-      width: 100%;
-    }
-
-    .org-branch {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 14px;
-    }
-
-    .org-branch h4 {
-      color: var(--accent-blue);
-      border-bottom: 1px solid var(--border-color);
-      padding-bottom: 8px;
-      margin-bottom: 10px;
-      font-size: 0.92rem;
-    }
-
-    .org-member {
-      font-size: 0.82rem;
-      padding: 5px 0;
-      display: flex;
-      justify-content: space-between;
-      color: #e2e8f0;
-    }
-
-    /* Deploy Guide (배포 안내) */
-    .guide-step {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 14px;
-    }
-
-    .guide-step h4 {
-      color: var(--accent-green);
-      margin-bottom: 8px;
-    }
-
-    .guide-step p, .guide-step li {
-      font-size: 0.86rem;
-      color: #cbd5e1;
-      line-height: 1.6;
-    }
-
-    .guide-step ul {
-      padding-left: 20px;
-      margin-top: 6px;
-    }
-
-    /* Modals */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.72);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 999;
-      padding: 16px;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal-box {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-color);
-      border-radius: 16px;
-      max-width: 560px;
-      width: 100%;
-      padding: 22px;
-      max-height: 90vh;
-      overflow-y: auto;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-    }
-
-    .modal-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 16px;
-      border-bottom: 1px solid var(--border-color);
-      padding-bottom: 10px;
-    }
-
-    .close-btn {
-      background: transparent;
-      border: none;
-      color: var(--text-sub);
-      font-size: 1.3rem;
-      cursor: pointer;
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 22px;
-      right: 22px;
-      background: #0f172a;
-      border: 1px solid var(--accent-blue);
-      color: #fff;
-      padding: 12px 18px;
-      border-radius: 10px;
-      font-size: 0.86rem;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
-      z-index: 1200;
-      opacity: 0;
-      transform: translateY(10px);
-      transition: all 0.25s;
-      pointer-events: none;
-    }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .code-preview {
-      background: #090d16;
-      border: 1px solid var(--border-color);
-      padding: 10px;
-      border-radius: 8px;
-      font-family: monospace;
-      font-size: 0.78rem;
-      color: #a5f3fc;
-      max-height: 150px;
-      overflow-y: auto;
-      white-space: pre-wrap;
-      margin-top: 8px;
     }
   </style>
 </head>
-<body>
+<body class="min-h-screen flex flex-col">
 
-  <!-- Top Header & 3 API Gauges -->
-  <header>
-    <div class="brand">
-      <div class="brand-logo">🎬</div>
-      <div class="brand-title">
-        <h1>AI 쇼츠 1인 기업 오피스</h1>
-        <span id="repoBadge">연결 저장소: youjee-choi/shorts-agency</span>
-      </div>
-    </div>
-
-    <div class="top-gauges">
-      <div class="gauge-box">
-        <div class="gauge-header">
-          <span>⚡ Groq API (무료 티어)</span>
-          <strong id="gaugeGroqText">14% (1,980 / 14,400)</strong>
+  <!-- Top Navigation -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white shadow-sm">
+          <i data-lucide="clapperboard" class="w-5 h-5"></i>
         </div>
-        <div class="gauge-bar-bg">
-          <div class="gauge-bar-fill" id="gaugeGroqBar" style="width: 14%; background: var(--accent-green);"></div>
+        <div>
+          <div class="font-bold text-slate-900 text-sm sm:text-base leading-tight">AI 쇼츠 1인 기업</div>
+          <div class="text-[11px] text-slate-500" id="repoSubtitle">GitHub Actions 오케스트레이션 · 무료 티어 0원</div>
         </div>
       </div>
 
-      <div class="gauge-box">
-        <div class="gauge-header">
-          <span>✨ Gemini API (무료 티어)</span>
-          <strong id="gaugeGeminiText">22% (330 / 1,500)</strong>
-        </div>
-        <div class="gauge-bar-bg">
-          <div class="gauge-bar-fill" id="gaugeGeminiBar" style="width: 22%; background: var(--accent-blue);"></div>
-        </div>
-      </div>
+      <nav class="hidden lg:flex items-center gap-1 bg-slate-100 p-1 rounded-xl" id="desktopNav">
+        <button data-tab="office" class="tab-btn active px-3 py-1.5 rounded-lg text-xs font-semibold transition">사무실 · 협업</button>
+        <button data-tab="staff" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">직원 인사·추가</button>
+        <button data-tab="skills" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-1">
+          <i data-lucide="wand-2" class="w-3.5 h-3.5 text-indigo-600"></i> 제작 스킬
+        </button>
+        <button data-tab="approvals" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-1.5">
+          결제함(의견수정)
+          <span id="navApprovalBadge" class="bg-rose-500 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold">0</span>
+        </button>
+        <button data-tab="calendar" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">캘린더</button>
+        <button data-tab="org" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">조직도</button>
+        <button data-tab="deploy" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition flex items-center gap-1">
+          <i data-lucide="github" class="w-3.5 h-3.5"></i> 연동 가이드
+        </button>
+      </nav>
 
-      <div class="gauge-box">
-        <div class="gauge-header">
-          <span>☁️ 제작 · 구글 드라이브</span>
-          <strong id="gaugeDriveText">31% (4.6 / 15 GB)</strong>
-        </div>
-        <div class="gauge-bar-bg">
-          <div class="gauge-bar-fill" id="gaugeDriveBar" style="width: 31%; background: var(--accent-purple);"></div>
-        </div>
+      <div class="flex items-center gap-2">
+        <button onclick="fetchGitHubLiveStatus(true)" class="px-3 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-xs font-medium text-slate-700 flex items-center gap-1.5">
+          <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-emerald-600"></i>
+          <span class="hidden sm:inline">실시간 동기화</span>
+        </button>
+        <button onclick="openModal('settingsModal')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-xs font-medium text-white flex items-center gap-1.5">
+          <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
+          <span>GitHub · API 연결</span>
+        </button>
       </div>
-    </div>
-
-    <div class="header-actions">
-      <button class="btn" onclick="fetchGitHubLiveStatus(true)">🔄 실시간 현황 불러오기</button>
-      <button class="btn btn-primary" onclick="openSettingsModal()">⚙️ API · GitHub</button>
     </div>
   </header>
 
-  <!-- Navigation Tabs -->
-  <nav class="tabs">
-    <button class="tab-btn active" onclick="switchTab('office', this)">🏢 5개 팀 오피스</button>
-    <button class="tab-btn" onclick="switchTab('staff', this)">👾 직원 소개 (24종 교체)</button>
-    <button class="tab-btn" onclick="switchTab('calendar', this)">📅 자동화 캘린더</button>
-    <button class="tab-btn" onclick="switchTab('approvals', this)">✅ 결제함 <span class="badge-count" id="approvalBadge">2</span></button>
-    <button class="tab-btn" onclick="switchTab('org', this)">🌳 조직도</button>
-    <button class="tab-btn" onclick="switchTab('deploy', this)">🚀 배포 안내 (GitHub Pages)</button>
-  </nav>
+  <!-- Main Container -->
+  <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 py-5 space-y-5 flex-1">
 
-  <!-- Main Content -->
-  <main>
-
-    <!-- TAB 1: 5개 팀 오피스 + 하단 상황판 -->
-    <section id="tab-office" class="tab-content active">
-      <div class="view-toolbar">
-        <div class="mode-switch">
-          <button class="active" id="btnModeOffice" onclick="setOfficeMode('office')">🏢 오피스형 보기</button>
-          <button id="btnModeCommand" onclick="setOfficeMode('command')">🧭 지휘형 파이프라인 보기</button>
+    <!-- Top Quota Cards (GitHub 실측 데이터 연동) -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+      <!-- Groq -->
+      <div class="bg-white rounded-2xl border border-emerald-200 p-4 shadow-sm">
+        <div class="flex items-center justify-between mb-2.5">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+            <span class="font-bold text-sm text-slate-900">Groq API</span>
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-semibold">기획팀 · 무료</span>
+          </div>
+          <span class="text-[11px] text-slate-400" id="groqSyncLabel">GitHub 연동</span>
         </div>
-        <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button class="btn btn-sm" onclick="simulateDirective()">⚡ 긴급 쇼츠 제작 지시 테스트</button>
-          <span style="font-size:0.8rem; color:var(--text-sub); align-self:center;" id="lastSyncTime">마지막 동기화: 대기 중</span>
-        </div>
-      </div>
-
-      <!-- 오피스형 5개 팀 뷰 -->
-      <div id="officeGridView" class="office-grid"></div>
-
-      <!-- 지휘형 전환 뷰 -->
-      <div id="commandFlowView" class="command-view">
-        <h3 style="margin-bottom:14px; font-size:1rem;">🧭 지휘형 자동화 파이프라인 (07:00 / 17:00 KST GitHub Actions 트리거)</h3>
-        <div class="pipeline-flow">
-          <div class="pipe-step">
-            <h4>1단계 · 비서실 (오케스트레이션)</h4>
-            <p>텔레그램 명령 수신 및 스케줄 트리거 감지 → 전 부서 작업 할당 및 API 한도 배분</p>
+        <div class="space-y-2 text-xs">
+          <div>
+            <div class="flex justify-between text-slate-600 mb-1">
+              <span>일일 요청 한도 (RPD 14,400)</span>
+              <span class="font-semibold text-slate-900" id="groqPctText">0% (0 / 14,400)</span>
+            </div>
+            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+              <div id="groqBar" class="h-full bg-emerald-500 rounded-full transition-all" style="width: 2%"></div>
+            </div>
           </div>
-          <div class="pipe-step">
-            <h4>2단계 · 리서치팀 (트렌드 수집)</h4>
-            <p>20대~70대 연령별 급상승 키워드 수집 (Crawl4AI · yt-dlp) 및 핵심 팩트 요약</p>
-          </div>
-          <div class="pipe-step">
-            <h4>3단계 · 기획팀 (대본·후킹)</h4>
-            <p>3초 후킹 오프닝 + 45초 본론 + CTA 대본 작성 (Gemini 4 Hydrogen / Groq)</p>
-          </div>
-          <div class="pipe-step">
-            <h4>4단계 · 제작팀 (영상·음성 합성)</h4>
-            <p>TTS 음성 생성(Gemini 3.8 TTS / edge-tts) + 스톡 영상(Pixabay) + 자막 렌더링(MoneyPrinterTurbo)</p>
-          </div>
-          <div class="pipe-step">
-            <h4>5단계 · 수익지원팀 (검수·승인)</h4>
-            <p>구글 드라이브 백업 완료 후 대표님(텔레그램/결제함) 최종 업로드 승인 요청</p>
+          <div class="flex justify-between text-[11px] text-slate-500">
+            <span id="groqActiveModel">담당: Llama 3.3 70B</span>
+            <span>매일 자정 초기화</span>
           </div>
         </div>
       </div>
 
-      <!-- 하단 상황판 -->
-      <div class="status-board">
-        <div class="status-board-header">
-          <h3 style="font-size:0.98rem;">📊 실시간 하단 상황판 (GitHub Actions 연동)</h3>
-          <span style="font-size:0.78rem; color:var(--text-sub);" id="ghRunSummary">로컬 기본 데이터 표시 중</span>
+      <!-- Gemini -->
+      <div class="bg-white rounded-2xl border border-amber-200 p-4 shadow-sm">
+        <div class="flex items-center justify-between mb-2.5">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+            <span class="font-bold text-sm text-slate-900">Gemini API</span>
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 font-semibold">비서·리서치·TTS</span>
+          </div>
+          <span class="text-[11px] text-slate-400">07:00 / 17:00</span>
         </div>
-
-        <div class="kpi-grid">
-          <div class="kpi-card">
-            <div class="kpi-label">✅ 오늘 완료</div>
-            <div class="kpi-value" style="color:var(--accent-green);" id="kpiDone">4</div>
+        <div class="space-y-2 text-xs">
+          <div>
+            <div class="flex justify-between text-slate-600 mb-1">
+              <span>무료 티어 일일 한도 (1,500 RPD)</span>
+              <span class="font-semibold text-slate-900" id="geminiPctText">0% (0 / 1,500)</span>
+            </div>
+            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+              <div id="geminiBar" class="h-full bg-amber-500 rounded-full transition-all" style="width: 2%"></div>
+            </div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-label">⚙️ 진행 중</div>
-            <div class="kpi-value" style="color:var(--accent-blue);" id="kpiRunning">1</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">☕ 대기 직원</div>
-            <div class="kpi-value" style="color:var(--text-main);" id="kpiIdle">5</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">🚨 막힘 (오류)</div>
-            <div class="kpi-value" style="color:var(--accent-red);" id="kpiBlocked">0</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">📩 결제 대기</div>
-            <div class="kpi-value" style="color:var(--accent-yellow);" id="kpiApproval">2</div>
+          <div class="flex justify-between text-[11px] text-slate-500">
+            <span id="geminiActiveModel">담당: Gemini 4 Hydrogen</span>
+            <span>실제 Actions 호출 반영</span>
           </div>
         </div>
+      </div>
 
-        <div class="directive-box">
-          <div class="directive-title">
-            <span>📜 최근 지시사항 및 실행 로그</span>
-            <span style="color:var(--text-sub); font-weight:400;">최신순 5건</span>
+      <!-- Production Studio -->
+      <div class="bg-white rounded-2xl border border-indigo-200 p-4 shadow-sm">
+        <div class="flex items-center justify-between mb-2.5">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span>
+            <span class="font-bold text-sm text-slate-900">20초 바이럴 쇼츠 스튜디오</span>
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold">멀티컷 · BGM</span>
           </div>
-          <ul class="directive-list" id="directiveLogList"></ul>
+          <span class="text-[11px] text-indigo-600 font-semibold" id="activeSkillBadge">스킬: 3초 후킹 바이럴</span>
+        </div>
+        <div class="space-y-2 text-xs">
+          <div>
+            <div class="flex justify-between text-slate-600 mb-1">
+              <span>오늘 제작 완료 편수 / 드라이브</span>
+              <span class="font-semibold text-slate-900" id="prodPctText">0편 완료</span>
+            </div>
+            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+              <div id="prodBar" class="h-full bg-indigo-500 rounded-full transition-all" style="width: 5%"></div>
+            </div>
+          </div>
+          <div class="flex justify-between text-[11px] text-slate-500">
+            <span>길이: 20초 (3~4컷 교차편집)</span>
+            <span>Pixabay + TTS + 자막</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 2: 직원 소개 & 포켓몬/무료 AI 모델 교체 -->
-    <section id="tab-staff" class="tab-content">
-      <div class="view-toolbar">
+    <!-- TAB 1: OFFICE (부서별 오피스 + 부서 간 협업 보드) -->
+    <section id="tab-office" class="tab-panel space-y-5">
+      <!-- Command Bar -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="inline-flex bg-slate-100 p-1 rounded-xl">
+            <button id="modePhotoBtn" onclick="setOfficeMode('office')" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white transition">부서별 오피스형</button>
+            <button id="modeCommandBtn" onclick="setOfficeMode('command')" class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 transition">부서 협업 파이프라인</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-medium" id="ghStatusPill">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> GitHub Actions 연동 대기
+            </span>
+            <button onclick="openAddEmployeeModal('기획팀')" class="px-3 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold transition">
+              + 부서 직원 자리 추가
+            </button>
+            <button onclick="pushConfigToGitHub()" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-semibold transition">
+              🚀 설정 GitHub 반영
+            </button>
+          </div>
+        </div>
+
+        <form id="orderForm" onsubmit="submitDirective(event)" class="flex flex-col sm:flex-row gap-2.5">
+          <div class="relative flex-1">
+            <i data-lucide="sparkles" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="orderInput" type="text"
+              placeholder="비서실장에게 특별 지시 또는 수정 의견 전달... (예: 40대 재테크 주제로 20초 쇼츠 즉시 기획해줘)"
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-slate-900 text-sm" />
+          </div>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold flex items-center justify-center gap-2 shrink-0 transition">
+            <span>지시 전송</span>
+            <i data-lucide="send" class="w-3.5 h-3.5"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- 5 Teams Office Grid -->
+      <div id="officePhotoView" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+      <!-- Collaboration Flow View -->
+      <div id="officeCommandView" class="hidden bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="font-bold text-slate-900 text-sm">🤝 부서 간 실시간 협업 파이프라인 (동일 부서 내 다중 직원 협동 처리)</h3>
+          <span class="text-xs text-slate-500">config.json 기반 자동 실행</span>
+        </div>
+        <div id="collabPipelineContainer" class="grid grid-cols-1 md:grid-cols-5 gap-3"></div>
+      </div>
+
+      <!-- Bottom Status Board -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="font-bold text-slate-900 text-sm">📊 실시간 하단 상황판 (GitHub Actions & 직원 활동 로그)</h3>
+          <span class="text-xs text-slate-500" id="lastSyncLabel">마지막 동기화: 대기 중</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-center">
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+            <div class="text-xs text-slate-500">✅ 오늘 완료</div>
+            <div class="text-xl font-bold text-emerald-600 mt-1" id="kpiDone">0</div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+            <div class="text-xs text-slate-500">⚙️ 진행 중</div>
+            <div class="text-xl font-bold text-indigo-600 mt-1" id="kpiRunning">0</div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+            <div class="text-xs text-slate-500">👾 총 배치 인원</div>
+            <div class="text-xl font-bold text-slate-900 mt-1" id="kpiTotalStaff">10</div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+            <div class="text-xs text-slate-500">🚨 오류/막힘</div>
+            <div class="text-xl font-bold text-rose-600 mt-1" id="kpiBlocked">0</div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+            <div class="text-xs text-slate-500">📩 결제 대기</div>
+            <div class="text-xl font-bold text-amber-600 mt-1" id="kpiApproval">0</div>
+          </div>
+        </div>
+
+        <div class="bg-slate-900 text-slate-200 rounded-xl p-3.5 text-xs space-y-2">
+          <div class="flex justify-between text-slate-400 font-semibold">
+            <span>📜 실시간 실행 및 협업 로그</span>
+            <span>최신순</span>
+          </div>
+          <ul id="directiveLogList" class="space-y-1.5 max-h-40 overflow-y-auto"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: STAFF (직원 교체 및 부서별 자리 추가) -->
+    <section id="tab-staff" class="tab-panel hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 style="font-size:1.1rem;">👾 직원 소개 및 포켓몬 · 무료 AI 모델 인사 발령</h2>
-          <p style="font-size:0.82rem; color:var(--text-sub); margin-top:2px;">포켓몬GO 닉네임, 24종 공식 아트워크(PokeAPI), 12종 무료 AI 엔진을 자유롭게 교체할 수 있습니다.</p>
+          <h2 class="font-bold text-slate-900 text-base">👾 직원 인사 발령 및 부서별 자리 증설</h2>
+          <p class="text-xs text-slate-500 mt-0.5">각 부서에 직원을 추가하면 <strong>메인 담당 + 협업 리뷰어(2인 이상 협동)</strong> 체제로 파이썬 스크립트가 자동 실행됩니다.</p>
         </div>
-        <button class="btn btn-success" onclick="syncLatestModels()">🔄 최신 모델 동기화</button>
-      </div>
-      <div class="staff-grid" id="staffGrid"></div>
-    </section>
-
-    <!-- TAB 3: 캘린더 (KST -> UTC 자동 변환) -->
-    <section id="tab-calendar" class="tab-content">
-      <div class="calendar-layout">
-        <div class="panel-box">
-          <h3>
-            <span>⏰ 정기 자동화 스케줄 (KST 기준)</span>
-            <span style="font-size:0.76rem; color:var(--accent-blue);">GitHub Actions Cron 연동</span>
-          </h3>
-          <div id="scheduleList"></div>
-        </div>
-
-        <div class="panel-box">
-          <h3>➕ 새 자동화 예약 추가</h3>
-          <div class="form-group">
-            <label>실행 시간 (한국 표준시 KST)</label>
-            <input type="time" id="newSchedTime" class="form-control" value="12:30" oninput="updateCronPreview()" />
-          </div>
-          <div class="form-group">
-            <label>작업 제목 (타겟 연령층/주제)</label>
-            <input type="text" id="newSchedTitle" class="form-control" placeholder="예: 5060 건강·시사 쇼츠 자동 생성" />
-          </div>
-          <div class="form-group">
-            <label>자동 변환된 GitHub Actions UTC Cron 표현식</label>
-            <div class="cron-code" id="cronPreviewText">30 3 * * * (매일 UTC 03:30 실행)</div>
-          </div>
-          <button class="btn btn-primary" style="width:100%; justify-content:center;" onclick="addSchedule()">+ 예약 추가 및 설정 반영</button>
+        <div class="flex gap-2">
+          <button onclick="openAddEmployeeModal('기획팀')" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">
+            + 새 직원 자리 추가
+          </button>
+          <button onclick="pushConfigToGitHub()" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">
+            🚀 GitHub에 인사 반영
+          </button>
         </div>
       </div>
+      <div id="staffGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
-    <!-- TAB 4: 결제함 (Human-in-the-loop 승인) -->
-    <section id="tab-approvals" class="tab-content">
-      <div class="view-toolbar">
+    <!-- TAB 3: SKILLS (쇼츠 제작 스킬 추가 및 활성화) -->
+    <section id="tab-skills" class="tab-panel hidden space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="font-bold text-slate-900 text-base">🪄 쇼츠 제작 스킬 라이브러리 (조회수 극대화 레퍼런스)</h2>
+              <p class="text-xs text-slate-500 mt-0.5">선택한 스킬의 후킹 공식, 컷 전환 템포(20초 기준), 자막 스타일이 <code>produce_shorts.py</code>에 그대로 전달됩니다.</p>
+            </div>
+            <button onclick="pushConfigToGitHub()" class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-semibold">GitHub 반영</button>
+          </div>
+          <div id="skillsList" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+          <h3 class="font-bold text-slate-900 text-sm">➕ 나만의 제작 스킬 추가</h3>
+          <div>
+            <label class="block text-xs font-medium text-slate-600 mb-1">스킬 이름</label>
+            <input id="skillNameInput" type="text" placeholder="예: 20초 속보형 긴급 브리핑" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-slate-600 mb-1">목표 영상 길이 (초)</label>
+            <input id="skillDurationInput" type="number" value="20" min="15" max="45" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-slate-600 mb-1">배경 영상 스타일 키워드 (영문)</label>
+            <input id="skillVisualInput" type="text" placeholder="예: dynamic financial chart, luxury city" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-slate-600 mb-1">대본 · 후킹 프롬프트 지침</label>
+            <textarea id="skillPromptInput" rows="4" placeholder="첫 2초에 충격적인 질문이나 숫자로 시작하고, 문장은 15자 이내로 짧게 끊어서 리듬감 있게 작성하세요." class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs"></textarea>
+          </div>
+          <button onclick="addNewSkill()" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">
+            + 스킬 추가 및 활성화
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: APPROVALS (1차·2차 승인 및 대표님 의견 반영 수정 요청) -->
+    <section id="tab-approvals" class="tab-panel hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 style="font-size:1.1rem;">✅ 대표님 최종 결제함 (업로드 · 배포 승인 대기)</h2>
-          <p style="font-size:0.82rem; color:var(--text-sub); margin-top:2px;">제작팀이 완성한 쇼츠 초안과 제목/해시태그를 검토하고 승인합니다.</p>
+          <h2 class="font-bold text-slate-900 text-base">✅ 대표님 결제함 (1차 기획안 · 2차 완성 영상 의견 수정)</h2>
+          <p class="text-xs text-slate-500 mt-0.5">단순 승인뿐 아니라 <strong>수정 의견(피드백)을 입력</strong>하면 기획팀·제작팀이 반영하여 다시 제작합니다.</p>
         </div>
       </div>
-      <div id="approvalList"></div>
+      <div id="approvalList" class="space-y-3"></div>
     </section>
 
-    <!-- TAB 5: 조직도 -->
-    <section id="tab-org" class="tab-content">
-      <div class="org-tree" id="orgTreeContainer"></div>
-    </section>
-
-    <!-- TAB 6: 배포 안내 (GitHub Pages) -->
-    <section id="tab-deploy" class="tab-content">
-      <div class="guide-step">
-        <h4>1단계 · GitHub 저장소 준비 (youjee-choi/shorts-agency)</h4>
-        <p>이 대시보드는 단일 <code>index.html</code> 파일로 동작하며 별도 서버 비용이 전혀 들지 않습니다.</p>
-        <ul>
-          <li>GitHub의 <strong>youjee-choi/shorts-agency</strong> 저장소 루트(최상단)에 다운로드한 <code>index.html</code> 파일을 업로드합니다.</li>
-          <li>저장소 상단 메뉴에서 <strong>Settings → Pages</strong>로 이동합니다.</li>
-          <li><strong>Build and deployment → Source</strong>를 <code>Deploy from a branch</code>로 선택하고, 브랜치를 <code>main</code> / <code>/(root)</code>로 지정 후 Save를 누릅니다.</li>
-        </ul>
-      </div>
-
-      <div class="guide-step">
-        <h4>2단계 · Fine-grained PAT (개인 액세스 토큰) 발급 및 연결</h4>
-        <p>대시보드에서 버튼 한 번으로 <code>config.json</code>을 자동 커밋하고 GitHub Actions 실행 현황을 실시간 조회하려면 토큰이 필요합니다.</p>
-        <ul>
-          <li>GitHub 우측 상단 프로필 → <strong>Settings → Developer settings → Personal access tokens → Fine-grained tokens</strong>에서 새 토큰을 생성합니다.</li>
-          <li><strong>Repository access</strong>에서 <code>Only select repositories</code> → <code>shorts-agency</code>를 선택합니다.</li>
-          <li><strong>Permissions (Repository permissions)</strong>에서 <strong>Contents (Read and write)</strong>와 <strong>Actions (Read-only)</strong> 권한을 부여합니다.</li>
-          <li>대시보드 우측 상단 <strong>[⚙️ API · GitHub]</strong> 버튼을 눌러 토큰을 입력하면 브라우저 <code>localStorage</code>에만 안전하게 저장됩니다.</li>
-        </ul>
-      </div>
-
-      <div class="guide-step">
-        <h4>3단계 · GitHub Actions 워크플로우에서 config.json 활용</h4>
-        <p>대시보드에서 <strong>[GitHub에 바로 반영]</strong>을 누르면 저장소에 <code>config.json</code>이 자동 생성·갱신됩니다. Python 자동화 스크립트에서 해당 파일을 읽어 배정된 무료 AI 모델과 스케줄대로 쇼츠를 생산합니다.</p>
+    <!-- TAB 5: CALENDAR -->
+    <section id="tab-calendar" class="tab-panel hidden">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-slate-900 text-sm">⏰ 정기 자동화 스케줄 (KST 기준)</h3>
+            <span class="text-xs text-indigo-600 font-semibold">daily_briefing.yml 연동</span>
+          </div>
+          <div id="scheduleList" class="space-y-2.5"></div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
+          <h3 class="font-bold text-slate-900 text-sm">➕ 새 정기 예약 추가</h3>
+          <div>
+            <label class="block text-xs text-slate-600 mb-1">실행 시간 (한국 표준시 KST)</label>
+            <input type="time" id="newSchedTime" value="12:30" oninput="updateCronPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-600 mb-1">작업 제목</label>
+            <input type="text" id="newSchedTitle" placeholder="예: 점심시간 3040 주식·부동산 20초 쇼츠" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs" />
+          </div>
+          <div class="bg-slate-900 text-amber-300 font-mono text-xs px-3 py-2 rounded-xl" id="cronPreviewText">30 3 * * *</div>
+          <button onclick="addSchedule()" class="w-full py-2.5 rounded-xl bg-slate-900 text-white text-xs font-semibold">+ 예약 추가 및 GitHub 반영</button>
+        </div>
       </div>
     </section>
 
+    <!-- TAB 6: ORG CHART -->
+    <section id="tab-org" class="tab-panel hidden">
+      <div id="orgTreeContainer" class="space-y-5"></div>
+    </section>
+
+    <!-- TAB 7: DEPLOY GUIDE -->
+    <section id="tab-deploy" class="tab-panel hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3 text-xs leading-relaxed text-slate-700">
+        <h3 class="font-bold text-slate-900 text-base">🚀 GitHub 완전 연동 체크리스트</h3>
+        <p>1. 우측 상단 <strong>[GitHub · API 연결]</strong>을 눌러 저장소명(<code>youjee-choi/shorts-agency</code>)과 <strong>Fine-grained PAT 토큰</strong>(Contents: Read & Write, Actions: Read & Write 권한)을 저장합니다.</p>
+        <p>2. 직원을 교체하거나 부서별 새 자리를 추가한 뒤 <strong>[🚀 설정 GitHub 반영]</strong>을 누르면 <code>config.json</code>이 자동 커밋되며, <code>run_briefing.py</code>와 <code>produce_shorts.py</code>가 해당 부서 인원 및 협업 역할을 즉시 읽어 실행합니다.</p>
+        <p>3. 텔레그램에서 1차 브리핑 또는 2차 영상을 받은 후 <strong>[✏️ 의견 보내 수정]</strong> 버튼을 누르고 텔레그램 채팅창에 수정 지시를 답장하면 15분 주기 워크플로우(또는 수동 실행)가 의견을 반영해 재제작합니다.</p>
+      </div>
+    </section>
   </main>
 
-  <!-- Modal 1: API · GitHub 설정 모달 -->
-  <div class="modal-backdrop" id="settingsModal">
-    <div class="modal-box">
-      <div class="modal-header">
-        <h3>⚙️ API · GitHub 실시간 연동 설정</h3>
-        <button class="close-btn" onclick="closeModal('settingsModal')">&times;</button>
+  <!-- Modal: GitHub Settings -->
+  <div id="settingsModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-5 shadow-xl space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="font-bold text-slate-900 text-base">⚙️ GitHub 실시간 연동 설정</h3>
+        <button onclick="closeModal('settingsModal')" class="text-slate-400 hover:text-slate-700 text-xl">&times;</button>
       </div>
-
-      <div class="form-group">
-        <label>GitHub 대상 저장소 (owner/repo)</label>
-        <input type="text" id="ghRepoInput" class="form-control" value="youjee-choi/shorts-agency" />
-      </div>
-
-      <div class="form-group">
-        <label>Fine-grained PAT 토큰 (브라우저 localStorage에만 저장)</label>
-        <input type="password" id="ghTokenInput" class="form-control" placeholder="github_pat_..." />
-      </div>
-
-      <div class="form-group">
-        <label>저장소 내 설정 파일 경로</label>
-        <input type="text" id="ghPathInput" class="form-control" value="config.json" />
-      </div>
-
-      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:14px;">
-        <button class="btn" onclick="saveGitHubSettings()">💾 브라우저 저장</button>
-        <button class="btn" onclick="exportConfigJson()">📥 config.json 내보내기</button>
-        <button class="btn btn-success" onclick="pushConfigToGitHub()">🚀 GitHub에 바로 반영</button>
-      </div>
-
-      <div style="margin-top:14px;">
-        <span style="font-size:0.78rem; color:var(--text-sub);">현재 반영될 config.json 미리보기:</span>
-        <pre class="code-preview" id="configPreviewBox"></pre>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 2: 직원 교체 모달 (24종 포켓몬 + 12종 무료 AI 모델) -->
-  <div class="modal-backdrop" id="swapModal">
-    <div class="modal-box">
-      <div class="modal-header">
-        <h3 id="swapModalTitle">👾 직원 교체 (포켓몬 & 무료 AI 모델)</h3>
-        <button class="close-btn" onclick="closeModal('swapModal')">&times;</button>
-      </div>
-
-      <div style="display:flex; align-items:center; gap:14px; margin-bottom:14px; background:var(--bg-card); padding:12px; border-radius:10px;">
-        <img id="swapPreviewImg" src="" alt="포켓몬" style="width:68px; height:68px; object-fit:contain;" />
+      <div class="space-y-3 text-xs">
         <div>
-          <div style="font-size:0.8rem; color:var(--accent-blue);" id="swapTeamLabel">소속 팀</div>
-          <div style="font-weight:700; font-size:1rem;" id="swapPokeNameLabel">포켓몬</div>
-          <div style="font-size:0.78rem; color:var(--text-sub);" id="swapModelLabel">담당 모델</div>
+          <label class="block font-medium text-slate-700 mb-1">GitHub 저장소 (owner/repo)</label>
+          <input id="ghRepoInput" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-200" value="youjee-choi/shorts-agency" />
+        </div>
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">Fine-grained PAT 토큰 (Contents Read/Write + Actions Read)</label>
+          <input id="ghTokenInput" type="password" class="w-full px-3 py-2 rounded-xl border border-slate-200" placeholder="github_pat_..." />
+        </div>
+        <div class="flex flex-wrap gap-2 pt-2">
+          <button onclick="saveGitHubSettings()" class="px-3.5 py-2 rounded-xl border border-slate-200 font-semibold">💾 로컬 저장</button>
+          <button onclick="pushConfigToGitHub()" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white font-semibold">🚀 GitHub config.json 반영</button>
+        </div>
+        <div>
+          <span class="text-slate-500">전송될 config.json 구조:</span>
+          <pre id="configPreviewBox" class="mt-1 bg-slate-900 text-emerald-300 p-3 rounded-xl text-[11px] max-h-44 overflow-y-auto"></pre>
         </div>
       </div>
+    </div>
+  </div>
 
-      <div class="form-group">
-        <label>포켓몬GO 파트너 선택 (24종 공식 아트워크)</label>
-        <select id="selectPokemon" class="form-control" onchange="updateSwapPreview()"></select>
+  <!-- Modal: 직원 교체 및 추가 -->
+  <div id="staffModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-5 shadow-xl space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 id="staffModalTitle" class="font-bold text-slate-900 text-base">👾 직원 인사 발령</h3>
+        <button onclick="closeModal('staffModal')" class="text-slate-400 hover:text-slate-700 text-xl">&times;</button>
       </div>
-
-      <div class="form-group">
-        <label>포켓몬 닉네임 (호칭)</label>
-        <input type="text" id="inputNickname" class="form-control" placeholder="예: 피카부장, 리자몽팀장" />
-      </div>
-
-      <div class="form-group">
-        <label>담당 무료 AI 모델 / 엔진 선택 (12종)</label>
-        <select id="selectAiModel" class="form-control" onchange="updateSwapPreview()"></select>
-      </div>
-
-      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:16px;">
-        <button class="btn" onclick="closeModal('swapModal')">취소</button>
-        <button class="btn btn-primary" onclick="confirmStaffSwap()">✅ 인사 발령 확정</button>
+      <div class="space-y-3 text-xs">
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">소속 부서</label>
+          <select id="modalTeamSelect" class="w-full px-3 py-2 rounded-xl border border-slate-200">
+            <option value="비서실">비서실 (오케스트레이션)</option>
+            <option value="리서치팀">리서치팀 (트렌드 수집·협업)</option>
+            <option value="기획팀">기획팀 (대본·후킹 협업)</option>
+            <option value="제작팀">제작팀 (영상·음성·자막 협업)</option>
+            <option value="수익지원팀">수익지원팀 (검수·발행 협업)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">직책 / 협업 역할</label>
+          <input id="modalRoleInput" type="text" placeholder="예: 후킹 카피라이터, 팩트체커, B-roll 디렉터" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+        </div>
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">협업 방식 (부서 내 동시 투입)</label>
+          <select id="modalCollabRole" class="w-full px-3 py-2 rounded-xl border border-slate-200">
+            <option value="lead">메인 리드 (초안 생성)</option>
+            <option value="reviewer">협업 리뷰어 (교차 검증 및 보완)</option>
+            <option value="specialist">특화 파트 담당 (병렬 협업)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">포켓몬 파트너 (24종)</label>
+          <select id="modalPokeSelect" class="w-full px-3 py-2 rounded-xl border border-slate-200"></select>
+        </div>
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">직원 닉네임</label>
+          <input id="modalNickInput" type="text" placeholder="예: 루카리오팀장" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+        </div>
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">담당 AI 모델 / 엔진</label>
+          <select id="modalModelSelect" class="w-full px-3 py-2 rounded-xl border border-slate-200"></select>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button onclick="closeModal('staffModal')" class="px-4 py-2 rounded-xl border border-slate-200">취소</button>
+          <button onclick="saveStaffModal()" class="px-4 py-2 rounded-xl bg-slate-900 text-white font-semibold">저장 및 적용</button>
+        </div>
       </div>
     </div>
   </div>
 
-  <div class="toast" id="toastBox"></div>
+  <!-- Toast -->
+  <div id="toastBox" class="fixed bottom-5 right-5 bg-slate-900 text-white text-xs px-4 py-3 rounded-xl shadow-lg hidden z-50"></div>
 
   <script>
-    // 1. 24종 포켓몬 데이터 (PokeAPI 공식 아트워크 ID 매핑)
     const POKEMON_24 = [
       { id: 25, name: "피카츄" }, { id: 6, name: "리자몽" }, { id: 9, name: "거북왕" },
       { id: 3, name: "이상해꽃" }, { id: 133, name: "이브이" }, { id: 143, name: "잠만보" },
@@ -1166,628 +450,431 @@
       { id: 248, name: "마기라스" }, { id: 376, name: "메타그로스" }, { id: 778, name: "따라큐" }
     ];
 
+    const FREE_AI_MODELS = [
+      { id: "gemini-4-hydrogen", label: "Gemini 4 Hydrogen (고성능 추론·기획)" },
+      { id: "gemini-3.5-flash-lite", label: "Gemini 3.5 Flash-Lite (초고속 요약·검수)" },
+      { id: "gemini-3.8-flash-tts", label: "Gemini 3.8 Flash TTS (자연스러운 AI 성우)" },
+      { id: "groq-llama-3.3-70b", label: "Groq Llama-3.3-70B (초고속 LPU 대본·협업)" },
+      { id: "openrouter-free", label: "OpenRouter Free (다중 오픈소스 교차검증)" },
+      { id: "pixabay-multicut", label: "Pixabay Multi-Cut (고화질 세로 B-roll 4컷)" },
+      { id: "edge-tts", label: "Edge-TTS (무제한 한국어 성우)" }
+    ];
+
+    const DEFAULT_STAFF = [
+      { id: "emp1", team: "비서실", role: "총괄 비서실장", collab: "lead", pokeId: 25, nickname: "피카실장", model: "gemini-4-hydrogen", status: "working", task: "07:00/17:00 지휘 및 부서 협업 조율" },
+      { id: "emp2", team: "비서실", role: "API·품질 감사관", collab: "reviewer", pokeId: 151, nickname: "뮤감사", model: "gemini-3.5-flash-lite", status: "idle", task: "일일 무료 한도 및 로그 동기화 감시" },
+      { id: "emp3", team: "리서치팀", role: "수석 트렌드 수집가", collab: "lead", pokeId: 658, nickname: "개굴탐정", model: "gemini-4-hydrogen", status: "working", task: "20~70대 급상승 키워드 6종 추출" },
+      { id: "emp4", team: "리서치팀", role: "바이럴 패턴 분석가", collab: "reviewer", pokeId: 54, nickname: "고라파덕분석", model: "groq-llama-3.3-70b", status: "idle", task: "조회수 높은 쇼츠 후킹 구조 매칭" },
+      { id: "emp5", team: "기획팀", role: "수석 후킹 작가", collab: "lead", pokeId: 282, nickname: "가디안작가", model: "groq-llama-3.3-70b", status: "working", task: "20초 고밀도 3초 후킹 대본 집필" },
+      { id: "emp6", team: "기획팀", role: "협업 대본 디자이너", collab: "reviewer", pokeId: 196, nickname: "에브이데스크", model: "gemini-3.5-flash-lite", status: "working", task: "초안 리라이팅 및 자막 호흡 압축 협업" },
+      { id: "emp7", team: "제작팀", role: "AI 성우 디렉터", collab: "specialist", pokeId: 39, nickname: "푸린성우", model: "gemini-3.8-flash-tts", status: "working", task: "1.08배속 텐션 내레이션 생성" },
+      { id: "emp8", team: "제작팀", role: "멀티컷 영상 감독", collab: "lead", pokeId: 6, nickname: "리자몽감독", model: "pixabay-multicut", status: "working", task: "3~4컷 교차 B-roll + 상단 타이틀 + BGM 합성" },
+      { id: "emp9", team: "수익지원팀", role: "최종 검수 매니저", collab: "lead", pokeId: 143, nickname: "잠만보감사", model: "openrouter-free", status: "idle", task: "구글 드라이브 저장 및 대표님 결제 상신" }
+    ];
+
+    const DEFAULT_SKILLS = [
+      {
+        id: "skill_viral_20s",
+        name: "🔥 3초 후킹 · 20초 고텐션 바이럴",
+        duration: 20,
+        visualStyle: "cinematic dynamic stock footage",
+        prompt: "첫 문장은 반드시 시청자의 손가락을 멈추게 하는 충격적인 사실이나 반전 질문으로 시작하세요. 전체 길이는 정확히 20초(공백 포함 115~130자 내외, 4문장)로 압축하고, 5초마다 장면이 전환되도록 4개의 영문 B-roll 키워드를 각각 다르게 뽑으세요.",
+        active: true
+      },
+      {
+        id: "skill_story_20s",
+        name: "📈 20초 경제·재테크 스토리텔링",
+        duration: 20,
+        visualStyle: "stock market finance luxury city",
+        prompt: "구체적인 금액과 숫자를 첫 3초에 제시하고, '왜 나만 몰랐을까?'라는 심리를 자극하는 20초(120자 이내) 스토리형 대본을 작성하세요. 마지막 문장은 댓글 참여를 유도하는 질문으로 끝내세요.",
+        active: false
+      },
+      {
+        id: "skill_health_20s",
+        name: "🌿 5070 시니어 건강·생활 꿀팁 (20초)",
+        duration: 20,
+        visualStyle: "healthy lifestyle nature morning sunlight",
+        prompt: "어르신들이 이해하기 쉬운 따뜻하고 신뢰감 있는 어조로 핵심 건강 습관 1가지만 20초(115자 내외) 안에 명확히 전달하세요.",
+        active: false
+      }
+    ];
+
+    const DEFAULT_SCHEDULES = [
+      { id: "sch1", timeKst: "07:00", title: "오전 정기 20초 쇼츠 기획 브리핑", cronUtc: "0 22 * * *", enabled: true },
+      { id: "sch2", timeKst: "17:00", title: "오후 정기 20초 쇼츠 기획 브리핑", cronUtc: "0 8 * * *", enabled: true }
+    ];
+
+    let state = {
+      staff: JSON.parse(localStorage.getItem("sa_staff_v2")) || DEFAULT_STAFF,
+      skills: JSON.parse(localStorage.getItem("sa_skills_v2")) || DEFAULT_SKILLS,
+      schedules: JSON.parse(localStorage.getItem("sa_schedules_v2")) || DEFAULT_SCHEDULES,
+      approvals: JSON.parse(localStorage.getItem("sa_approvals_v2")) || [],
+      logs: JSON.parse(localStorage.getItem("sa_logs_v2")) || [
+        { time: "방금", text: "[시스템] 부서별 협업 엔진 및 20초 멀티컷 쇼츠 스킬 로드 완료" }
+      ],
+      ghRepo: localStorage.getItem("sa_gh_repo") || "youjee-choi/shorts-agency",
+      ghToken: localStorage.getItem("sa_gh_token") || "",
+      usage: { groq_calls: 0, gemini_calls: 0, videos_created: 0 },
+      kpis: { done: 0, running: 0, blocked: 0 }
+    };
+
+    let editingStaffId = null;
+
     function getPokeArtUrl(id) {
       return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${id}.png`;
     }
 
-    // 2. 12종 무료 AI 모델 및 엔진
-    const FREE_AI_MODELS = [
-      { id: "Gemini 4 Hydrogen", label: "Gemini 4 Hydrogen (초경량 고성능 추론)", provider: "Google AI Studio" },
-      { id: "Gemini 3.5 Flash-Lite", label: "Gemini 3.5 Flash-Lite (초고속 요약·분류)", provider: "Google AI Studio" },
-      { id: "Gemini 3.8 Flash TTS", label: "Gemini 3.8 Flash TTS (자연스러운 다국어 성우)", provider: "Google AI Studio" },
-      { id: "Groq", label: "Groq (Llama-3.3-70B 초고속 LPU 추론)", provider: "Groq Cloud" },
-      { id: "OpenRouter", label: "OpenRouter (무료 오픈소스 라우팅)", provider: "OpenRouter" },
-      { id: "Pixabay API", label: "Pixabay API (무료 고화질 스톡 영상/이미지)", provider: "Pixabay" },
-      { id: "Google Flow", label: "Google Flow (AI 영상 시퀀스 생성)", provider: "Google Labs" },
-      { id: "Google Antigravity", label: "Google Antigravity (에이전트 자동화 코딩)", provider: "Google" },
-      { id: "Crawl4AI", label: "Crawl4AI (오픈소스 웹 트렌드 크롤러)", provider: "Local / Actions" },
-      { id: "yt-dlp", label: "yt-dlp (유튜브·SNS 트렌드 데이터 추출)", provider: "Local / Actions" },
-      { id: "MoneyPrinterTurbo", label: "MoneyPrinterTurbo (자동 쇼츠 편집·자막 합성)", provider: "Local / Actions" },
-      { id: "edge-tts", label: "edge-tts (무제한 무료 한국어/영어 TTS)", provider: "Microsoft Edge" }
-    ];
-
-    // 3. 기본 5개 팀 및 10명 직원 구성
-    const DEFAULT_STAFF = [
-      { id: "emp1", team: "비서실", role: "총괄 비서실장", pokeId: 25, nickname: "피카실장", model: "Gemini 4 Hydrogen", status: "working", task: "07:00/17:00 스케줄 및 토큰 배분 감시", desc: "대표님의 텔레그램 지시를 접수하고 전 부서 워크플로우와 무료 API 쿼터를 총괄 조율합니다." },
-      { id: "emp2", team: "비서실", role: "에이전트 조율관", pokeId: 151, nickname: "뮤코디", model: "Google Antigravity", status: "idle", task: "워크플로우 무결성 점검 대기", desc: "부서 간 데이터 전달 파이프라인과 자동화 스크립트 오류를 사전에 차단합니다." },
-      { id: "emp3", team: "리서치팀", role: "웹 트렌드 수집가", pokeId: 658, nickname: "개굴탐정", model: "Crawl4AI", status: "working", task: "20~70대 연령별 급상승 이슈 크롤링", desc: "국내외 커뮤니티, 뉴스, 포털에서 세대별 관심 키워드를 실시간으로 긁어옵니다." },
-      { id: "emp4", team: "리서치팀", role: "영상 데이터 분석가", pokeId: 54, nickname: "고라파덕분석", model: "yt-dlp", status: "idle", task: "인기 쇼츠 조회수 패턴 분석 완료", desc: "유튜브 쇼츠 급상승 영상의 길이, 키워드, 조회수 추이를 추출해 기획팀에 전달합니다." },
-      { id: "emp5", team: "기획팀", role: "수석 대본 작가", pokeId: 282, nickname: "가디안작가", model: "Groq", status: "working", task: "3초 후킹 쇼츠 대본 3편 초안 작성", desc: "시청 지속 시간을 극대화하는 3초 후킹 문장과 45초 핵심 스토리라인을 초고속으로 집필합니다." },
-      { id: "emp6", team: "기획팀", role: "팩트체크·요약관", pokeId: 196, nickname: "에브이데스크", model: "Gemini 3.5 Flash-Lite", status: "idle", task: "대본 팩트 검증 및 자막 호흡 교정", desc: "수집된 자료의 사실 여부를 빠르게 검증하고 쇼츠 자막에 알맞은 길이로 다듬습니다." },
-      { id: "emp7", team: "제작팀", role: "AI 성우 디렉터", pokeId: 39, nickname: "푸린성우", model: "Gemini 3.8 Flash TTS", status: "working", task: "감정 톤 반영 내레이션 오디오 렌더링", desc: "대본 분위기에 맞춰 생동감 넘치는 AI 내레이션 음성을 생성합니다." },
-      { id: "emp8", team: "제작팀", role: "영상 소스 큐레이터", pokeId: 133, nickname: "이브이소싱", model: "Pixabay API", status: "idle", task: "고화질 세로형 B-roll 클립 매칭", desc: "저작권 걱정 없는 무료 스톡 영상과 이미지를 문장별로 자동 매칭합니다." },
-      { id: "emp9", team: "제작팀", role: "최종 영상 편집기", pokeId: 6, nickname: "리자몽감독", model: "MoneyPrinterTurbo", status: "working", task: "9:16 쇼츠 렌더링 및 하이라이트 자막 합성", desc: "음성, B-roll 영상, 배경음악, 역동적인 자막을 하나로 합쳐 MP4 쇼츠를 완성합니다." },
-      { id: "emp10", team: "수익지원팀", role: "품질 검수·업로드 매니저", pokeId: 143, nickname: "잠만보감사", model: "OpenRouter", status: "idle", task: "구글 드라이브 백업 및 결제함 상신", desc: "완성된 쇼츠의 수익 창출 적합성을 점검하고 대표님 결제함에 승인 요청을 올립니다." }
-    ];
-
-    const DEFAULT_SCHEDULES = [
-      { id: "sch1", timeKst: "07:00", title: "오전 정기 쇼츠 패키지 생성 (2030/4050 트렌드)", cronUtc: "0 22 * * *", enabled: true },
-      { id: "sch2", timeKst: "17:00", title: "오후 정기 쇼츠 패키지 생성 (6070 건강·생활 정보)", cronUtc: "0 8 * * *", enabled: true }
-    ];
-
-    const DEFAULT_APPROVALS = [
-      { id: "app1", title: "[2030 재테크] 월급 250만원 직장인이 1년 만에 1천만원 모은 통장 쪼개기 비법", team: "제작팀 (리자몽감독)", created: "오늘 07:14", status: "pending" },
-      { id: "app2", title: "[6070 건강] 아침 공복에 물 한 잔 대신 이것 드시면 혈관이 10년 젊어집니다", team: "제작팀 (리자몽감독)", created: "어제 17:19", status: "pending" }
-    ];
-
-    const DEFAULT_LOGS = [
-      { time: "07:15", text: "[제작팀] 오전 정기 쇼츠 1호 렌더링 완료 → 구글 드라이브 업로드 및 결제함 상신" },
-      { time: "07:08", text: "[기획팀] Groq 기반 3초 후킹 대본 2건 승인 완료" },
-      { time: "07:01", text: "[리서치팀] Crawl4AI 오전 트렌드 키워드 15개 추출 완료" },
-      { time: "07:00", text: "[비서실] GitHub Actions 07:00 KST 정기 워크플로우 자동 트리거" }
-    ];
-
-    // State Management
-    let state = {
-      staff: JSON.parse(localStorage.getItem("sa_staff")) || DEFAULT_STAFF,
-      schedules: JSON.parse(localStorage.getItem("sa_schedules")) || DEFAULT_SCHEDULES,
-      approvals: JSON.parse(localStorage.getItem("sa_approvals")) || DEFAULT_APPROVALS,
-      logs: JSON.parse(localStorage.getItem("sa_logs")) || DEFAULT_LOGS,
-      ghRepo: localStorage.getItem("sa_gh_repo") || "youjee-choi/shorts-agency",
-      ghToken: localStorage.getItem("sa_gh_token") || "",
-      ghPath: localStorage.getItem("sa_gh_path") || "config.json",
-      kpis: { done: 4, running: 1, idle: 5, blocked: 0 }
-    };
-
-    let currentSwapEmpId = null;
-
     function saveState() {
-      localStorage.setItem("sa_staff", JSON.stringify(state.staff));
-      localStorage.setItem("sa_schedules", JSON.stringify(state.schedules));
-      localStorage.setItem("sa_approvals", JSON.stringify(state.approvals));
-      localStorage.setItem("sa_logs", JSON.stringify(state.logs));
+      localStorage.setItem("sa_staff_v2", JSON.stringify(state.staff));
+      localStorage.setItem("sa_skills_v2", JSON.stringify(state.skills));
+      localStorage.setItem("sa_schedules_v2", JSON.stringify(state.schedules));
+      localStorage.setItem("sa_approvals_v2", JSON.stringify(state.approvals));
+      localStorage.setItem("sa_logs_v2", JSON.stringify(state.logs));
     }
 
     function showToast(msg) {
-      const t = document.getElementById("toastBox");
-      t.textContent = msg;
-      t.classList.add("show");
-      setTimeout(() => t.classList.remove("show"), 3200);
+      const box = document.getElementById("toastBox");
+      box.textContent = msg;
+      box.classList.remove("hidden");
+      box.classList.add("toast-enter");
+      setTimeout(() => box.classList.add("hidden"), 3200);
     }
 
-    // Tab Navigation
-    function switchTab(tabId, btnEl) {
-      document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active"));
-      document.querySelectorAll(".tab-btn").forEach(el => el.classList.remove("active"));
-      document.getElementById("tab-" + tabId).classList.add("active");
-      btnEl.classList.add("active");
-    }
+    // Tab switching
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.add("hidden"));
+        document.getElementById("tab-" + target).classList.remove("hidden");
+      });
+    });
 
-    // Office View Mode Switch (오피스형 <-> 지휘형)
     function setOfficeMode(mode) {
-      const officeEl = document.getElementById("officeGridView");
-      const cmdEl = document.getElementById("commandFlowView");
-      const btnOff = document.getElementById("btnModeOffice");
-      const btnCmd = document.getElementById("btnModeCommand");
-
+      const photo = document.getElementById("officePhotoView");
+      const cmd = document.getElementById("officeCommandView");
+      const b1 = document.getElementById("modePhotoBtn");
+      const b2 = document.getElementById("modeCommandBtn");
       if (mode === "office") {
-        officeEl.style.display = "grid";
-        cmdEl.style.display = "none";
-        btnOff.classList.add("active");
-        btnCmd.classList.remove("active");
+        photo.classList.remove("hidden");
+        cmd.classList.add("hidden");
+        b1.className = "px-4 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white transition";
+        b2.className = "px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 transition";
       } else {
-        officeEl.style.display = "none";
-        cmdEl.style.display = "block";
-        btnCmd.classList.add("active");
-        btnOff.classList.remove("active");
+        photo.classList.add("hidden");
+        cmd.classList.remove("hidden");
+        b2.className = "px-4 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white transition";
+        b1.className = "px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 transition";
       }
     }
 
-    // Render 5 Teams Office
     function renderOffice() {
       const teams = [
-        { name: "비서실", icon: "👔" },
-        { name: "리서치팀", icon: "🔍" },
-        { name: "기획팀", icon: "✍️" },
-        { name: "제작팀", icon: "🎬" },
-        { name: "수익지원팀", icon: "💰" }
+        { name: "비서실", icon: "👔", desc: "명령 수신 · 부서 간 협업 조율" },
+        { name: "리서치팀", icon: "🔍", desc: "트렌드 수집 + 바이럴 패턴 교차분석" },
+        { name: "기획팀", icon: "✍️", desc: "초안 작성 + 협업 리라이팅(2인 협동)" },
+        { name: "제작팀", icon: "🎬", desc: "성우 + 4컷 B-roll + 상단배너 + BGM" },
+        { name: "수익지원팀", icon: "💰", desc: "최종 품질 검수 및 드라이브·결제 상신" }
       ];
 
-      const container = document.getElementById("officeGridView");
-      container.innerHTML = "";
-
-      teams.forEach(t => {
+      const container = document.getElementById("officePhotoView");
+      container.innerHTML = teams.map(t => {
         const members = state.staff.filter(s => s.team === t.name);
-        const isWorking = members.some(m => m.status === "working");
-        const isBlocked = members.some(m => m.status === "blocked");
+        const collabBadge = members.length >= 2
+          ? `<span class="text-[10px] px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-bold">🤝 ${members.length}인 협업 가동</span>`
+          : `<span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 font-semibold">1인 전담</span>`;
 
-        let statusBadge = `<span class="room-status status-idle">대기 중</span>`;
-        if (isBlocked) statusBadge = `<span class="room-status status-blocked">점검 필요</span>`;
-        else if (isWorking) statusBadge = `<span class="room-status status-working">가동 중</span>`;
-
-        const desksHtml = members.map(m => {
-          const dotClass = m.status === "working" ? "dot-green" : (m.status === "blocked" ? "dot-red" : "dot-yellow");
+        const cards = members.map(m => {
+          const roleTag = m.collab === "reviewer" ? "협업리뷰" : (m.collab === "specialist" ? "파트협업" : "메인리드");
           return `
-            <div class="desk-card">
-              <img class="poke-avatar" src="${getPokeArtUrl(m.pokeId)}" alt="${m.nickname}" />
-              <div class="desk-info">
-                <div class="desk-name-row">
-                  <span class="desk-name">${m.nickname}</span>
-                  <span class="desk-role">${m.role}</span>
+            <div class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50 border border-slate-100 hover:border-indigo-200 transition">
+              <img src="${getPokeArtUrl(m.pokeId)}" class="w-11 h-11 rounded-lg bg-white border border-slate-200 object-contain p-0.5 shrink-0" />
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center gap-1.5">
+                  <span class="font-bold text-xs text-slate-900 truncate">${m.nickname}</span>
+                  <span class="text-[10px] px-1.5 py-0.2 rounded bg-white border border-slate-200 text-slate-600">${roleTag}</span>
                 </div>
-                <div class="desk-model">🧠 ${m.model}</div>
-                <div class="desk-task"><span class="dot ${dotClass}"></span> ${m.task}</div>
+                <div class="text-[11px] text-indigo-600 font-medium truncate">${m.role} ·${m.model}</div>
+                <div class="text-[11px] text-slate-500 truncate mt-0.5">${m.task}</div>
               </div>
             </div>
           `;
         }).join("");
 
-        container.innerHTML += `
-          <div class="team-room">
-            <div class="room-header">
-              <div class="room-title">${t.icon} ${t.name}</div>
-              ${statusBadge}
-            </div>
-            <div class="desk-list">${desksHtml}</div>
-          </div>
-        `;
-      });
-
-      updateKpis();
-    }
-
-    // Update Bottom Status Board
-    function updateKpis() {
-      const idleCount = state.staff.filter(s => s.status === "idle").length;
-      const pendingApprovals = state.approvals.filter(a => a.status === "pending").length;
-
-      document.getElementById("kpiDone").textContent = state.kpis.done;
-      document.getElementById("kpiRunning").textContent = state.kpis.running;
-      document.getElementById("kpiIdle").textContent = idleCount;
-      document.getElementById("kpiBlocked").textContent = state.kpis.blocked;
-      document.getElementById("kpiApproval").textContent = pendingApprovals;
-      document.getElementById("approvalBadge").textContent = pendingApprovals;
-
-      const logUl = document.getElementById("directiveLogList");
-      logUl.innerHTML = state.logs.slice(0, 6).map(l => `
-        <li>
-          <span>${l.text}</span>
-          <span style="color:var(--text-sub); font-size:0.75rem; white-space:nowrap; margin-left:8px;">${l.time}</span>
-        </li>
-      `).join("");
-    }
-
-    // Render Staff Directory
-    function renderStaffDirectory() {
-      const grid = document.getElementById("staffGrid");
-      grid.innerHTML = state.staff.map(emp => {
-        const pokeObj = POKEMON_24.find(p => p.id === emp.pokeId) || { name: "포켓몬" };
         return `
-          <div class="staff-card">
-            <div class="staff-top">
-              <img class="staff-art" src="${getPokeArtUrl(emp.pokeId)}" alt="${emp.nickname}" />
-              <div class="staff-meta">
-                <span class="team-tag">${emp.team} · ${emp.role}</span>
-                <h3>${emp.nickname} <span style="font-size:0.78rem; color:var(--text-sub); font-weight:400;">(${pokeObj.name})</span></h3>
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between space-y-3">
+            <div>
+              <div class="flex items-center justify-between pb-2.5 border-b border-slate-100">
+                <div>
+                  <div class="font-bold text-sm text-slate-900">${t.icon}${t.name}</div>
+                  <div class="text-[11px] text-slate-400">${t.desc}</div>
+                </div>
+                ${collabBadge}
               </div>
+              <div class="space-y-2 mt-3">${cards}</div>
             </div>
-            <div class="staff-model-badge">
-              <span>⚡ ${emp.model}</span>
-              <span style="font-size:0.7rem; color:var(--text-sub);">FREE TIER</span>
-            </div>
-            <p class="staff-desc">${emp.desc}</p>
-            <button class="btn btn-sm" style="justify-content:center;" onclick="openSwapModal('${emp.id}')">🔄 직원 교체 (포켓몬 · 모델 변경)</button>
+            <button onclick="openAddEmployeeModal('${t.name}')" class="w-full py-1.5 rounded-lg border border-dashed border-slate-300 hover:border-indigo-400 hover:text-indigo-600 text-[11px] font-semibold text-slate-500 transition">
+              + ${t.name} 협업 자리 추가
+            </button>
           </div>
         `;
       }).join("");
+
+      // Collaboration Pipeline View
+      document.getElementById("collabPipelineContainer").innerHTML = teams.map((t, i) => {
+        const members = state.staff.filter(s => s.team === t.name);
+        return `
+          <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200 space-y-2">
+            <div class="text-xs font-bold text-indigo-700">STEP ${i + 1} ·${t.name}</div>
+            <div class="text-[11px] text-slate-500">${t.desc}</div>
+            <div class="space-y-1 pt-1">
+              ${members.map(m => `<div class="text-[11px] bg-white px-2 py-1 rounded border border-slate-200 font-medium">👾 ${m.nickname} (${m.model})</div>`).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("kpiTotalStaff").textContent = state.staff.length;
+      updateKpis();
     }
 
-    // Staff Swap Modal Logic
-    function openSwapModal(empId) {
-      currentSwapEmpId = empId;
+    function renderStaffDirectory() {
+      const grid = document.getElementById("staffGrid");
+      grid.innerHTML = state.staff.map(emp => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between space-y-3">
+          <div class="flex items-center gap-3">
+            <img src="${getPokeArtUrl(emp.pokeId)}" class="w-16 h-16 rounded-xl bg-slate-50 border border-slate-200 object-contain p-1" />
+            <div>
+              <span class="text-[11px] font-bold text-indigo-600">${emp.team} ·${emp.role}</span>
+              <h3 class="font-bold text-slate-900 text-sm">${emp.nickname}</h3>
+              <span class="inline-block mt-1 text-[10px] px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 font-semibold">
+                협업역할: ${emp.collab === "reviewer" ? "교차 검증 리뷰어" : (emp.collab === "specialist" ? "특화 파트 협업" : "메인 리드")}
+              </span>
+            </div>
+          </div>
+          <div class="bg-slate-50 px-3 py-2 rounded-xl border border-slate-100 text-xs font-semibold text-emerald-700 flex justify-between">
+            <span>⚡ ${emp.model}</span>
+            <span class="text-slate-400">FREE</span>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="openEditStaffModal('${emp.id}')" class="flex-1 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold">교체 / 수정</button>
+            <button onclick="removeStaff('${emp.id}')" class="px-3 py-2 rounded-xl border border-rose-200 text-rose-600 text-xs font-semibold">해임</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function openAddEmployeeModal(defaultTeam) {
+      editingStaffId = null;
+      document.getElementById("staffModalTitle").textContent = "➕ 부서 협업 직원 자리 추가";
+      document.getElementById("modalTeamSelect").value = defaultTeam || "기획팀";
+      document.getElementById("modalRoleInput").value = "협업 바이럴 검수관";
+      document.getElementById("modalCollabRole").value = "reviewer";
+      document.getElementById("modalNickInput").value = "";
+      populateModalSelects(448, "gemini-3.5-flash-lite");
+      openModal("staffModal");
+    }
+
+    function openEditStaffModal(empId) {
       const emp = state.staff.find(s => s.id === empId);
       if (!emp) return;
-
-      const pokeSel = document.getElementById("selectPokemon");
-      pokeSel.innerHTML = POKEMON_24.map(p => `<option value="${p.id}" ${p.id === emp.pokeId ? "selected" : ""}>No.${p.id} ${p.name}</option>`).join("");
-
-      const modelSel = document.getElementById("selectAiModel");
-      modelSel.innerHTML = FREE_AI_MODELS.map(m => `<option value="${m.id}" ${m.id === emp.model ? "selected" : ""}>${m.label}</option>`).join("");
-
-      document.getElementById("inputNickname").value = emp.nickname;
-      document.getElementById("swapTeamLabel").textContent = `${emp.team} · ${emp.role}`;
-
-      updateSwapPreview();
-      document.getElementById("swapModal").classList.add("open");
+      editingStaffId = empId;
+      document.getElementById("staffModalTitle").textContent = `👾 직원 교체 (${emp.nickname})`;
+      document.getElementById("modalTeamSelect").value = emp.team;
+      document.getElementById("modalRoleInput").value = emp.role;
+      document.getElementById("modalCollabRole").value = emp.collab || "lead";
+      document.getElementById("modalNickInput").value = emp.nickname;
+      populateModalSelects(emp.pokeId, emp.model);
+      openModal("staffModal");
     }
 
-    function updateSwapPreview() {
-      const pokeId = parseInt(document.getElementById("selectPokemon").value, 10);
-      const modelId = document.getElementById("selectAiModel").value;
+    function populateModalSelects(pokeId, modelId) {
+      document.getElementById("modalPokeSelect").innerHTML = POKEMON_24.map(p =>
+        `<option value="${p.id}" ${p.id === pokeId ? "selected" : ""}>No.${p.id}${p.name}</option>`
+      ).join("");
+      document.getElementById("modalModelSelect").innerHTML = FREE_AI_MODELS.map(m =>
+        `<option value="${m.id}" ${m.id === modelId ? "selected" : ""}>${m.label}</option>`
+      ).join("");
+    }
+
+    function saveStaffModal() {
+      const team = document.getElementById("modalTeamSelect").value;
+      const role = document.getElementById("modalRoleInput").value.trim() || "협업 스페셜리스트";
+      const collab = document.getElementById("modalCollabRole").value;
+      const pokeId = parseInt(document.getElementById("modalPokeSelect").value, 10);
       const pokeObj = POKEMON_24.find(p => p.id === pokeId);
+      const nickname = document.getElementById("modalNickInput").value.trim() || `${pokeObj.name}매니저`; const model = document.getElementById("modalModelSelect").value;  if (editingStaffId) { const emp = state.staff.find(s => s.id === editingStaffId); Object.assign(emp, { team, role, collab, pokeId, nickname, model }); addLog(`[인사발령] ${team} '${nickname}' (${model}) 교체 완료`);
+      } else {
+        state.staff.push({
+          id: "emp_" + Date.now(),
+          team, role, collab, pokeId, nickname, model,
+          status: "working",
+          task: `${team} 부서 내 병렬 협업 투입` }); addLog(`[자리증설] ${team}에 '${nickname}' (${role} · ${model}) 신규 배치`); }  saveState(); renderOffice(); renderStaffDirectory(); renderOrgChart(); closeModal("staffModal"); showToast("✅ 인사 반영 완료! [설정 GitHub 반영]을 누르면 실제 워크플로우에 적용됩니다."); }  function removeStaff(empId) { if (state.staff.length <= 5) { showToast("⚠️ 최소 5명의 부서 기본 인원은 유지해야 합니다."); return; } state.staff = state.staff.filter(s => s.id !== empId); saveState(); renderOffice(); renderStaffDirectory(); renderOrgChart(); showToast("🗑️ 해당 직원 자리가 정리되었습니다."); }  // Skills Management function renderSkills() { const list = document.getElementById("skillsList"); const activeSkill = state.skills.find(s => s.active) \vert{}\vert{} state.skills[0]; if (activeSkill) { document.getElementById("activeSkillBadge").textContent = `스킬: ${activeSkill.name}`;
+      }
 
-      document.getElementById("swapPreviewImg").src = getPokeArtUrl(pokeId);
-      document.getElementById("swapPokeNameLabel").textContent = `${pokeObj ? pokeObj.name : ""} (#${pokeId})`;
-      document.getElementById("swapModelLabel").textContent = `배정 엔진: ${modelId}`;
+      list.innerHTML = state.skills.map(sk => `
+        <div class="rounded-2xl border ${sk.active ? "border-indigo-500 bg-indigo-50/40" : "border-slate-200 bg-white"} p-4 space-y-2.5 flex flex-col justify-between">
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-sm text-slate-900">${sk.name}</span>
+              <span class="text-[11px] px-2 py-0.5 rounded-full ${sk.active ? "bg-indigo-600 text-white" : "bg-slate-100 text-slate-600"} font-bold">
+                ${sk.active ? "적용 중" : `${sk.duration}초`}
+              </span>
+            </div>
+            <div class="text-[11px] text-indigo-600 font-medium">비주얼: ${sk.visualStyle}</div>
+            <p class="text-xs text-slate-600 leading-relaxed">${sk.prompt}</p>
+          </div>
+          <div class="flex gap-2 pt-2">
+            <button onclick="activateSkill('${sk.id}')" class="flex-1 py-1.5 rounded-lg ${sk.active ? "bg-indigo-600 text-white" : "bg-slate-900 text-white"} text-xs font-semibold">
+              ${sk.active ? "✅ 현재 활성 스킬" : "이 스킬로 쇼츠 제작"}
+            </button>
+          </div>
+        </div>
+      `).join("");
     }
 
-    function confirmStaffSwap() {
-      const emp = state.staff.find(s => s.id === currentSwapEmpId);
-      if (!emp) return;
-
-      const newPokeId = parseInt(document.getElementById("selectPokemon").value, 10);
-      const newNickname = document.getElementById("inputNickname").value.trim() || emp.nickname;
-      const newModel = document.getElementById("selectAiModel").value;
-
-      emp.pokeId = newPokeId;
-      emp.nickname = newNickname;
-      emp.model = newModel;
-
-      const nowStr = new Date().toTimeString().slice(0, 5);
-      state.logs.unshift({ time: nowStr, text: `[인사발령] ${emp.team} '${emp.nickname}' (${emp.model}) 배치 완료` });
-
+    function activateSkill(skillId) {
+      state.skills.forEach(s => s.active = (s.id === skillId));
+      const sk = state.skills.find(s => s.id === skillId);
+      addLog(`[스킬변경] '${sk.name}' (${sk.duration}초 모드) 활성화`);
       saveState();
-      renderOffice();
-      renderStaffDirectory();
-      renderOrgChart();
-      closeModal("swapModal");
-      showToast(`✅ ${emp.nickname} (${emp.model}) 교체가 완료되었습니다.`);
+      renderSkills();
+      showToast(`🪄 '${sk.name}' 스킬이 선택되었습니다. GitHub에 반영해주세요!`); }  function addNewSkill() { const name = document.getElementById("skillNameInput").value.trim(); const duration = parseInt(document.getElementById("skillDurationInput").value, 10) \vert{}\vert{} 20; const visualStyle = document.getElementById("skillVisualInput").value.trim() \vert{}\vert{} "cinematic dynamic shots"; const prompt = document.getElementById("skillPromptInput").value.trim(); if (!name \vert{}\vert{} !prompt) { showToast("⚠️ 스킬 이름과 제작 지침을 입력해주세요."); return; } state.skills.forEach(s => s.active = false); state.skills.unshift({ id: "skill_" + Date.now(), name, duration, visualStyle, prompt, active: true }); document.getElementById("skillNameInput").value = ""; document.getElementById("skillPromptInput").value = ""; addLog(`[스킬추가] 새 제작 스킬 '${name}' 등록 및 활성화`);
+      saveState();
+      renderSkills();
+      showToast("✨ 새 스킬이 추가 및 활성화되었습니다!");
     }
 
-    // 최신 모델 동기화 버튼
-    function syncLatestModels() {
-      const nowStr = new Date().toTimeString().slice(0, 5);
-      state.logs.unshift({ time: nowStr, text: `[비서실] 최신 무료 AI 모델 카탈로그(Gemini 4 Hydrogen, Gemini 3.8 TTS, Groq 등 12종) 동기화 완료` });
+    // Approvals with Feedback
+    function renderApprovals() {
+      const container = document.getElementById("approvalList");
+      const pending = state.approvals.filter(a => a.status === "pending");
+      document.getElementById("navApprovalBadge").textContent = pending.length;
+      document.getElementById("kpiApproval").textContent = pending.length;
+
+      if (pending.length === 0) {
+        container.innerHTML = `<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-xs text-slate-500">🎉 현재 대기 중인 안건이 없습니다. 새 안건은 텔레그램과 GitHub 연동 시 자동 표시됩니다.</div>`;
+        return;
+      }
+
+      container.innerHTML = pending.map(item => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
+          <div class="flex justify-between items-start gap-3">
+            <div>
+              <span class="text-[11px] font-bold text-amber-600">${item.stage \vert{}\vert{} "승인 대기"} · ${item.created}</span>
+              <h4 class="font-bold text-sm text-slate-900 mt-0.5">${item.title}</h4>
+              <p class="text-xs text-slate-600 mt-1 whitespace-pre-line">${item.summary || ""}</p>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2 pt-2 border-t border-slate-100">
+            <input id="fb_${item.id}" type="text" placeholder="수정 의견 입력 (예: 첫 문장을 더 자극적으로 바꾸고 20초로 줄여줘)" class="flex-1 px-3 py-2 rounded-xl border border-slate-200 text-xs" />
+            <button onclick="submitFeedbackRevision('${item.id}')" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-semibold shrink-0">✏️ 의견 반영 재제작</button>
+            <button onclick="approveItem('${item.id}')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shrink-0">✅ 승인</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    async function submitFeedbackRevision(itemId) {
+      const item = state.approvals.find(a => a.id === itemId);
+      const fb = document.getElementById("fb_" + itemId).value.trim();
+      if (!fb) {
+        showToast("⚠️ 수정할 의견을 먼저 입력해주세요.");
+        return;
+      }
+      item.revision_note = fb;
+      addLog(`[의견수정] '${item.title.slice(0, 18)}...' → "${fb}" 반영 지시`); saveState(); await pushConfigToGitHub(fb); showToast("✏️ 수정 의견이 GitHub에 기록되어 재작업을 시작합니다!"); }  function approveItem(itemId) { const item = state.approvals.find(a => a.id === itemId); if (item) item.status = "approved"; state.kpis.done += 1; addLog(`[승인완료] '${item.title.slice(0, 20)}...' 최종 승인`);
       saveState();
+      renderApprovals();
       updateKpis();
-      renderStaffDirectory();
-      showToast("🔄 최신 무료 AI 모델 12종 카탈로그가 동기화되었습니다!");
+      showToast("✅ 승인 완료되었습니다.");
     }
 
-    // KST -> UTC Cron 변환기
+    // Schedules & Cron
     function kstToUtcCron(timeStr) {
-      const [hhStr, mmStr] = timeStr.split(":");
-      const kstHour = parseInt(hhStr, 10);
-      const kstMin = parseInt(mmStr, 10);
-      let utcHour = (kstHour - 9 + 24) % 24;
-      return `${kstMin} ${utcHour} * * *`;
+      const [hh, mm] = timeStr.split(":").map(Number);
+      const utcH = (hh - 9 + 24) % 24;
+      return `${mm}${utcH} * * *`;
     }
 
     function updateCronPreview() {
-      const timeVal = document.getElementById("newSchedTime").value || "07:00";
-      const cron = kstToUtcCron(timeVal);
-      const utcParts = cron.split(" ");
-      document.getElementById("cronPreviewText").textContent = `${cron} (매일 UTC ${String(utcParts[1]).padStart(2, "0")}:${String(utcParts[0]).padStart(2, "0")} 실행)`;
+      const val = document.getElementById("newSchedTime").value || "12:30";
+      document.getElementById("cronPreviewText").textContent = `cron: '${kstToUtcCron(val)}' (매일 KST ${val})`;
     }
 
     function renderSchedules() {
-      const list = document.getElementById("scheduleList");
-      list.innerHTML = state.schedules.map(s => `
-        <div class="schedule-item">
+      document.getElementById("scheduleList").innerHTML = state.schedules.map(s => `
+        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs">
           <div>
-            <div style="font-weight:700; font-size:0.92rem; margin-bottom:4px;">🕒 매일 ${s.timeKst} KST · ${s.title}</div>
-            <div><span class="cron-code">cron: '${s.cronUtc}'</span></div>
+            <div class="font-bold text-slate-900">🕒 매일 ${s.timeKst} KST · ${s.title}</div>
+            <div class="font-mono text-[11px] text-indigo-600 mt-0.5">cron: '${s.cronUtc}'</div>
           </div>
-          <button class="btn btn-sm" style="color:var(--accent-red);" onclick="deleteSchedule('${s.id}')">삭제</button>
+          <button onclick="deleteSchedule('${s.id}')" class="text-rose-600 font-semibold">삭제</button>
         </div>
       `).join("");
     }
 
     function addSchedule() {
-      const timeVal = document.getElementById("newSchedTime").value;
-      const titleVal = document.getElementById("newSchedTitle").value.trim();
-      if (!timeVal || !titleVal) {
-        showToast("⚠️ 실행 시간과 작업 제목을 모두 입력해주세요.");
-        return;
-      }
-
-      const cronUtc = kstToUtcCron(timeVal);
-      state.schedules.push({
-        id: "sch_" + Date.now(),
-        timeKst: timeVal,
-        title: titleVal,
-        cronUtc: cronUtc,
-        enabled: true
-      });
-
-      const nowStr = new Date().toTimeString().slice(0, 5);
-      state.logs.unshift({ time: nowStr, text: `[캘린더] 새 정기 예약 추가: 매일 ${timeVal} KST (UTC '${cronUtc}')` });
-
+      const timeKst = document.getElementById("newSchedTime").value;
+      const title = document.getElementById("newSchedTitle").value.trim();
+      if (!timeKst || !title) return showToast("⚠️ 시간과 제목을 입력하세요.");
+      state.schedules.push({ id: "sch_" + Date.now(), timeKst, title, cronUtc: kstToUtcCron(timeKst), enabled: true });
       document.getElementById("newSchedTitle").value = "";
+      addLog(`[스케줄] 매일 ${timeKst} KST 예약 추가`);
       saveState();
       renderSchedules();
-      updateKpis();
-      showToast(`📅 매일 ${timeVal} KST 예약이 추가되었습니다.`);
+      showToast("📅 스케줄이 추가되었습니다. [설정 GitHub 반영]을 눌러 워크플로우에 동기화하세요.");
     }
 
     function deleteSchedule(id) {
       state.schedules = state.schedules.filter(s => s.id !== id);
       saveState();
       renderSchedules();
-      showToast("🗑️ 예약 스케줄이 삭제되었습니다.");
     }
 
-    // Approval Inbox (결제함)
-    function renderApprovals() {
-      const container = document.getElementById("approvalList");
-      const pending = state.approvals.filter(a => a.status === "pending");
-
-      if (pending.length === 0) {
-        container.innerHTML = `<div class="panel-box" style="text-align:center; color:var(--text-sub); padding:32px;">🎉 현재 승인 대기 중인 쇼츠 안건이 없습니다.</div>`;
-        return;
-      }
-
-      container.innerHTML = pending.map(item => `
-        <div class="approval-card">
-          <div>
-            <span style="font-size:0.75rem; color:var(--accent-yellow); font-weight:700;">승인 대기 · ${item.created}</span>
-            <h4 style="margin:4px 0; font-size:0.96rem;">${item.title}</h4>
-            <span style="font-size:0.8rem; color:var(--text-sub);">담당: ${item.team} · Google Drive 초안 업로드 완료</span>
-          </div>
-          <div style="display:flex; gap:8px;">
-            <button class="btn btn-success btn-sm" onclick="handleApproval('${item.id}', 'approved')">✅ 승인 및 예약 게시</button>
-            <button class="btn btn-sm" style="color:var(--accent-red);" onclick="handleApproval('${item.id}', 'rejected')">↩️ 반려 (재제작)</button>
-          </div>
-        </div>
-      `).join("");
-    }
-
-    function handleApproval(id, decision) {
-      const target = state.approvals.find(a => a.id === id);
-      if (!target) return;
-      target.status = decision;
-
-      const nowStr = new Date().toTimeString().slice(0, 5);
-      if (decision === "approved") {
-        state.kpis.done += 1;
-        state.logs.unshift({ time: nowStr, text: `[결제완료] '${target.title.slice(0, 22)}...' 최종 승인` });
-        showToast("✅ 최종 승인 처리되었습니다.");
-      } else {
-        state.logs.unshift({ time: nowStr, text: `[반려] '${target.title.slice(0, 22)}...' 제작팀 수정 지시` });
-        showToast("↩️ 제작팀에 수정 반려 지시를 전달했습니다.");
-      }
-
-      saveState();
-      renderApprovals();
-      updateKpis();
-    }
-
-    // Org Chart (조직도)
     function renderOrgChart() {
       const teams = ["비서실", "리서치팀", "기획팀", "제작팀", "수익지원팀"];
-      const branchesHtml = teams.map(t => {
-        const members = state.staff.filter(s => s.team === t);
-        return `
-          <div class="org-branch">
-            <h4>${t}</h4>
-            ${members.map(m => `
-              <div class="org-member">
-                <span>${m.nickname} (${m.role})</span>
-                <span style="color:var(--accent-green); font-size:0.75rem;">${m.model}</span>
-              </div>
-            `).join("")}
-          </div>
-        `;
-      }).join("");
-
       document.getElementById("orgTreeContainer").innerHTML = `
-        <div class="org-ceo">
-          👑 1인 기업 대표 (최고 의사결정권자 · Telegram & Dashboard)
+        <div class="bg-slate-900 text-white rounded-2xl p-4 text-center font-bold text-sm shadow">
+          👑 1인 기업 대표 (의견 수정 · 최종 결제 · 스킬 지휘)
         </div>
-        <div class="org-branches">${branchesHtml}</div>
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-3">
+          ${teams.map(t => `
+            <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-2">
+              <div class="font-bold text-xs text-indigo-700 border-b border-slate-100 pb-2">${t}</div>
+              ${state.staff.filter(s => s.team === t).map(m => `
+                <div class="text-xs flex justify-between items-center py-1">
+                  <span class="font-medium text-slate-800">${m.nickname}</span>
+                  <span class="text-[10px] text-slate-500">${m.model}</span>
+                </div>
+              `).join("")}
+            </div>
+          `).join("")}
+        </div>
       `;
     }
 
-    // Build config.json Object
-    function buildConfigPayload() {
-      return {
-        updated_at_kst: new Date().toLocaleString("ko-KR", { timeZone: "Asia/Seoul" }),
-        repository: state.ghRepo,
-        schedules: state.schedules.map(s => ({
-          time_kst: s.timeKst,
-          cron_utc: s.cronUtc,
-          title: s.title,
-          enabled: s.enabled
-        })),
-        agents: state.staff.map(s => ({
-          id: s.id,
-          team: s.team,
-          role: s.role,
-          pokemon_id: s.pokeId,
-          nickname: s.nickname,
-          ai_model: s.model
-        }))
-      };
-    }
-
-    // Settings Modal
-    function openSettingsModal() {
-      document.getElementById("ghRepoInput").value = state.ghRepo;
-      document.getElementById("ghTokenInput").value = state.ghToken;
-      document.getElementById("ghPathInput").value = state.ghPath;
-      document.getElementById("configPreviewBox").textContent = JSON.stringify(buildConfigPayload(), null, 2);
-      document.getElementById("settingsModal").classList.add("open");
-    }
-
-    function closeModal(id) {
-      document.getElementById(id).classList.remove("open");
-    }
-
-    function saveGitHubSettings() {
-      state.ghRepo = document.getElementById("ghRepoInput").value.trim() || "youjee-choi/shorts-agency";
-      state.ghToken = document.getElementById("ghTokenInput").value.trim();
-      state.ghPath = document.getElementById("ghPathInput").value.trim() || "config.json";
-
-      localStorage.setItem("sa_gh_repo", state.ghRepo);
-      localStorage.setItem("sa_gh_token", state.ghToken);
-      localStorage.setItem("sa_gh_path", state.ghPath);
-
-      document.getElementById("repoBadge").textContent = `연결 저장소: ${state.ghRepo}`;
-      showToast("💾 GitHub 연동 정보가 브라우저 localStorage에 저장되었습니다.");
-    }
-
-    // Export config.json file download
-    function exportConfigJson() {
-      const jsonStr = JSON.stringify(buildConfigPayload(), null, 2);
-      const blob = new Blob([jsonStr], { type: "application/json" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "config.json";
-      a.click();
-      URL.revokeObjectURL(url);
-      showToast("📥 config.json 파일이 다운로드되었습니다.");
-    }
-
-    // Push config.json directly to GitHub Repository via REST API
-    async function pushConfigToGitHub() {
-      saveGitHubSettings();
-      if (!state.ghToken) {
-        showToast("⚠️ Fine-grained PAT 토큰을 먼저 입력해주세요.");
-        return;
-      }
-
-      const apiUrl = `https://api.github.com/repos/${state.ghRepo}/contents/${state.ghPath}`;
-      const contentStr = JSON.stringify(buildConfigPayload(), null, 2);
-      // UTF-8 Base64 encoding
-      const base64Content = btoa(unescape(encodeURIComponent(contentStr)));
-
-      try {
-        showToast("⏳ GitHub 저장소에 config.json 반영 중...");
-        let sha = null;
-        const getRes = await fetch(apiUrl, {
-          headers: {
-            "Authorization": `Bearer ${state.ghToken}`,
-            "Accept": "application/vnd.github+json"
-          }
-        });
-
-        if (getRes.ok) {
-          const existingData = await getRes.json();
-          sha = existingData.sha;
-        }
-
-        const bodyPayload = {
-          message: `chore(dashboard): update ${state.ghPath} via Office Dashboard`,
-          content: base64Content
-        };
-        if (sha) bodyPayload.sha = sha;
-
-        const putRes = await fetch(apiUrl, {
-          method: "PUT",
-          headers: {
-            "Authorization": `Bearer ${state.ghToken}`,
-            "Accept": "application/vnd.github+json",
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify(bodyPayload)
-        });
-
-        if (!putRes.ok) {
-          const errData = await putRes.json();
-          throw new Error(errData.message || `HTTP ${putRes.status}`);
-        }
-
-        const nowStr = new Date().toTimeString().slice(0, 5);
-        state.logs.unshift({ time: nowStr, text: `[GitHub 반영] ${state.ghRepo}/${state.ghPath} 자동 커밋 완료` });
-        saveState();
-        updateKpis();
-        showToast(`🚀 ${state.ghRepo}/${state.ghPath}에 성공적으로 반영되었습니다!`);
-      } catch (err) {
-        showToast(`❌ GitHub 반영 실패: ${err.message}`);
-      }
-    }
-
-    // Fetch Live Status from GitHub Actions Runs API
-    async function fetchGitHubLiveStatus(manualClick = false) {
-      const repo = state.ghRepo || "youjee-choi/shorts-agency";
-      const url = `https://api.github.com/repos/${repo}/actions/runs?per_page=20`;
-      const headers = { "Accept": "application/vnd.github+json" };
-      if (state.ghToken) {
-        headers["Authorization"] = `Bearer ${state.ghToken}`;
-      }
-
-      try {
-        if (manualClick) showToast("🔄 GitHub Actions 실시간 실행 내역 조회 중...");
-        const res = await fetch(url, { headers });
-        if (!res.ok) {
-          throw new Error(`HTTP ${res.status} (비공개 저장소인 경우 PAT 토큰 필요)`);
-        }
-
-        const data = await res.json();
-        const runs = data.workflow_runs || [];
-        const todayStr = new Date().toISOString().slice(0, 10);
-
-        let todayDone = 0;
-        let running = 0;
-        let failed = 0;
-
-        runs.forEach(r => {
-          const isToday = (r.created_at || "").startsWith(todayStr);
-          if (r.status === "in_progress" || r.status === "queued") {
-            running++;
-          } else if (r.conclusion === "success" && isToday) {
-            todayDone++;
-          } else if (r.conclusion === "failure" && isToday) {
-            failed++;
-          }
-        });
-
-        state.kpis.done = todayDone;
-        state.kpis.running = running;
-        state.kpis.blocked = failed;
-
-        // Update top gauges dynamically based on run count
-        const groqPct = Math.min(95, 10 + todayDone * 6);
-        const geminiPct = Math.min(95, 15 + todayDone * 8);
-        const drivePct = Math.min(95, 25 + todayDone * 3);
-
-        document.getElementById("gaugeGroqText").textContent = `${groqPct}% (${groqPct * 144} / 14,400)`;
-        document.getElementById("gaugeGroqBar").style.width = `${groqPct}%`;
-
-        document.getElementById("gaugeGeminiText").textContent = `${geminiPct}% (${geminiPct * 15} / 1,500)`;
-        document.getElementById("gaugeGeminiBar").style.width = `${geminiPct}%`;
-
-        document.getElementById("gaugeDriveText").textContent = `${drivePct}% (${(drivePct * 0.15).toFixed(1)} / 15 GB)`;
-        document.getElementById("gaugeDriveBar").style.width = `${drivePct}%`;
-
-        // Sync latest runs to directive log
-        if (runs.length > 0) {
-          const latestLogs = runs.slice(0, 5).map(r => {
-            const t = new Date(r.created_at).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" });
-            const st = r.status === "completed" ? (r.conclusion === "success" ? "✅ 성공" : "❌ 실패") : "⚙️ 실행 중";
-            return {
-              time: t,
-              text: `[Actions] ${r.name || "Shorts Workflow"} (#${r.run_number}) → ${st}`
-            };
-          });
-          state.logs = latestLogs;
-        }
-
-        const nowTime = new Date().toLocaleTimeString("ko-KR");
-        document.getElementById("lastSyncTime").textContent = `마지막 동기화: ${nowTime}`;
-        document.getElementById("ghRunSummary").textContent = `GitHub Actions 실시간 연동됨 (${repo} · 최근 ${runs.length}건 분석)`;
-
-        updateKpis();
-        if (manualClick) showToast("✅ GitHub Actions 실시간 현황이 반영되었습니다!");
-      } catch (err) {
-        document.getElementById("ghRunSummary").textContent = `오프라인/기본 모드 (${err.message})`;
-        if (manualClick) showToast(`⚠️ 조회 안내: ${err.message}`);
-      }
-    }
-
-    function simulateDirective() {
-      const nowStr = new Date().toTimeString().slice(0, 5);
-      state.kpis.running += 1;
-      state.logs.unshift({ time: nowStr, text: `[긴급지시] 대표님 즉시 제작 명령 하달 → 리서치·기획·제작팀 동시 가동` });
+    function addLog(text) {
+      const t = new Date().toTimeString().slice(0, 5);
+      state.logs.unshift({ time: t, text });
       saveState();
       updateKpis();
-      showToast("⚡ 긴급 쇼츠 제작 지시가 전 부서에 전달되었습니다!");
     }
 
-    // Initialize Dashboard on Load
-    window.addEventListener("DOMContentLoaded", () => {
-      document.getElementById("repoBadge").textContent = `연결 저장소: ${state.ghRepo}`;
-      renderOffice();
-      renderStaffDirectory();
-      renderSchedules();
-      renderApprovals();
-      renderOrgChart();
-      updateCronPreview();
+    function updateKpis() {
+      document.getElementById("kpiDone").textContent = state.kpis.done;
+      document.getElementById("kpiRunning").textContent = state.kpis.running;
+      document.getElementById("kpiBlocked").textContent = state.kpis.blocked;
+      document.getElementById("directiveLogList").innerHTML = state.logs.slice(0, 8).map(l =>
+        `<li class="flex justify-between border-b border-slate-800 pb-1"><span>${l.text}</span><span class="text-slate-500 ml-2">${l.time}</span></li>` ).join(""); }  // Build Unified config.json for Python Scripts function buildConfigPayload(pendingRevision = "") { const getTeamModels = (teamName) => state.staff.filter(s => s.team === teamName).map(s => ({ nickname: s.nickname, role: s.role, collab: s.collab \vert{}\vert{} "lead", model: s.model }));  const researchTeam = getTeamModels("리서치팀"); const planningTeam = getTeamModels("기획팀"); const productionTeam = getTeamModels("제작팀"); const activeSkill = state.skills.find(s => s.active) \vert{}\vert{} state.skills[0];  return { updated_at_kst: new Date().toLocaleString("ko-KR", { timeZone: "Asia/Seoul" }), research_model: researchTeam[0]?.model \vert{}\vert{} "gemini-4-hydrogen", planning_model: planningTeam[0]?.model \vert{}\vert{} "groq-llama-3.3-70b", tts_model: productionTeam.find(m => m.model.includes("tts"))?.model \vert{}\vert{} "gemini-3.8-flash-tts", team_collaboration: { secretary: getTeamModels("비서실"), research: researchTeam, planning: planningTeam, production: productionTeam, support: getTeamModels("수익지원팀") }, active_skill: activeSkill, skills_library: state.skills, schedules: state.schedules, pending_revision: pendingRevision, usage_stats: state.usage }; }  function openModal(id) { if (id === "settingsModal") { document.getElementById("ghRepoInput").value = state.ghRepo; document.getElementById("ghTokenInput").value = state.ghToken; document.getElementById("configPreviewBox").textContent = JSON.stringify(buildConfigPayload(), null, 2); } const el = document.getElementById(id); el.classList.remove("hidden"); el.classList.add("flex"); }  function closeModal(id) { const el = document.getElementById(id); el.classList.add("hidden"); el.classList.remove("flex"); }  function saveGitHubSettings() { state.ghRepo = document.getElementById("ghRepoInput").value.trim() \vert{}\vert{} "youjee-choi/shorts-agency"; state.ghToken = document.getElementById("ghTokenInput").value.trim(); localStorage.setItem("sa_gh_repo", state.ghRepo); localStorage.setItem("sa_gh_token", state.ghToken); document.getElementById("repoSubtitle").textContent = `연결 저장소: ${state.ghRepo}`;
+      showToast("💾 GitHub 연동 정보가 저장되었습니다.");
+    }
 
-      // 페이지 로드 시 GitHub Actions 실시간 현황 자동 조회
-      fetchGitHubLiveStatus(false);
-    });
-  </script>
-</body>
-</html>
+    async function pushConfigToGitHub(pendingRevision = "") {
+      if (!state.ghToken) {
+        openModal("settingsModal");
+        showToast("⚠️ 먼저 GitHub PAT 토큰을 입력하고 저장해주세요.");
+        return;
+      }
+      const apiUrl = `
