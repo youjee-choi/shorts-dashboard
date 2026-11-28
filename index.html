@@ -825,7 +825,7 @@
                     <div class="font-bold text-sm text-slate-900">${c.topic}</div>
                     <div class="text-xs text-slate-600 mt-1">${c.hook_idea || ""}</div>
                   </div>
-                  <button onclick="sendDashboardCommand('pick_topic', {index:${idx}})" class="w-full py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">이 주제로 제작 시작 (1차 승인)</button>
+                  <button onclick="sendDashboardCommand('pick_topic', {briefing_id:'${state.pipeline.briefing_id || ""}', index:${idx}}))" class="w-full py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">이 주제로 제작 시작 (1차 승인)</button>
                 </div>
               `).join("")}
             </div>
