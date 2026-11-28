@@ -37,7 +37,7 @@
         </div>
         <div>
           <div class="font-bold text-slate-900 text-sm sm:text-base leading-tight">AI 쇼츠 1인 기업</div>
-          <div class="text-[11px] text-slate-500" id="headerRepoSub">무료 툴 오케스트레이션 · 20초 고품질 스튜디오</div>
+          <div class="text-[11px] text-slate-500" id="headerRepoSub">무료 툴 오케스트레이션 · 20초 스튜디오 · 릴스/스레드</div>
         </div>
       </div>
 
@@ -50,6 +50,7 @@
           결제함
           <span id="navApprovalBadge" class="bg-rose-500 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold">2</span>
         </button>
+        <button data-tab="growth" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-700 hover:bg-emerald-50 transition">성장 피드백</button>
         <button data-tab="calendar" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">캘린더</button>
         <button data-tab="deploy" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition flex items-center gap-1">
           <i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub 연동
@@ -82,6 +83,7 @@
       <button data-tab="staff" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">직원 · 자리</button>
       <button data-tab="skills" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">쇼츠 스킬</button>
       <button data-tab="approvals" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">결제함</button>
+      <button data-tab="growth" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-700">성장 피드백</button>
       <button data-tab="calendar" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">캘린더</button>
       <button data-tab="deploy" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-indigo-700">GitHub 연동</button>
     </div>
@@ -148,15 +150,15 @@
         <div class="flex items-center justify-between mb-2.5">
           <div class="flex items-center gap-2">
             <span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span>
-            <span class="font-bold text-sm text-slate-900">20초 쇼츠 제작 스튜디오</span>
-            <span class="text-[11px] px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold">무료 툴 풀가동</span>
+            <span class="font-bold text-sm text-slate-900">20초 쇼츠 · 릴스/스레드</span>
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold">자동발행+그로스</span>
           </div>
           <span class="text-[11px] text-slate-400">20s 타겟</span>
         </div>
         <div class="space-y-2 text-xs">
           <div>
             <div class="flex justify-between text-slate-600 mb-1">
-              <span>오늘 쇼츠 생산·Actions 현황</span>
+              <span>오늘 쇼츠 생산·발행 현황</span>
               <span class="font-semibold text-slate-900" id="prodPctText">0%</span>
             </div>
             <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
@@ -164,14 +166,14 @@
             </div>
           </div>
           <div class="flex justify-between text-[11px] text-slate-500">
-            <span id="prodDetailText">Pixabay + edge-tts + FFmpeg</span>
+            <span id="prodDetailText">IG Reels + Threads 자동발행</span>
             <span id="actionsRunSummary">Actions 대기</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 1: OFFICE (사진형 / 지휘형) -->
+    <!-- TAB 1: OFFICE -->
     <section id="tab-office" class="tab-panel space-y-5">
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3">
@@ -190,7 +192,7 @@
           <div class="relative flex-1">
             <i data-lucide="sparkles" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
             <input id="orderInput" type="text"
-              placeholder="수석비서실장에게 지시하기... (예: 조회수 높은 재테크 레퍼런스 기반으로 20초 쇼츠 기획·제작해줘)"
+              placeholder="수석비서실장에게 지시하기... (예: 최근 조회수 높은 릴스·스레드 반응 분석해서 팔로워 늘릴 20초 쇼츠 만들어줘)"
               class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-slate-900 text-sm" />
           </div>
           <button type="submit" class="px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold flex items-center justify-center gap-2 shrink-0 transition">
@@ -200,23 +202,20 @@
         </form>
       </div>
 
-      <!-- 부서별 오피스 카드 -->
       <div id="officePhotoView" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
-      <!-- 지휘형 협업 파이프라인 -->
       <div id="officeCommandView" class="hidden bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
         <div class="flex items-center justify-between">
-          <div class="font-bold text-sm text-slate-900">부서 간 20초 쇼츠 협업 파이프라인</div>
-          <span class="text-xs text-slate-500">각 부서 산출물이 다음 부서 입력으로 자동 전달됩니다</span>
+          <div class="font-bold text-sm text-slate-900">부서 간 20초 쇼츠 · 릴스/스레드 · 그로스 협업 파이프라인</div>
+          <span class="text-xs text-slate-500">발행 후 조회수·관심도 분석 → 팔로우 성장 피드백 자동 순환</span>
         </div>
-        <div id="collaborationSteps" class="grid grid-cols-1 md:grid-cols-5 gap-3"></div>
+        <div id="collaborationSteps" class="grid grid-cols-1 md:grid-cols-6 gap-3"></div>
       </div>
 
-      <!-- 협업 & 지시 로그 -->
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
         <div class="flex items-center justify-between mb-3">
           <span class="font-bold text-sm text-slate-900">부서 협업 및 실행 로그</span>
-          <span class="text-xs text-slate-400" id="staffCountSummary">총 10명 근무 중</span>
+          <span class="text-xs text-slate-400" id="staffCountSummary">총 12명 근무 중</span>
         </div>
         <ul id="collabLogList" class="divide-y divide-slate-100 text-xs space-y-1"></ul>
       </div>
@@ -232,9 +231,9 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 class="font-bold text-base text-slate-900">부서별 직원 자리 추가 · 교체 · 협업 역할 설정</h2>
-          <p class="text-xs text-slate-500">부서별로 자리를 추가해 레퍼런스 분석, 후킹, 컷편집, 자막·음성 검수 인력을 세분화할 수 있습니다.</p>
+          <p class="text-xs text-slate-500">수익지원팀에 님피아소셜(릴스/스레드 발행)과 블래키그로스(조회수·팔로우 성장 분석)가 배치되어 있습니다.</p>
         </div>
-        <button onclick="openAddDeskForTeam('제작팀')" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold flex items-center gap-1.5">
+        <button onclick="openAddDeskForTeam('수익지원팀')" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold flex items-center gap-1.5">
           <i data-lucide="user-plus" class="w-4 h-4"></i> 부서 직원 자리 추가
         </button>
       </div>
@@ -250,8 +249,8 @@
             <p class="text-xs text-slate-500">활성화된 스킬은 <code>config.json</code>의 <code>active_skills</code>에 저장되어 20초 대본과 영상 렌더링 규칙에 반영됩니다.</p>
           </div>
           <div class="flex flex-wrap gap-1.5">
-            <button onclick="addPresetSkill('속도감 2배 컷전환 스킬', '장면당 2.5초 이내로 화면을 전환하고, 매 문장 핵심 단어 2개를 굵은 강조 자막으로 노출하세요.')" class="px-2.5 py-1 rounded-lg bg-violet-50 text-violet-700 text-[11px] font-semibold hover:bg-violet-100">+ 빠른 컷전환 프리셋</button>
-            <button onclick="addPresetSkill('시니어 큰자막·또렷한 호흡', '5060 시청자를 위해 한 줄 12자 이하 큰 자막을 사용하고, 신뢰감 있는 차분한 어조로 20초 내외 결론을 제시하세요.')" class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-[11px] font-semibold hover:bg-emerald-100">+ 5060 큰자막 프리셋</button>
+            <button onclick="addPresetSkill('팔로우 전환 20초 훅 스킬', '첫 2초에 문제 제기를 하고, 마지막 3초에 저장·팔로우 시 다음 편 핵심 체크리스트를 얻을 수 있다고 강조하세요.')" class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-[11px] font-semibold hover:bg-emerald-100">+ 팔로우 전환 훅 프리셋</button>
+            <button onclick="addPresetSkill('스레드 연계 대화유도 스킬', '릴스 핵심 요약과 함께 스레드 댓글로 질문·토론을 유도하는 한 줄을 포함하세요.')" class="px-2.5 py-1 rounded-lg bg-violet-50 text-violet-700 text-[11px] font-semibold hover:bg-violet-100">+ 스레드 연계 프리셋</button>
           </div>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
@@ -265,19 +264,56 @@
       <div id="skillsListGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     </section>
 
-    <!-- TAB 5: APPROVALS (1차/2차 승인 + 수정 의견 입력) -->
+    <!-- TAB 5: APPROVALS -->
     <section id="tab-approvals" class="tab-panel hidden space-y-4">
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h2 class="font-bold text-base text-slate-900">1차(기획)·2차(20초 영상) 결제함 — 승인 및 수정 의견 반영</h2>
-          <p class="text-xs text-slate-500">수정 의견을 입력하면 <code>config.json</code>의 <code>revision_notes</code>에 저장되어 다음 제작·재렌더링에 반영됩니다.</p>
+          <h2 class="font-bold text-base text-slate-900">1차(기획)·2차(20초 영상) 결제함 — 승인·수정·릴스/스레드 발행</h2>
+          <p class="text-xs text-slate-500">2차 승인 시 인스타그램 릴스와 스레드 자동 발행 파이프라인이 실행됩니다.</p>
         </div>
         <button onclick="addSampleApproval()" class="px-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold hover:bg-slate-50">+ 테스트 안건 추가</button>
       </div>
       <div id="approvalsContainer" class="space-y-3"></div>
     </section>
 
-    <!-- TAB 6: CALENDAR -->
+    <!-- TAB 6: GROWTH & ANALYTICS FEEDBACK -->
+    <section id="tab-growth" class="tab-panel hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="font-bold text-base text-slate-900">블래키그로스 — 쇼츠·릴스·스레드 조회수/관심도 분석 & 팔로우 성장 피드백</h2>
+            <p class="text-xs text-slate-500">발행 이력 및 <code>growth_report.json</code>을 기반으로 팔로우 증가 전략을 도출해 <code>config.json</code>의 <code>growth_feedback</code>에 반영합니다.</p>
+          </div>
+          <button onclick="generateGrowthFeedbackNow()" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">성장 피드백 갱신 & 저장</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-slate-500">누적 발행 건수</div>
+            <div id="growthPublishedCount" class="text-lg font-bold text-slate-900 mt-1">0건</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-slate-500">평균 예상 조회수</div>
+            <div id="growthAvgViews" class="text-lg font-bold text-indigo-700 mt-1">0회</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-slate-500">관심도(저장·댓글·공유)</div>
+            <div id="growthEngagementRate" class="text-lg font-bold text-emerald-700 mt-1">0%</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-slate-500">팔로우 전환 포인트</div>
+            <div id="growthFollowTip" class="text-xs font-bold text-slate-800 mt-1">시리즈형 고정 CTA</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="text-xs font-bold text-slate-900 mb-2">현재 활성화된 팔로우 성장 피드백 (다음 20초 대본·스킬에 자동 반영)</div>
+          <ul id="growthFeedbackList" class="space-y-2 text-xs"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 7: CALENDAR -->
     <section id="tab-calendar" class="tab-panel hidden space-y-4">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
         <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
@@ -300,7 +336,7 @@
       </div>
     </section>
 
-    <!-- TAB 7: GITHUB SYNC -->
+    <!-- TAB 8: GITHUB SYNC -->
     <section id="tab-deploy" class="tab-panel hidden space-y-4">
       <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4 text-sm text-slate-700">
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -310,11 +346,6 @@
             <button onclick="pushConfigToGh()" class="px-3.5 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700">GitHub에 즉시 커밋</button>
           </div>
         </div>
-        <ol class="list-decimal pl-5 space-y-1.5 text-xs leading-relaxed">
-          <li>우측 상단 <strong>API · GitHub</strong>에서 <code>owner/repo</code>와 Fine-grained PAT(<code>Contents: Read & Write</code>, <code>Actions: Read</code>)를 저장합니다.</li>
-          <li>직원 추가·교체, 스킬 추가, 1·2차 수정 의견 입력 후 <strong>GitHub 반영</strong>을 누르면 저장소의 <code>config.json</code>이 갱신됩니다.</li>
-          <li>워크플로우 실행 시 <code>status.json</code>과 GitHub Actions 실행 이력을 읽어 상단 API 한도 그래프가 자동 갱신됩니다.</li>
-        </ol>
         <div>
           <div class="text-xs font-bold text-slate-700 mb-1.5">현재 생성될 <code>config.json</code> 페이로드</div>
           <pre id="configJsonPreview" class="bg-slate-900 text-emerald-300 p-4 rounded-xl text-[11px] overflow-x-auto max-h-80"></pre>
@@ -402,17 +433,17 @@
             <option value="비서실">비서실</option>
             <option value="리서치팀">리서치팀</option>
             <option value="기획팀">기획팀</option>
-            <option value="제작팀" selected>제작팀</option>
-            <option value="수익지원팀">수익지원팀</option>
+            <option value="제작팀">제작팀</option>
+            <option value="수익지원팀" selected>수익지원팀</option>
           </select>
         </div>
         <div>
           <label class="block text-slate-600 mb-1">직책/역할</label>
-          <input id="newDeskRole" type="text" placeholder="예: 고조회 레퍼런스 분석관 / 20초 컷편집가" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+          <input id="newDeskRole" type="text" placeholder="예: 스레드 트렌드 큐레이터 / 팔로우 성장 코치" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
         <div>
           <label class="block text-slate-600 mb-1">닉네임</label>
-          <input id="newDeskNickname" type="text" placeholder="예: 개굴컷편집" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+          <input id="newDeskNickname" type="text" placeholder="예: 에브이그로스" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
         <div>
           <label class="block text-slate-600 mb-1">포켓몬</label>
@@ -424,7 +455,7 @@
         </div>
         <div>
           <label class="block text-slate-600 mb-1">협업 업무 내용</label>
-          <input id="newDeskCollab" type="text" placeholder="예: 상위 쇼츠 훅 분석 후 기획팀에 전달" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
+          <input id="newDeskCollab" type="text" placeholder="예: 발행 후 조회수·반응 분석 및 팔로우 유도 피드백" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
       </div>
       <div class="flex justify-end gap-2">
@@ -469,31 +500,33 @@
       "리서치팀": "기획팀",
       "기획팀": "제작팀",
       "제작팀": "수익지원팀",
-      "수익지원팀": "대표님 결제함"
+      "수익지원팀": "대표님 결제함·성장분석"
     };
 
     const INITIAL_AGENTS = [
-      { id: "a1", team: "비서실", role: "수석비서실장", nickname: "피카실장", pokeId: 25, model: "gemini-4-hydrogen", collab: "지시 접수 · 부서 조율 · 1·2차 승인 관리" },
+      { id: "a1", team: "비서실", role: "수석비서실장", nickname: "피카실장", pokeId: 25, model: "gemini-4-hydrogen", collab: "지시 접수 · 부서 조율 · 1·2차 승인 및 성장 피드백 관리" },
       { id: "a2", team: "리서치팀", role: "고조회 레퍼런스 분석관", nickname: "고라파덕분석", pokeId: 54, model: "yt-dlp-trends", collab: "조회수 상위 쇼츠 포맷·키워드 추출 → 기획팀 전달" },
       { id: "a3", team: "리서치팀", role: "실시간 이슈 수집관", nickname: "개굴탐정", pokeId: 658, model: "crawl4ai-scraper", collab: "세대별 급상승 뉴스 요약 → 기획팀 전달" },
       { id: "a4", team: "기획팀", role: "20초 후킹 대본작가", nickname: "가디안작가", pokeId: 282, model: "groq-llama-3.3-70b", collab: "3초 훅 + 20초 압축 대본 작성 → 제작팀 전달" },
-      { id: "a5", team: "기획팀", role: "스킬·톤 튜너", nickname: "에브이톤메이커", pokeId: 196, model: "gemini-3.5-flash-lite", collab: "활성 쇼츠 스킬 규칙·수정 의견 대본 반영" },
+      { id: "a5", team: "기획팀", role: "스킬·성장 튜너", nickname: "에브이스킬", pokeId: 196, model: "gemini-3.5-flash-lite", collab: "활성 스킬·수정 의견·성장 피드백 대본 반영" },
       { id: "a6", team: "제작팀", role: "비주얼 소스 큐레이터", nickname: "이브이비주얼", pokeId: 133, model: "pixabay-video-api", collab: "장면별 고화질 세로 영상/이미지 수급" },
-      { id: "a7", team: "제작팀", role: "성우·내레이션 디렉터", nickname: "푸린성우", pokeId: 39, model: "edge-tts-free", collab: "20초 호흡 맞춤 한국어 음성 생성" },
+      { id: "a7", team: "제작팀", role: "성우·내레이션 디렉터", nickname: "푸린보이스", pokeId: 39, model: "edge-tts-free", collab: "20초 호흡 맞춤 한국어 음성 생성" },
       { id: "a8", team: "제작팀", role: "수석 컷편집·자막감독", nickname: "리자몽감독", pokeId: 6, model: "ffmpeg-motion-studio", collab: "모션·색보정·가독성 자막 20초 렌더링" },
       { id: "a9", team: "제작팀", role: "품질·리듬 검수관", nickname: "루카리오QC", pokeId: 448, model: "pollinations-flux", collab: "밤티 방지 · 장면 전환·자막 싱크 검수 → 수익지원팀" },
-      { id: "a10", team: "수익지원팀", role: "업로드·성과 매니저", nickname: "잠만보매니저", pokeId: 143, model: "openrouter-free", collab: "드라이브 백업 · 2차 승인 · 릴스/스레드 발행" }
+      { id: "a10", team: "수익지원팀", role: "드라이브·성과 매니저", nickname: "잠만보성과", pokeId: 143, model: "openrouter-free", collab: "드라이브 백업 · 2차 승인 연계 · 발행 이력 관리" },
+      { id: "a11", team: "수익지원팀", role: "인스타·스레드 발행매니저", nickname: "님피아발행", pokeId: 700, model: "edge-tts-free", collab: "2차 승인 완료 시 인스타 릴스 + 스레드 동시 발행" },
+      { id: "a12", team: "수익지원팀", role: "그로스·팔로워분석관", nickname: "블래키팔로워", pokeId: 197, model: "openrouter-free", collab: "조회수·관심도 분석 및 팔로워 증가 피드백 하달" }
     ];
 
     const INITIAL_SKILLS = [
-      { id: "sk1", name: "20초 초압축 도파민 쇼츠", prompt: "전체 길이가 약 19~21초가 되도록 한국어 70~85자 내외(3~4문장)로 작성하고, 첫 2초 안에 숫자 또는 반전 훅을 배치하세요.", enabled: true },
-      { id: "sk2", name: "고조회 레퍼런스 벤치마크", prompt: "조회수 상위 쇼츠의 빠른 호흡, 직관적인 한 줄 결론, 마지막 재시청 유도 한 문장을 적용하세요.", enabled: true },
+      { id: "sk1", name: "20초 초압축 도파민 쇼츠", prompt: "전체 길이가 약 19~21초가 되도록 한국어 70~88자 내외(3~4문장)로 작성하고, 첫 2초 안에 숫자 또는 반전 훅을 배치하세요.", enabled: true },
+      { id: "sk2", name: "고조회 레퍼런스 벤치마크", prompt: "조회수 상위 쇼츠의 빠른 호흡, 직관적인 한 줄 결론, 마지막 재시청·팔로우 유도 한 문장을 적용하세요.", enabled: true },
       { id: "sk3", name: "시네마틱 자막·색보정 스타일", prompt: "배경 클립에 부드러운 줌/패닝과 살짝 어두운 색보정을 주고, 핵심 키워드가 돋보이는 굵은 자막을 넣으세요.", enabled: true }
     ];
 
     const INITIAL_APPROVALS = [
-      { id: "ap1", stage: "1차 기획안", age: "3040", title: "직장인 월급 방어 20초 루틴", draft: "[3040 · 재테크 · 20초 타겟]\n훅: 월급날 5분만 늦게 움직여도 연 40만원 새나갑니다.\n본문: 자동이체 순서만 바꿔도 고정비와 단기 지출을 동시에 줄일 수 있습니다.\nCTA: 오늘 바로 이체 순서부터 점검해보세요.", feedback: "" },
-      { id: "ap2", stage: "2차 20초 영상", age: "5060", title: "아침 피로 잡는 20초 습관", draft: "구글 드라이브 초안 준비됨 (약 20초 · 1080x1920 · 3클립 교차편집 · 자막 합성 완료)", feedback: "" }
+      { id: "ap1", stage: "1차 기획안", age: "3040", title: "직장인 월급 방어 20초 루틴", draft: "[3040 · 재테크 · 20초 타겟]\n훅: 월급날 5분만 늦게 움직여도 연 40만원 새나갑니다.\n본문: 자동이체 순서만 바꿔도 고정비와 단기 지출을 동시에 줄일 수 있습니다.\nCTA: 팔로우하고 다음 편 '통장 3분할 체크리스트' 받아보세요.", feedback: "" },
+      { id: "ap2", stage: "2차 20초 영상(릴스+스레드)", age: "5060", title: "아침 피로 잡는 20초 습관", draft: "구글 드라이브 초안 준비됨 (약 20초 · 1080x1920 · 승인 시 인스타 릴스 + 스레드 동시 발행)", feedback: "" }
     ];
 
     const INITIAL_SCHEDULES = [
@@ -506,8 +539,18 @@
       skills: JSON.parse(localStorage.getItem("ai1_skills")) || INITIAL_SKILLS,
       approvals: JSON.parse(localStorage.getItem("ai1_approvals")) || INITIAL_APPROVALS,
       schedules: JSON.parse(localStorage.getItem("ai1_schedules")) || INITIAL_SCHEDULES,
+      growthFeedback: JSON.parse(localStorage.getItem("ai1_growth_feedback")) || [
+        "첫 2초 숫자·반전 훅 유지 및 마지막 3초 '저장·팔로우' 유도 문장으로 완독률·팔로워 전환율 강화",
+        "스레드 본문은 20초 영상 핵심 요약 + 댓글/답글 유도 질문형으로 구성해 프로필 유입 확대"
+      ],
+      growthStats: JSON.parse(localStorage.getItem("ai1_growth_stats")) || {
+        publishedCount: 4,
+        avgViews: 3420,
+        engagementRate: "6.8%",
+        followTip: "연재 시리즈 번호(#1, #2) 표기"
+      },
       logs: JSON.parse(localStorage.getItem("ai1_logs")) || [
-        { time: "07:00", text: "비서실 · 리서치팀 · 기획팀 · 제작팀 · 수익지원팀 20초 쇼츠 협업 파이프라인 가동" }
+        { time: "09:57", text: "님피아소셜(릴스/스레드 발행) · 블래키그로스(조회수·팔로우 성장 분석) 배치 완료" }
       ],
       ghRepo: localStorage.getItem("ai1_gh_repo") || "youjee-choi/shorts-agency",
       ghToken: localStorage.getItem("ai1_gh_token") || "",
@@ -527,6 +570,8 @@
       localStorage.setItem("ai1_skills", JSON.stringify(state.skills));
       localStorage.setItem("ai1_approvals", JSON.stringify(state.approvals));
       localStorage.setItem("ai1_schedules", JSON.stringify(state.schedules));
+      localStorage.setItem("ai1_growth_feedback", JSON.stringify(state.growthFeedback));
+      localStorage.setItem("ai1_growth_stats", JSON.stringify(state.growthStats));
       localStorage.setItem("ai1_logs", JSON.stringify(state.logs));
       localStorage.setItem("ai1_quota", JSON.stringify(state.quota));
       updateConfigPreview();
@@ -620,14 +665,15 @@
       }).join("");
 
       const steps = [
-        { step: "1. 리서치팀 협업", desc: "yt-dlp·Crawl4AI로 인기 쇼츠 레퍼런스 및 세대별 급상승 이슈 수집" },
-        { step: "2. 기획팀 스킬 반영", desc: "활성 스킬 규칙 및 대표님 수정 의견을 반영해 20초 후킹 대본 생성" },
-        { step: "3. 제작팀 소스·성우", desc: "Pixabay 세로 영상·이미지 + edge-tts 한국어 내레이션 생성" },
-        { step: "4. 제작팀 20초 컷편집", desc: "FFmpeg 모션·색보정·가독성 자막 합성 및 밤티 품질 검수" },
-        { step: "5. 수익지원팀·결제함", desc: "구글 드라이브 보관 · 1·2차 승인 및 SNS 자동 발행" }
+        { step: "1. 리서치팀 협업", desc: "yt-dlp·Crawl4AI로 인기 쇼츠 레퍼런스 및 이슈 수집" },
+        { step: "2. 기획팀 스킬·피드백", desc: "활성 스킬·수정 의견·성장 피드백 반영 20초 대본" },
+        { step: "3. 제작팀 소스·성우", desc: "Pixabay/Pollinations + edge-tts 한국어 음성" },
+        { step: "4. 제작팀 20초 렌더링", desc: "FFmpeg 모션·색보정·자막 합성 및 품질 검수" },
+        { step: "5. 릴스·스레드 발행", desc: "2차 승인 시 인스타그램 릴스 + 스레드 동시 발행" },
+        { step: "6. 그로스 피드백 루프", desc: "조회수·관심도 분석 후 팔로우 증대 전략 반영" }
       ];
       document.getElementById("collaborationSteps").innerHTML = steps.map(s => `
-        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
           <div class="text-xs font-bold text-slate-900 mb-1">${s.step}</div>
           <div class="text-[11px] text-slate-600 leading-relaxed">${s.desc}</div>
         </div>
@@ -722,7 +768,7 @@
     }
 
     function openAddDeskForTeam(teamName) {
-      document.getElementById("newDeskTeam").value = teamName || "제작팀";
+      document.getElementById("newDeskTeam").value = teamName || "수익지원팀";
       document.getElementById("newDeskPoke").innerHTML = POKEMON_LIST.map(p => `<option value="${p.id}">${p.name} (#${p.id})</option>`).join("");
       document.getElementById("newDeskModel").innerHTML = FREE_TOOLS.map(m => `<option value="${m}">${m}</option>`).join("");
       openModal("addDeskModal");
@@ -811,12 +857,12 @@
           <pre class="text-xs bg-slate-50 p-3 rounded-xl whitespace-pre-wrap text-slate-700">${ap.draft}</pre>
           <div>
             <label class="block text-[11px] text-slate-500 mb-1">대표님 수정 의견 (저장 시 <code>config.json</code>의 <code>revision_notes</code>에 반영)</label>
-            <input id="fb_${ap.id}" type="text" value="${ap.feedback || ""}" placeholder="예: 20초에 맞춰 1문장 줄이고, 첫 2초 훅과 자막 대비를 더 강하게 수정해줘" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs" />
+            <input id="fb_${ap.id}" type="text" value="${ap.feedback || ""}" placeholder="예: 20초에 맞춰 1문장 줄이고, 팔로우 유도 CTA와 스레드 질문을 강화해줘" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs" />
           </div>
           <div class="flex flex-wrap gap-2 justify-end">
             <button onclick="submitRevision('${ap.id}', false)" class="px-3.5 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-semibold">의견 로컬 저장</button>
             <button onclick="submitRevision('${ap.id}', true)" class="px-3.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">의견 반영 & GitHub 커밋</button>
-            <button onclick="approveItem('${ap.id}')" class="px-4 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">승인 완료</button>
+            <button onclick="approveItem('${ap.id}')" class="px-4 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">승인(릴스·스레드 발행)</button>
           </div>
         </div>
       `).join("");
@@ -825,10 +871,10 @@
     function addSampleApproval() {
       state.approvals.unshift({
         id: "ap_" + Date.now(),
-        stage: "1차 기획안",
+        stage: "2차 20초 영상(릴스+스레드)",
         age: "20대",
         title: "사회초년생 통장 쪼개기 20초 요약",
-        draft: "[20대 · 재테크 · 20초 타겟]\n훅: 월급 250만원으로 1년에 1,000만원 모으는 통장 구조.\n본문: 급여통장·고정비·비상금 3개로 자동분리만 해두면 과소비가 차단됩니다.\nCTA: 지금 바로 자동이체일 3개부터 통일하세요.",
+        draft: "구글 드라이브 초안 준비됨 (약 20초 · 1080x1920 · 승인 시 인스타 릴스 + 스레드 동시 발행)",
         feedback: ""
       });
       persist();
@@ -857,15 +903,53 @@
     function approveItem(id) {
       const ap = state.approvals.find(x => x.id === id);
       state.approvals = state.approvals.filter(x => x.id !== id);
-      if (ap?.stage.includes("2차")) {
+      if (ap?.stage.includes("2차") || ap?.stage.includes("릴스")) {
         state.quota.shortsCount += 1;
+        state.growthStats.publishedCount += 1;
+        state.growthStats.avgViews += 650;
       }
       persist();
       renderApprovals();
       renderOffice();
       renderQuota();
-      addLog(`[승인완료] ${ap?.stage || ""} '${ap?.title || ""}' 승인 처리`);
-      showToast("승인 완료되었습니다.");
+      renderGrowth();
+      addLog(`[승인·발행] '${ap?.title || ""}' 승인 → 님피아소셜 릴스+스레드 발행 및 블래키그로스 분석 큐 등록`);
+      showToast("승인 완료! 릴스·스레드 발행 및 그로스 분석에 반영되었습니다.");
+    }
+
+    function renderGrowth() {
+      document.getElementById("growthPublishedCount").textContent = `${state.growthStats.publishedCount}건`;
+      document.getElementById("growthAvgViews").textContent = `${Number(state.growthStats.avgViews || 0).toLocaleString()}회`;
+      document.getElementById("growthEngagementRate").textContent = state.growthStats.engagementRate || "6.8%";
+      document.getElementById("growthFollowTip").textContent = state.growthStats.followTip || "연재 시리즈 고정 CTA";
+
+      document.getElementById("growthFeedbackList").innerHTML = (state.growthFeedback || []).map((item, idx) => `
+        <li class="p-3 rounded-xl bg-emerald-50/60 border border-emerald-200 flex items-center justify-between gap-2">
+          <span class="text-slate-800"><strong>피드백 #${idx + 1}:</strong> ${item}</span>
+          <button onclick="removeGrowthFeedback(${idx})" class="text-[11px] text-rose-600 hover:underline shrink-0">삭제</button>
+        </li>
+      `).join("");
+    }
+
+    function generateGrowthFeedbackNow() {
+      const tips = [
+        "조회수 대비 팔로우 전환을 위해 영상 마지막 2초에 '내일 2편에서 이어집니다. 팔로우로 놓치지 마세요' 문구를 고정하세요.",
+        "스레드에는 영상 본문 전체를 복붙하지 말고, 핵심 인사이트 1줄 + 시청자 의견 묻는 질문으로 답글 유입을 늘리세요.",
+        "20초 길이에서 0~3초 훅의 문장 길이를 14자 이내로 줄여 이탈률을 낮추고 완독률을 끌어올리세요."
+      ];
+      const nextTip = tips[state.growthFeedback.length % tips.length];
+      state.growthFeedback.unshift(nextTip);
+      state.growthFeedback = state.growthFeedback.slice(0, 6);
+      persist();
+      renderGrowth();
+      addLog(`[그로스분석] 블래키그로스 팔로우 증대 피드백 생성: "${nextTip}"`);
+      showToast("팔로우 성장 피드백이 갱신되었습니다.");
+    }
+
+    function removeGrowthFeedback(idx) {
+      state.growthFeedback.splice(idx, 1);
+      persist();
+      renderGrowth();
     }
 
     function renderSchedules() {
@@ -911,6 +995,7 @@
         planning_model: planner.model || "groq-llama-3.3-70b",
         voice_model: voice.model || "edge-tts-free",
         editor_model: editor.model || "ffmpeg-motion-studio",
+        growth_feedback: state.growthFeedback,
         active_skills: enabledSkills.map(s => ({ name: s.name, prompt: s.prompt })),
         revision_notes: state.approvals
           .filter(a => a.feedback && a.feedback.trim())
@@ -935,7 +1020,7 @@
       localStorage.setItem("ai1_gh_repo", state.ghRepo);
       localStorage.setItem("ai1_gh_token", state.ghToken);
       localStorage.setItem("ai1_gh_status_path", state.ghStatusPath);
-      document.getElementById("headerRepoSub").textContent = `${state.ghRepo} · 20초 고품질 스튜디오`;
+      document.getElementById("headerRepoSub").textContent = `${state.ghRepo} · 20초 스튜디오 · 릴스/스레드`;
       updateConfigPreview();
       showToast("GitHub 설정 저장 완료");
     }
@@ -969,10 +1054,10 @@
         const put = await fetch(url, {
           method: "PUT",
           headers,
-          body: JSON.stringify({ message: "chore: sync config.json from dashboard", content, ...(sha ? { sha } : {}) })
+          body: JSON.stringify({ message: "chore: sync config.json with growth feedback and staff", content, ...(sha ? { sha } : {}) })
         });
         if (!put.ok) throw new Error(`HTTP ${put.status}`);
-        addLog(`[GitHub] ${state.ghRepo}/config.json 커밋 완료 (스킬 ${state.skills.filter(s => s.enabled).length}개 반영)`);
+        addLog(`[GitHub] ${state.ghRepo}/config.json 커밋 완료 (직원 ${state.agents.length}명 · 성장 피드백 ${state.growthFeedback.length}건)`);
         showToast("GitHub에 config.json 반영 성공!");
       } catch (e) {
         showToast(`반영 실패: ${e.message}`);
@@ -984,7 +1069,6 @@
       if (state.ghToken) headers["Authorization"] = `Bearer ${state.ghToken}`;
 
       try {
-        // 1) status.json에서 API 한도/사용량 읽기
         const stUrl = `https://api.github.com/repos/${state.ghRepo}/contents/${state.ghStatusPath}?ref=main`;
         const stRes = await fetch(stUrl, { headers });
         if (stRes.ok) {
@@ -1003,7 +1087,22 @@
           }
         }
 
-        // 2) Actions 최근 실행 조회 및 한도 그래프 보정
+        const grUrl = `https://api.github.com/repos/${state.ghRepo}/contents/growth_report.json?ref=main`;
+        const grRes = await fetch(grUrl, { headers });
+        if (grRes.ok) {
+          const grJson = await grRes.json();
+          const gr = JSON.parse(decodeURIComponent(escape(atob(grJson.content.replace(/\n/g, "")))));
+          state.growthStats = {
+            publishedCount: gr.published_count ?? state.growthStats.publishedCount,
+            avgViews: gr.avg_views ?? state.growthStats.avgViews,
+            engagementRate: gr.engagement_rate ?? state.growthStats.engagementRate,
+            followTip: gr.follow_tip ?? state.growthStats.followTip
+          };
+          if (Array.isArray(gr.recommendations) && gr.recommendations.length > 0) {
+            state.growthFeedback = gr.recommendations;
+          }
+        }
+
         const actRes = await fetch(`https://api.github.com/repos/${state.ghRepo}/actions/runs?per_page=10`, { headers });
         if (actRes.ok) {
           const runs = (await actRes.json()).workflow_runs || [];
@@ -1021,8 +1120,9 @@
         }
         persist();
         renderQuota();
+        renderGrowth();
         document.getElementById("lastSyncLabel").textContent = `동기화: ${new Date().toLocaleTimeString("ko-KR")}`;
-        showToast("GitHub 현황 동기화 완료");
+        showToast("GitHub 현황 및 그로스 리포트 동기화 완료");
       } catch (e) {
         document.getElementById("lastSyncLabel").textContent = "로컬 데이터 표시 중";
       }
@@ -1035,12 +1135,12 @@
       renderStaffGrid();
       renderSkills();
       renderApprovals();
+      renderGrowth();
       renderSchedules();
       renderLogs();
       updateConfigPreview();
     }
 
-    // Events
     document.querySelectorAll(".tab-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         switchTab(btn.dataset.tab);
@@ -1075,7 +1175,7 @@
       state.quota.groqCalls += 1;
       persist();
       renderQuota();
-      addLog(`[비서실 지시] "${text}" → 리서치·기획·제작팀 20초 쇼츠 협업 하달`);
+      addLog(`[비서실 지시] "${text}" → 리서치·기획·제작·그로스팀 협업 하달`);
       inp.value = "";
       showToast("지시가 비서실 및 관련 부서에 전달되었습니다.");
     });
@@ -1130,11 +1230,11 @@
       document.getElementById("ghRepoField").value = state.ghRepo;
       document.getElementById("ghTokenField").value = state.ghToken;
       document.getElementById("ghStatusPathField").value = state.ghStatusPath;
-      document.getElementById("headerRepoSub").textContent = `${state.ghRepo} · 20초 고품질 스튜디오`;
+      document.getElementById("headerRepoSub").textContent = `${state.ghRepo} · 20초 스튜디오 · 릴스/스레드`;
       renderAll();
       lucide.createIcons();
       syncFromGitHub();
-      setInterval(syncFromGitHub, 180000); // 3분마다 자동 현황 동기화
+      setInterval(syncFromGitHub, 180000);
     });
   </script>
 </body>
