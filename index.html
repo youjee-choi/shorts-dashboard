@@ -12,6 +12,8 @@
     .tab-btn.active { background-color: #0f172a; color: #ffffff; }
     .toast-enter { animation: slideUp 0.25s ease-out forwards; }
     @keyframes slideUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes activeGlow { 0%, 100% { box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.35); } 50% { box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.18); } }
+    .agent-working { animation: activeGlow 1.6s infinite; }
     .blog-preview h2 { font-size: 1.15rem; font-weight: 700; margin: 1.1rem 0 0.5rem; color: #0f172a; border-left: 4px solid #4f46e5; padding-left: 0.6rem; }
     .blog-preview h3 { font-size: 1rem; font-weight: 700; margin: 0.85rem 0 0.4rem; color: #1e293b; }
     .blog-preview p { font-size: 0.88rem; line-height: 1.75; margin-bottom: 0.7rem; color: #334155; }
@@ -139,6 +141,23 @@
         </div>
         <div id="modelLastSyncText" class="text-xs font-bold text-slate-800 mt-1">점검 대기</div>
         <div id="lastSyncLabel" class="text-[11px] text-slate-500 mt-2">대시보드 동기화 대기</div>
+      </div>
+    </section>
+
+    <!-- Live Agent Activity Monitor Banner -->
+    <section id="liveActivityBanner" class="bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-sm flex flex-col gap-2">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span id="liveDot" class="w-2.5 h-2.5 rounded-full bg-slate-300 shrink-0"></span>
+          <span id="liveHeadline" class="font-bold text-slate-700 truncate">현재 모든 직원이 대기 중입니다. (지시 또는 승인 시 실시간 작업 현황 표시)</span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0 text-[11px] text-slate-500">
+          <span id="livePctBadge" class="hidden px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-bold">0%</span>
+          <span id="liveTimeText">-</span>
+        </div>
+      </div>
+      <div id="liveProgressWrap" class="hidden w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+        <div id="liveProgressBar" class="h-full bg-gradient-to-r from-emerald-500 to-indigo-500 rounded-full transition-all duration-500" style="width:0%"></div>
       </div>
     </section>
 
@@ -362,7 +381,7 @@
           <input id="ghPublicRepoField" type="text" placeholder="예: youjee-choi/shorts-dashboard" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
         <div>
-          <label class="block text-slate-700 font-semibold mb-1">3) GitHub PAT 토큰 (비공개+공개 모두 Contents: Read and write, 즉시실행 시 Actions: Read and write)</label>
+          <label class="block text-slate-700 font-semibold mb-1">3) GitHub PAT 토큰 (비공개+공개 모두 Contents & Actions: Read and write)</label>
           <input id="ghTokenField" type="password" placeholder="github_pat_..." class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
       </div>
@@ -546,6 +565,8 @@
       manifestItems: [],
       revisionNotes: [],
       pendingOrders: [],
+      liveStatus: { state: "idle", agent_id: "", agent_nickname: "", team: "", task: "대기 중", progress_pct: 0, updated_at_kst: "" },
+      wasRunning: false,
       errorLogs: { updated_at_kst: "", errors: [] },
       modelRegistry: { models: {}, discovered: {} },
       growthReport: { published_count: 0, avg_reach: 0, engagement_rate: "0%", updated_at_kst: "-", recommendations: [], recent_comments: [] },
@@ -556,6 +577,7 @@
     let swapTargetId = null;
     let editSkillId = null;
     let activeBlogData = null;
+    let pollTimer = null;
 
     function addLog(msg) {
       const t = new Date().toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" });
@@ -624,6 +646,103 @@
         return items;
       } catch (_) {
         return [];
+      }
+    }
+
+    async function checkActionsBootingFallback() {
+      if (!state.ghToken) return null;
+      try {
+        const res = await fetch(`https://api.github.com/repos/${state.privateRepo}/actions/runs?status=in_progress&per_page=3&t=${Date.now()}`, {
+          headers: { "Authorization": `Bearer ${state.ghToken}`, "Accept": "application/vnd.github+json" },
+          cache: "no-store"
+        });
+        if (!res.ok) return null;
+        const data = await res.json();
+        const run = (data.workflow_runs || [])[0];
+        if (!run) return null;
+        return {
+          state: "running",
+          agent_id: "a2",
+          agent_nickname: "메타동기",
+          team: "비서실",
+          task: `GitHub 서버 환경 준비 중 (${run.name} 실행 중 · 폰트/브라우저 로딩)...`,
+          progress_pct: 8,
+          updated_at_kst: new Date().toLocaleTimeString("ko-KR")
+        };
+      } catch (_) {
+        return null;
+      }
+    }
+
+    async function pollLiveStatus() {
+      try {
+        let live = await fetchRepoJson(state.publicRepo, "public_data/live_status.json");
+        if (!live) {
+          const res = await fetch(`public_data/live_status.json?t=${Date.now()}`, { cache: "no-store" });
+          if (res.ok) live = await res.json();
+        }
+        if (!live || live.state !== "running") {
+          const booting = await checkActionsBootingFallback();
+          if (booting) {
+            live = booting;
+          }
+        }
+        if (live) {
+          const nowRunning = live.state === "running";
+          const finishedJustNow = state.wasRunning && !nowRunning;
+          state.wasRunning = nowRunning;
+          state.liveStatus = live;
+          renderLiveBanner();
+          renderOffice();
+          if (finishedJustNow) {
+            addLog("[실시간] 작업이 완료되어 최신 결과를 자동 동기화합니다.");
+            await syncFromGitHub();
+          }
+          scheduleNextPoll(nowRunning ? 6000 : 25000);
+          return;
+        }
+      } catch (e) {
+        console.log("live_status poll skipped:", e);
+      }
+      scheduleNextPoll(25000);
+    }
+
+    function scheduleNextPoll(delayMs) {
+      if (pollTimer) clearTimeout(pollTimer);
+      pollTimer = setTimeout(pollLiveStatus, delayMs);
+    }
+
+    function renderLiveBanner() {
+      const lv = state.liveStatus || {};
+      const running = lv.state === "running";
+      const banner = document.getElementById("liveActivityBanner");
+      const dot = document.getElementById("liveDot");
+      const headline = document.getElementById("liveHeadline");
+      const pctBadge = document.getElementById("livePctBadge");
+      const wrap = document.getElementById("liveProgressWrap");
+      const bar = document.getElementById("liveProgressBar");
+      const timeEl = document.getElementById("liveTimeText");
+
+      if (running) {
+        banner.className = "bg-emerald-50/80 rounded-2xl border border-emerald-300 px-4 py-3 shadow-sm flex flex-col gap-2";
+        dot.className = "w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping shrink-0";
+        const who = lv.agent_nickname ? `[${lv.team}] ${lv.agent_nickname}` : "AI 직원";
+        const topicTag = lv.topic ? ` (${lv.topic.slice(0, 22)})` : "";
+        headline.className = "font-bold text-emerald-900 truncate";
+        headline.textContent = `${who}${topicTag} — ${lv.task || "작업 중..."}`;
+        pctBadge.classList.remove("hidden");
+        pctBadge.textContent = `${lv.progress_pct || 10}%`;
+        wrap.classList.remove("hidden");
+        bar.style.width = `${Math.max(5, Math.min(100, lv.progress_pct || 10))}%`;
+        timeEl.textContent = lv.updated_at_kst || "";
+      } else {
+        banner.className = "bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-sm flex flex-col gap-2";
+        dot.className = "w-2.5 h-2.5 rounded-full bg-slate-300 shrink-0";
+        headline.className = "font-medium text-slate-600 truncate";
+        headline.textContent = "현재 모든 직원이 대기 중입니다. (지시·제작·발행 시 일하는 직원이 실시간 표시됩니다)";
+        pctBadge.classList.add("hidden");
+        wrap.classList.add("hidden");
+        timeEl.textContent = lv.updated_at_kst ? `마지막 완료: ${lv.updated_at_kst}` : "-";
       }
     }
 
@@ -775,17 +894,19 @@
         requested_at_kst: new Date().toLocaleString("sv-SE", { timeZone: "Asia/Seoul" })
       };
       try {
-        // 지시마다 고유 파일(state/commands/cmd_*.json)을 생성하므로 절대 덮어쓰기/충돌이 발생하지 않음
         await putRepoJson(state.privateRepo, `state/commands/${cmdId}.json`, cmdPayload, `chore: enqueue ${action}`);
         const dispatched = await tryDispatchCheckApproval();
         if (action === "revision_note") {
           state.pendingOrders.push(cmdPayload);
           renderOffice();
         }
-        addLog(`[명령전송] '${action}' 접수 완료 (${dispatched ? "즉시 실행 시작 · 30초~2분 후 동기화" : "최대 5분 이내 자동 실행"})`);
+        if (dispatched) {
+          setTimeout(pollLiveStatus, 2500);
+        }
+        addLog(`[명령전송] '${action}' 접수 완료 (${dispatched ? "즉시 실행 시작 · 실시간 현황판 확인" : "최대 5분 이내 자동 실행"})`);
         showToast(dispatched
-          ? "수석비서실장이 지금 바로 처리를 시작했습니다! 잠시 후 동기화 또는 텔레그램을 확인하세요."
-          : "지시가 안전하게 접수되었습니다! (최대 5분 이내 자동 처리 후 텔레그램으로 알려드립니다)");
+          ? "지금 바로 실행을 시작했습니다! 상단 실시간 현황판에서 일하는 직원을 확인하세요."
+          : "지시가 안전하게 접수되었습니다! (최대 5분 이내 자동 처리)");
       } catch (e) {
         showToast(`명령 전송 실패: ${e.message}`);
       }
@@ -926,7 +1047,7 @@
 
       const m = state.modelRegistry.models || {};
       document.getElementById("groqModelBadge").textContent = m.groq?.primary || "llama-3.3-70b";
-      document.getElementById("geminiModelBadge").textContent = m.gemini?.primary || "gemini-2.5-flash";
+      document.getElementById("geminiModelBadge").textContent = m.gemini?.primary || "gemini-4-hydrogen";
       document.getElementById("modelLastSyncText").textContent = state.modelRegistry.last_checked_kst || "매주 월요일 자동점검";
     }
 
@@ -935,6 +1056,10 @@
       document.getElementById("activeSkillPill").textContent = `활성 스킬: ${activeCnt}개`;
       document.getElementById("revisionCountPill").textContent = `전달된 지시: ${state.revisionNotes.length}건`;
       document.getElementById("staffCountSummary").textContent = `총 ${state.agents.length}명 근무 중`;
+
+      const lv = state.liveStatus || {};
+      const activeId = lv.state === "running" ? lv.agent_id : "";
+      const activeNick = lv.state === "running" ? lv.agent_nickname : "";
 
       const pendingHtml = (state.pendingOrders || []).map(p => `
         <li class="p-2.5 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-between gap-2">
@@ -970,27 +1095,37 @@
 
       document.getElementById("officePhotoView").innerHTML = TEAMS.map(team => {
         const members = state.agents.filter(a => a.team === team);
+        const teamWorking = members.some(m => (activeId && m.id === activeId) || (activeNick && m.nickname === activeNick));
         return `
-          <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-2.5">
+          <div class="bg-white rounded-2xl border ${teamWorking ? "border-emerald-400 ring-2 ring-emerald-100" : "border-slate-200"} p-4 shadow-sm space-y-2.5 transition">
             <div class="flex items-center justify-between border-b border-slate-100 pb-2">
               <div class="flex items-center gap-2">
                 <span class="font-bold text-sm text-slate-900">${team}</span>
-                <span class="text-[11px] px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 font-semibold">${members.length}명</span>
+                <span class="text-[11px] px-2 py-0.5 rounded-full ${teamWorking ? "bg-emerald-100 text-emerald-700" : "bg-slate-100 text-slate-600"} font-semibold">${teamWorking ? "🟢 가동 중" : `${members.length}명`}</span>
               </div>
               <button onclick="openAddDeskForTeam('${team}')" class="text-[11px] px-2 py-1 rounded-lg bg-indigo-50 text-indigo-700 font-semibold">+ 추가</button>
             </div>
-            ${members.map(m => `
-              <div class="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-50 border border-slate-100">
-                <div class="flex items-center gap-2.5 min-w-0">
-                  <img src="${pokeImg(m.pokeId)}" class="w-9 h-9 rounded-lg bg-white p-0.5 border object-contain shrink-0" />
-                  <div class="min-w-0">
-                    <div class="text-xs font-bold text-slate-900 truncate">${m.nickname} <span class="font-normal text-slate-500">· ${m.role}</span></div>
-                    <div class="text-[10px] text-indigo-600 font-mono truncate">${m.model}</div>
+            ${members.map(m => {
+              const isWorking = (activeId && m.id === activeId) || (activeNick && m.nickname === activeNick);
+              return `
+                <div class="p-2 rounded-xl ${isWorking ? "bg-emerald-50 border-2 border-emerald-400 agent-working" : "bg-slate-50 border border-slate-100"} space-y-1.5 transition">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <img src="${pokeImg(m.pokeId)}" class="w-9 h-9 rounded-lg bg-white p-0.5 border object-contain shrink-0" />
+                      <div class="min-w-0">
+                        <div class="text-xs font-bold text-slate-900 truncate flex items-center gap-1.5">
+                          <span>${m.nickname}</span>
+                          ${isWorking ? `<span class="px-1.5 py-0.5 rounded-full bg-emerald-600 text-white text-[9px] font-bold animate-pulse">작업 중</span>` : `<span class="font-normal text-slate-500">· ${m.role}</span>`}
+                        </div>
+                        <div class="text-[10px] text-indigo-600 font-mono truncate">${m.model}</div>
+                      </div>
+                    </div>
+                    <button onclick="openSwapModal('${m.id}')" class="px-2 py-1 rounded-lg bg-white border text-[11px] font-semibold shrink-0">수정</button>
                   </div>
+                  ${isWorking ? `<div class="text-[11px] text-emerald-800 bg-white/90 px-2.5 py-1.5 rounded-lg border border-emerald-200 font-medium">💬 ${escapeHtml(lv.task || "작업 처리 중...")}</div>` : ""}
                 </div>
-                <button onclick="openSwapModal('${m.id}')" class="px-2 py-1 rounded-lg bg-white border text-[11px] font-semibold shrink-0">수정</button>
-              </div>
-            `).join("")}
+              `;
+            }).join("")}
           </div>
         `;
       }).join("");
@@ -1471,10 +1606,12 @@
       localStorage.setItem("ai2_gh_token", state.ghToken);
       closeModal("settingsModal");
       syncFromGitHub();
+      pollLiveStatus();
     }
 
     function renderAll() {
       renderTopStats();
+      renderLiveBanner();
       renderErrors();
       renderOffice();
       renderApprovals();
@@ -1510,7 +1647,7 @@
       document.getElementById("ghTokenField").value = state.ghToken;
       openModal("settingsModal");
     });
-    document.getElementById("syncLiveBtn").addEventListener("click", syncFromGitHub);
+    document.getElementById("syncLiveBtn").addEventListener("click", () => { syncFromGitHub(); pollLiveStatus(); });
     document.getElementById("pushQuickBtn").addEventListener("click", pushConfigToPrivate);
 
     document.getElementById("orderForm").addEventListener("submit", async (e) => {
@@ -1581,6 +1718,7 @@
       renderAll();
       lucide.createIcons();
       syncFromGitHub();
+      pollLiveStatus();
       setInterval(syncFromGitHub, 180000);
     });
   </script>
