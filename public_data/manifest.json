@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-11-29 09:24:20",
+  "updated_at_kst": "2026-11-29 19:17:23",
   "items": [
     {
       "job_id": "pkg_20261128_224459_2",
@@ -70,6 +70,20 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_092400_4/slide_06.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261129_191701_9",
+      "title": "서울 버리고 동해로 간 AI 데이터센터의 진짜 이유",
+      "created_at_kst": "2026-11-29 19:17:23",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_191701_9/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_191701_9/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_191701_9/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_191701_9/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_191701_9/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_191701_9/slide_06.jpg"
+      ],
+      "published": false
     }
   ]
 }
