@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-11-29 08:00:37",
+  "updated_at_kst": "2026-11-29 09:13:15",
   "items": [
     {
       "job_id": "pkg_20261128_224459_2",
@@ -54,20 +54,6 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_075940_1/slide_04.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_075940_1/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_075940_1/slide_06.jpg"
-      ],
-      "published": false
-    },
-    {
-      "job_id": "pkg_20261129_080020_6",
-      "title": "“한국보다 싸다“…日 대마도 몰려간 ’스시자로 원정대’",
-      "created_at_kst": "2026-11-29 08:00:37",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_080020_6/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_080020_6/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_080020_6/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_080020_6/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_080020_6/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261129_080020_6/slide_06.jpg"
       ],
       "published": false
     }
