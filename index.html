@@ -1032,6 +1032,9 @@
           await deleteRepoFileIfExists(state.publicRepo, fname, `chore: delete ${fname}`);
         }
         await deleteRepoFileIfExists(state.publicRepo, `public_data/carousels/${jobId}/blog_cover_photo.jpg`, `chore: delete cover`);
+        for (let b = 1; b <= 3; b++) {
+         await deleteRepoFileIfExists(state.publicRepo, `public_data/carousels/${jobId}/blog_photo_0${b}.jpg`, `chore: delete blog photo ${b}`);
+       }
         await deleteRepoFileIfExists(state.publicRepo, `public_data/blogs/${jobId}.html`, `chore: delete blog html`);
         await deleteRepoFileIfExists(state.publicRepo, `public_data/blogs/${jobId}.json`, `chore: delete blog json`);
 
