@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-11-30 07:31:28",
+  "updated_at_kst": "2026-11-30 07:34:12",
   "items": [
     {
       "job_id": "pkg_20261128_224459_2",
@@ -166,6 +166,20 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_073103_5/slide_04.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_073103_5/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_073103_5/slide_06.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261130_073347_7",
+      "title": "폐원전 부지 1000조 투자 비밀",
+      "created_at_kst": "2026-11-30 07:34:12",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_073347_7/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_073347_7/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_073347_7/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_073347_7/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_073347_7/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_073347_7/slide_06.jpg"
       ],
       "published": false
     }
