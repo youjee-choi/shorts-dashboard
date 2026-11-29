@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "daily_briefing",
-  "agent_id": "a5",
-  "agent_nickname": "뮤츠스코어",
-  "team": "리서치팀",
-  "task": "유입 점수 채점 및 정치 제외 TOP 10 주제 선별 중...",
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "1차 승인 주제 TOP 10 텔레그램 보고 전송 중...",
   "topic": "",
-  "progress_pct": 65,
-  "updated_at_kst": "2026-11-29 19:11:19"
+  "progress_pct": 92,
+  "updated_at_kst": "2026-11-29 19:11:30"
 }
