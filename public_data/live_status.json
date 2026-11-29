@@ -1,11 +1,11 @@
 {
-  "state": "idle",
+  "state": "running",
   "workflow": "check_approval",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "대기 중 (작업 완료)",
-  "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-11-29 20:32:03"
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
+  "team": "발행·그로스팀",
+  "task": "인스타그램 & 스레드 캐러셀 동시 업로드 중...",
+  "topic": "새콤해서 속기 쉬운 당뇨 위험 과일 5가지",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-11-29 20:35:35"
 }
