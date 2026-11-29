@@ -194,7 +194,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 class="font-bold text-base text-slate-900">공개 레포 저장 캐러셀(6장) & 블로그 완성 원고 보관함</h2>
-          <p class="text-xs text-slate-500">완성된 카드뉴스와 블로그를 확인·복사하고, 불필요한 콘텐츠는 [삭제]하면 GitHub 저장소 파일까지 함께 정리됩니다.</p>
+          <p class="text-xs text-slate-500">블로그 원고 복사, 인스타·스레드 동시 발행, 불필요한 파일 삭제(GitHub 연동)를 한곳에서 처리하세요.</p>
         </div>
         <button onclick="syncPublicLibrary()" class="px-3 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700">보관함 새로고침</button>
       </div>
@@ -503,7 +503,7 @@
       agents: DEFAULT_AGENTS,
       skills: DEFAULT_SKILLS,
       schedules: DEFAULT_SCHEDULES,
-      pipeline: { stage: "대기", candidates: [], current_job: null },
+      pipeline: { stage: "대기", briefing_id: "", candidates: [], current_job: null },
       manifestItems: [],
       modelRegistry: { models: {}, discovered: {} },
       growthReport: { published_count: 0, avg_reach: 0, engagement_rate: "0%", updated_at_kst: "-", recommendations: [], recent_comments: [] },
@@ -686,8 +686,8 @@
           requested_at_kst: new Date().toLocaleString("sv-SE", { timeZone: "Asia/Seoul" })
         });
         await putRepoJson(state.privateRepo, "state/dashboard_commands.json", cmds, `chore: dashboard command ${action}`);
-        addLog(`[결제명령] '${action}' 전송 완료 (5분 내 자동 반영)`);
-        showToast("승인 명령이 전달되었습니다! (최대 5분 내 자동 실행)");
+        addLog(`[명령전송] '${action}' 요청 완료 (5분 이내 자동 처리 · 텔레그램 알림 확인)`);
+        showToast("요청이 전달되었습니다! (최대 5분 이내 자동 처리 후 텔레그램으로 알려드립니다)");
       } catch (e) {
         showToast(`명령 전송 실패: ${e.message}`);
       }
@@ -758,7 +758,7 @@
         { s: "2. Crawl4AI·기획", d: "원문 추출 → 팩트·사람말투·밑줄/방점 알맹이 6장 설계" },
         { s: "3. 디자인팀", d: "슬라이드별 Pixabay 실사 + 밝은 매거진 대형 글자 렌더링" },
         { s: "4. 블로그·SEO팀", d: "이미지 포함 2,000자 원고 → 공개 레포 저장(복사 지원)" },
-        { s: "5. 2차 결제·발행", d: "텔레그램/대시보드 2차 승인 시 인스타·스레드 동시 게시" },
+        { s: "5. 2차 결제·발행", d: "텔레그램/대시보드 승인 시 인스타·스레드 동시 게시" },
         { s: "6. 그로스 피드백", d: "발행 후 댓글·도달 수집 → 전 부서 다음 회차 자동 개선" }
       ];
       document.getElementById("collaborationSteps").innerHTML = steps.map(x => `
@@ -825,7 +825,7 @@
                     <div class="font-bold text-sm text-slate-900">${c.topic}</div>
                     <div class="text-xs text-slate-600 mt-1">${c.hook_idea || ""}</div>
                   </div>
-                  <button onclick="sendDashboardCommand('pick_topic', {briefing_id:'${state.pipeline.briefing_id || ""}', index:${idx}}))" class="w-full py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">이 주제로 제작 시작 (1차 승인)</button>
+                  <button onclick="sendDashboardCommand('pick_topic', {briefing_id:'${state.pipeline.briefing_id || ""}', index:${idx}})" class="w-full py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">이 주제로 제작 시작 (1차 승인)</button>
                 </div>
               `).join("")}
             </div>
@@ -853,8 +853,12 @@
               <span class="text-[11px] text-slate-400 ml-2">${item.created_at_kst || ""}</span>
               <h3 class="font-bold text-base text-slate-900 mt-1">${item.title}</h3>
             </div>
-            <div class="flex flex-wrap gap-2">
+            <div class="flex flex-wrap items-center gap-2">
               <button onclick="openBlogModal('${item.job_id}')" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">블로그 원고 열기 · 복사</button>
+              ${item.published
+                ? `<span class="px-3.5 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold">✅ 인스타·스레드 발행됨</span>`
+                : `<button onclick="publishFromLibrary('${item.job_id}')" class="px-4 py-2 rounded-xl bg-gradient-to-r from-pink-600 to-violet-600 hover:opacity-90 text-white text-xs font-semibold">🚀 인스타·스레드 동시 발행</button>`
+              }
               <button onclick="deletePackageFromRepo('${item.job_id}')" class="px-3.5 py-2 rounded-xl border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-semibold">🗑️ 삭제 (깃허브 연동)</button>
             </div>
           </div>
@@ -867,6 +871,13 @@
           </div>
         </div>
       `).join("");
+    }
+
+    async function publishFromLibrary(jobId) {
+      const target = state.manifestItems.find(x => x.job_id === jobId);
+      const title = target ? target.title : jobId;
+      if (!confirm(`'${title}' 콘텐츠를 인스타그램과 스레드에 지금 동시 발행할까요?`)) return;
+      await sendDashboardCommand("pub_go", { job_id: jobId });
     }
 
     async function deletePackageFromRepo(jobId) {
