@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
   "team": "디자인·캐러셀팀",
-  "task": "슬라이드별 맞춤 실사(Pixabay) 및 배경 이미지 수집 중...",
+  "task": "1080×1350 밝은 매거진 카드뉴스 6장 렌더링 중...",
   "topic": "동해 AI 데이터센터 건설, 국내 AI 경쟁력 강화",
-  "progress_pct": 65,
-  "updated_at_kst": "2026-11-29 19:17:01"
+  "progress_pct": 78,
+  "updated_at_kst": "2026-11-29 19:17:04"
 }
