@@ -40,12 +40,15 @@
       <nav class="hidden xl:flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
         <button data-tab="office" class="tab-btn active px-3 py-1.5 rounded-lg text-xs font-semibold transition">사무실 (15명)</button>
         <button data-tab="approvals" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-1.5">
-          1·2차 결제함 <span id="navApprovalBadge" class="bg-rose-500 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold">0</span>
+          1·2차 결제함 <span id="navApprovalBadge" class="bg-amber-500 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold">0</span>
         </button>
         <button data-tab="library" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition">캐러셀 · 블로그 보관함</button>
+        <button data-tab="errors" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-700 hover:bg-rose-50 transition flex items-center gap-1.5">
+          오류 · 알림 <span id="navErrorBadge" class="bg-slate-400 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold">0</span>
+        </button>
         <button data-tab="skills" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">오픈소스 스킬</button>
         <button data-tab="staff" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">직원 · 최신모델</button>
-        <button data-tab="growth" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-700 hover:bg-emerald-50 transition">후기 · 성장 피드백</button>
+        <button data-tab="growth" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-700 hover:bg-emerald-50 transition">성장 피드백</button>
         <button data-tab="calendar" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">캘린더</button>
       </nav>
 
@@ -72,6 +75,7 @@
       <button data-tab="office" class="tab-btn active px-3 py-1.5 rounded-lg text-xs font-semibold">사무실</button>
       <button data-tab="approvals" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">1·2차 결제함</button>
       <button data-tab="library" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-indigo-700">캐러셀·블로그</button>
+      <button data-tab="errors" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-700">오류·알림</button>
       <button data-tab="skills" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">스킬</button>
       <button data-tab="staff" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">직원·모델</button>
       <button data-tab="growth" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-700">성장 피드백</button>
@@ -138,6 +142,15 @@
       </div>
     </section>
 
+    <!-- Top Unresolved Error Banner -->
+    <div id="topErrorBanner" class="hidden bg-rose-50 border border-rose-300 rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2 text-rose-800 font-semibold">
+        <span>🚨</span>
+        <span id="topErrorBannerText">확인되지 않은 오류 알림이 있습니다.</span>
+      </div>
+      <button onclick="switchTab('errors')" class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-semibold">오류 · 알림 센터 보기</button>
+    </div>
+
     <!-- TAB 1: OFFICE -->
     <section id="tab-office" class="tab-panel space-y-5">
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-4">
@@ -201,7 +214,23 @@
       <div id="libraryContainer" class="space-y-4"></div>
     </section>
 
-    <!-- TAB 4: 오픈소스 스킬 + SKILL.md 불러오기 + 수정 -->
+    <!-- TAB 4: 오류 · 알림 센터 -->
+    <section id="tab-errors" class="tab-panel hidden space-y-4">
+      <div class="bg-white rounded-2xl border border-rose-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-bold text-base text-slate-900">텔레그램 오류 · 경고 통합 관리 센터</h2>
+          <p class="text-xs text-slate-500">텔레그램으로 발송된 모든 오류/경고가 자동 기록되며, 이곳에서 원인 가이드를 보고 해결 처리하거나 삭제할 수 있습니다.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="markAllErrorsResolved()" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">✅ 모두 해결 처리</button>
+          <button onclick="clearResolvedErrors()" class="px-3 py-1.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-xs font-semibold">🧹 해결됨 비우기</button>
+          <button onclick="syncFromGitHub()" class="px-3 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 text-xs font-semibold">새로고침</button>
+        </div>
+      </div>
+      <div id="errorsContainer" class="space-y-3"></div>
+    </section>
+
+    <!-- TAB 5: 오픈소스 스킬 + SKILL.md 불러오기 + 수정 -->
     <section id="tab-skills" class="tab-panel hidden space-y-4">
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
         <div>
@@ -233,12 +262,12 @@
       <div id="skillsListGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     </section>
 
-    <!-- TAB 5: 직원 · 최신모델 -->
+    <!-- TAB 6: 직원 · 최신모델 -->
     <section id="tab-staff" class="tab-panel hidden space-y-4">
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 class="font-bold text-base text-slate-900">무료 AI 직원 배치 (15명) & 최신 모델 수동 검색/지정</h2>
-          <p class="text-xs text-slate-500">주 1회 자동 점검 외에 지금 바로 최신 무료 모델을 검색하거나, 원하는 모델명(예: gemini-4-hydrogen)을 직접 지정해 저장할 수 있습니다.</p>
+          <p class="text-xs text-slate-500">주 1회 자동 점검 외에 지금 바로 최신 무료 모델을 검색하거나, 원하는 모델명을 직접 지정해 저장할 수 있습니다.</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <button onclick="triggerManualModelSearch()" class="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-semibold flex items-center gap-1.5">
@@ -253,7 +282,7 @@
       <div id="staffCardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
-    <!-- TAB 6: 후기 · 성장 피드백 -->
+    <!-- TAB 7: 후기 · 성장 피드백 -->
     <section id="tab-growth" class="tab-panel hidden space-y-4">
       <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
         <div>
@@ -289,7 +318,7 @@
       </div>
     </section>
 
-    <!-- TAB 7: 캘린더 -->
+    <!-- TAB 8: 캘린더 -->
     <section id="tab-calendar" class="tab-panel hidden space-y-4">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
         <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
@@ -323,7 +352,7 @@
           <input id="ghPublicRepoField" type="text" placeholder="예: youjee-choi/shorts-dashboard" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
         <div>
-          <label class="block text-slate-700 font-semibold mb-1">3) GitHub PAT 토큰 (비공개+공개 모두 Contents: Read and write, 수동 모델검색 시 Actions: Read and write)</label>
+          <label class="block text-slate-700 font-semibold mb-1">3) GitHub PAT 토큰 (비공개+공개 모두 Contents: Read and write)</label>
           <input id="ghTokenField" type="password" placeholder="github_pat_..." class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
       </div>
@@ -505,6 +534,7 @@
       schedules: DEFAULT_SCHEDULES,
       pipeline: { stage: "대기", briefing_id: "", candidates: [], current_job: null },
       manifestItems: [],
+      errorLogs: { updated_at_kst: "", errors: [] },
       modelRegistry: { models: {}, discovered: {} },
       growthReport: { published_count: 0, avg_reach: 0, engagement_rate: "0%", updated_at_kst: "-", recommendations: [], recent_comments: [] },
       status: { groq: { used: 0, limit: 14400 }, gemini: { used: 0, limit: 1500 }, packages_today: 0 },
@@ -548,6 +578,10 @@
     }
     function encodeB64Utf8(str) {
       return btoa(unescape(encodeURIComponent(str)));
+    }
+
+    function escapeHtml(str) {
+      return String(str || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
     }
 
     async function fetchRepoJson(repo, path) {
@@ -630,12 +664,13 @@
         return;
       }
       try {
-        const [cfg, st, reg, pipe, gr] = await Promise.all([
+        const [cfg, st, reg, pipe, gr, errs] = await Promise.all([
           fetchRepoJson(state.privateRepo, "config.json"),
           fetchRepoJson(state.privateRepo, "status.json"),
           fetchRepoJson(state.privateRepo, "state/model_registry.json"),
           fetchRepoJson(state.privateRepo, "state/pipeline_state.json"),
-          fetchRepoJson(state.privateRepo, "state/growth_report.json")
+          fetchRepoJson(state.privateRepo, "state/growth_report.json"),
+          fetchRepoJson(state.privateRepo, "state/error_logs.json")
         ]);
 
         if (cfg) {
@@ -647,6 +682,7 @@
         if (reg) state.modelRegistry = reg;
         if (pipe) state.pipeline = pipe;
         if (gr) state.growthReport = gr;
+        if (errs) state.errorLogs = errs;
 
         document.getElementById("lastSyncLabel").textContent = `동기화 완료 (${new Date().toLocaleTimeString("ko-KR")})`;
         addLog(`[동기화] 비공개(${state.privateRepo}) + 공개(${state.publicRepo}) 최신 상태 반영`);
@@ -691,6 +727,105 @@
       } catch (e) {
         showToast(`명령 전송 실패: ${e.message}`);
       }
+    }
+
+    function getErrorHint(msg) {
+      const m = (msg || "").toLowerCase();
+      if (m.includes("session has expired") || m.includes("code\":190") || m.includes("oauth")) {
+        return "💡 해결 팁: 토큰 유효기간이 만료되었습니다. Meta 개발자 페이지에서 60일 장기 토큰을 새로 발급해 GitHub Secrets에 교체해 주세요.";
+      }
+      if (m.includes("2207052") || m.includes("미디어를 가져올 수 없습니다")) {
+        return "💡 해결 팁: 이미지가 공개 GitHub Pages에 반영되기 직전일 수 있습니다. 30초 후 다시 발행을 눌러보세요.";
+      }
+      if (m.includes("missing permissions") || m.includes("subcode\":33")) {
+        return "💡 해결 팁: 스레드/인스타 앱 → 설정 → 웹사이트 권한에서 앱 권한(콘텐츠 게시)을 켜고 저장한 뒤 토큰을 재발급하세요.";
+      }
+      if (m.includes("403") || m.includes("public_repo")) {
+        return "💡 해결 팁: GitHub PAT 토큰에 비공개+공개 저장소 모두 Contents: Read and write 권한이 있는지 확인하세요.";
+      }
+      return "";
+    }
+
+    function renderErrors() {
+      const list = state.errorLogs?.errors || [];
+      const unresolved = list.filter(e => !e.resolved);
+      const badge = document.getElementById("navErrorBadge");
+      badge.textContent = unresolved.length;
+      badge.className = unresolved.length > 0
+        ? "bg-rose-600 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold animate-pulse"
+        : "bg-slate-400 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold";
+
+      const banner = document.getElementById("topErrorBanner");
+      if (unresolved.length > 0) {
+        banner.classList.remove("hidden");
+        document.getElementById("topErrorBannerText").textContent = `미해결 오류 알림 ${unresolved.length}건이 있습니다: [${unresolved[0].stage}] ${unresolved[0].message.slice(0, 70)}...`;
+      } else {
+        banner.classList.add("hidden");
+      }
+
+      const container = document.getElementById("errorsContainer");
+      if (!list.length) {
+        container.innerHTML = `<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-xs text-slate-500">🎉 기록된 오류나 경고 메시지가 없습니다! 모든 자동화가 정상 작동 중입니다.</div>`;
+        return;
+      }
+
+      container.innerHTML = list.slice().reverse().map(err => {
+        const hint = getErrorHint(err.message);
+        return `
+          <div class="bg-white rounded-2xl border ${err.resolved ? "border-slate-200 opacity-70" : "border-rose-300"} p-4 shadow-sm space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${err.resolved ? "bg-emerald-50 text-emerald-700" : "bg-rose-100 text-rose-700"}">${err.resolved ? "✅ 해결됨" : "❌ 미해결"}</span>
+                <span class="px-2 py-0.5 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-semibold">${escapeHtml(err.stage || "시스템")}</span>
+                ${err.title ? `<span class="text-xs font-bold text-slate-900">${escapeHtml(err.title)}</span>` : ""}
+              </div>
+              <span class="text-[11px] text-slate-400">${escapeHtml(err.at_kst || "")}</span>
+            </div>
+            <div class="text-xs text-slate-700 bg-slate-50 p-3 rounded-xl border border-slate-200 font-mono break-all whitespace-pre-wrap">${escapeHtml(err.message)}</div>
+            ${hint ? `<div class="text-xs text-amber-800 bg-amber-50 border border-amber-200 px-3 py-2 rounded-xl">${escapeHtml(hint)}</div>` : ""}
+            <div class="flex justify-end gap-2">
+              ${!err.resolved ? `<button onclick="toggleErrorResolved('${err.id}', true)" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">✅ 해결 처리</button>` : `<button onclick="toggleErrorResolved('${err.id}', false)" class="px-3 py-1.5 rounded-lg border text-xs font-semibold">미해결로 되돌리기</button>`}
+              <button onclick="deleteErrorLog('${err.id}')" class="px-3 py-1.5 rounded-lg border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-semibold">🗑️ 삭제</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function saveErrorLogsToGitHub() {
+      state.errorLogs.updated_at_kst = new Date().toLocaleString("sv-SE", { timeZone: "Asia/Seoul" });
+      try {
+        await putRepoJson(state.privateRepo, "state/error_logs.json", state.errorLogs, "chore: update error_logs from dashboard");
+        renderErrors();
+      } catch (e) {
+        showToast(`오류 로그 반영 실패: ${e.message}`);
+      }
+    }
+
+    async function toggleErrorResolved(errId, resolvedVal) {
+      const target = (state.errorLogs.errors || []).find(e => e.id === errId);
+      if (!target) return;
+      target.resolved = resolvedVal;
+      await saveErrorLogsToGitHub();
+      showToast(resolvedVal ? "해결 완료 처리되었습니다." : "미해결 상태로 변경되었습니다.");
+    }
+
+    async function deleteErrorLog(errId) {
+      state.errorLogs.errors = (state.errorLogs.errors || []).filter(e => e.id !== errId);
+      await saveErrorLogsToGitHub();
+      showToast("해당 오류 알림이 삭제되었습니다.");
+    }
+
+    async function markAllErrorsResolved() {
+      (state.errorLogs.errors || []).forEach(e => { e.resolved = true; });
+      await saveErrorLogsToGitHub();
+      showToast("모든 오류를 해결 처리했습니다.");
+    }
+
+    async function clearResolvedErrors() {
+      state.errorLogs.errors = (state.errorLogs.errors || []).filter(e => !e.resolved);
+      await saveErrorLogsToGitHub();
+      showToast("해결된 오류 알림을 비웠습니다.");
     }
 
     function renderTopStats() {
@@ -1230,6 +1365,7 @@
 
     function renderAll() {
       renderTopStats();
+      renderErrors();
       renderOffice();
       renderApprovals();
       renderLibrary();
