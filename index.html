@@ -131,7 +131,7 @@
         <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
           <div id="prodBar" class="h-full bg-indigo-500 rounded-full" style="width:4%"></div>
         </div>
-        <div id="schedBadgeText" class="text-[11px] text-slate-400 mt-1.5">07:00 / 17:00 KST</div>
+        <div id="schedBadgeText" class="text-[11px] text-slate-400 mt-1.5">07:07 / 17:07 KST</div>
       </div>
 
       <div class="bg-white rounded-2xl border border-violet-200 p-4 shadow-sm">
@@ -149,7 +149,7 @@
       <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
         <div class="flex items-center gap-2.5 min-w-0">
           <span id="liveDot" class="w-2.5 h-2.5 rounded-full bg-slate-300 shrink-0"></span>
-          <span id="liveHeadline" class="font-bold text-slate-700 truncate">현재 모든 직원이 대기 중입니다. (지시 또는 승인 시 실시간 작업 현황 표시)</span>
+          <span id="liveHeadline" class="font-bold text-slate-700 truncate">현재 모든 직원이 대기 중입니다.</span>
         </div>
         <div class="flex items-center gap-2 shrink-0 text-[11px] text-slate-500">
           <span id="livePctBadge" class="hidden px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-bold">0%</span>
@@ -193,7 +193,6 @@
           <button id="orderSubmitBtn" type="submit" class="px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold shrink-0">지시 기록 및 반영</button>
         </form>
 
-        <!-- Chief of Staff Instruction & Reply History -->
         <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5 space-y-2">
           <div class="flex items-center justify-between text-xs">
             <span class="font-bold text-slate-800">🫡 수석비서실장(피카실장) 지시 접수 · 답변 현황</span>
@@ -347,19 +346,42 @@
       </div>
     </section>
 
-    <!-- TAB 8: 캘린더 -->
+    <!-- TAB 8: 캘린더 (수정 + GitHub daily_briefing.yml 실제 동기화) -->
     <section id="tab-calendar" class="tab-panel hidden space-y-4">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
         <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
-          <h3 class="font-bold text-sm text-slate-900">정기 브리핑 스케줄 (KST)</h3>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-bold text-sm text-slate-900">정기 브리핑 스케줄 (KST)</h3>
+              <p class="text-[11px] text-slate-500">실제 GitHub <code>daily_briefing.yml</code> 시간표와 연동됩니다.</p>
+            </div>
+            <button onclick="syncCalendarToGitHub()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">🚀 GitHub 스케줄 즉시 반영</button>
+          </div>
           <div id="scheduleListView" class="space-y-2"></div>
         </div>
+
         <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
           <h3 class="font-bold text-sm text-slate-900">새 예약 시간 추가</h3>
-          <input id="schedTimeInput" type="time" value="12:00" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
-          <input id="schedDescInput" type="text" placeholder="예: 점심 실시간 이슈 캐러셀·블로그 브리핑" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
-          <button id="addScheduleBtn" class="w-full py-2.5 rounded-xl bg-slate-900 text-white text-xs font-semibold">추가 후 상단 '설정 반영' 누르기</button>
+          <div>
+            <label class="block text-xs text-slate-500 mb-1">실행 시간 (한국 시간 KST)</label>
+            <input id="schedTimeInput" type="time" value="12:07" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-500 mb-1">설명</label>
+            <input id="schedDescInput" type="text" placeholder="예: 점심 실시간 이슈 10개 브리핑" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+          </div>
+          <div id="schedCronPreview" class="text-[11px] font-mono bg-slate-100 px-3 py-2 rounded-lg text-slate-600">UTC cron: '7 3 * * *'</div>
+          <button id="addScheduleBtn" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">+ 추가 및 GitHub에 반영</button>
+          <p class="text-[11px] text-slate-400">💡 팁: GitHub 정각(00분)은 트래픽이 몰려 지연되므로 07분, 15분처럼 어중간한 분을 추천합니다. 자동 반영을 위해 PAT 토큰에 <b>Workflows: Read and write</b> 권한을 켜두세요.</p>
         </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-2">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold text-slate-800">생성될 <code>.github/workflows/daily_briefing.yml</code> 시간표 미리보기</span>
+          <button onclick="copyDailyWorkflowYaml()" class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold hover:bg-slate-50">📋 YAML 복사</button>
+        </div>
+        <pre id="workflowCronPreview" class="bg-slate-900 text-emerald-300 p-3 rounded-xl text-[11px] overflow-x-auto max-h-56"></pre>
       </div>
     </section>
   </main>
@@ -381,12 +403,34 @@
           <input id="ghPublicRepoField" type="text" placeholder="예: youjee-choi/shorts-dashboard" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
         <div>
-          <label class="block text-slate-700 font-semibold mb-1">3) GitHub PAT 토큰 (비공개+공개 모두 Contents & Actions: Read and write)</label>
+          <label class="block text-slate-700 font-semibold mb-1">3) GitHub PAT 토큰 (Contents · Actions · Workflows 모두 Read and write 권장)</label>
           <input id="ghTokenField" type="password" placeholder="github_pat_..." class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
       </div>
       <div class="flex flex-wrap gap-2 justify-end pt-2">
         <button onclick="saveGhConfig()" class="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold">저장 및 즉시 동기화</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: 스케줄 수정 -->
+  <div id="editSchedModal" class="hidden fixed inset-0 bg-slate-900/50 z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-5 space-y-3 shadow-xl text-xs">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+        <h3 class="font-bold text-sm">정기 브리핑 시간 수정</h3>
+        <button onclick="closeModal('editSchedModal')">✕</button>
+      </div>
+      <div>
+        <label class="block text-slate-600 font-semibold mb-1">실행 시간 (KST)</label>
+        <input id="editSchedTime" type="time" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+      </div>
+      <div>
+        <label class="block text-slate-600 font-semibold mb-1">설명</label>
+        <input id="editSchedDesc" type="text" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm" />
+      </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeModal('editSchedModal')" class="px-3.5 py-2 rounded-xl border">취소</button>
+        <button onclick="saveScheduleEdit()" class="px-4 py-2 rounded-xl bg-indigo-600 text-white font-semibold">수정 및 GitHub 반영</button>
       </div>
     </div>
   </div>
@@ -538,8 +582,8 @@
     ];
 
     const DEFAULT_SCHEDULES = [
-      { id: "s1", timeKst: "07:00", cronUtc: "0 22 * * *", desc: "오전 실시간 이슈·트렌드 10개 브리핑" },
-      { id: "s2", timeKst: "17:00", cronUtc: "0 8 * * *", desc: "오후 급상승 키워드·뉴스 10개 브리핑" }
+      { id: "s1", timeKst: "07:07", cronUtc: "7 22 * * *", desc: "오전 실시간 이슈·트렌드 10개 브리핑" },
+      { id: "s2", timeKst: "17:07", cronUtc: "7 8 * * *", desc: "오후 급상승 키워드·뉴스 10개 브리핑" }
     ];
 
     function inferPublicRepo() {
@@ -561,6 +605,7 @@
       agents: DEFAULT_AGENTS,
       skills: DEFAULT_SKILLS,
       schedules: DEFAULT_SCHEDULES,
+      dailyWorkflowYaml: "",
       pipeline: { stage: "대기", briefing_id: "", candidates: [], current_job: null },
       manifestItems: [],
       revisionNotes: [],
@@ -576,6 +621,7 @@
 
     let swapTargetId = null;
     let editSkillId = null;
+    let editSchedId = null;
     let activeBlogData = null;
     let pollTimer = null;
 
@@ -591,7 +637,7 @@
       el.className = "toast-enter bg-slate-900 text-white text-xs px-4 py-2.5 rounded-xl shadow-lg";
       el.textContent = msg;
       document.getElementById("toastContainer").appendChild(el);
-      setTimeout(() => el.remove(), 3800);
+      setTimeout(() => el.remove(), 4000);
     }
 
     function pokeImg(id) {
@@ -618,14 +664,161 @@
       return String(str || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
     }
 
-    async function fetchRepoJson(repo, path) {
+    function kstTimeToUtcCron(timeKst) {
+      const [h, m] = (timeKst || "07:07").split(":").map(Number);
+      const utcH = (h - 9 + 24) % 24;
+      return `${m} ${utcH} * * *`;
+    }
+
+    function utcCronToKstTime(cronStr) {
+      const parts = (cronStr || "").trim().split(/\s+/);
+      if (parts.length < 2) return "";
+      const m = parseInt(parts[0], 10);
+      const utcH = parseInt(parts[1], 10);
+      if (isNaN(m) || isNaN(utcH)) return "";
+      const kstH = (utcH + 9) % 24;
+      return `${String(kstH).padStart(2, "0")}:${String(m).padStart(2, "0")}`;
+    }
+
+    function parseSchedulesFromWorkflowYaml(yamlText, existingConfigSchedules) {
+      if (!yamlText) return null;
+      const lines = yamlText.split(/\r?\n/);
+      const found = [];
+      for (const line of lines) {
+        const m = line.match(/^\s*-\s*cron:\s*["']([^"']+)["'](.*)$/);
+        if (m) {
+          const cronUtc = m[1].trim();
+          const timeKst = utcCronToKstTime(cronUtc);
+          if (!timeKst) continue;
+          const commentDesc = (m[2] || "").replace(/^\s*#\s*/, "").trim();
+          const matched = (existingConfigSchedules || []).find(s => s.cronUtc === cronUtc || s.timeKst === timeKst);
+          found.push({
+            id: matched?.id || `s_wf_${found.length + 1}`,
+            timeKst,
+            cronUtc,
+            desc: matched?.desc || commentDesc || `${timeKst} 정기 브리핑`
+          });
+        }
+      }
+      return found.length ? found : null;
+    }
+
+    function buildDailyBriefingYamlFromSchedules() {
+      const cronLines = (state.schedules.length ? state.schedules : DEFAULT_SCHEDULES)
+        .map(s => `    - cron: "${s.cronUtc}" # 매일 ${s.timeKst} KST - ${s.desc}`)
+        .join("\n");
+
+      return `name: Daily Traffic Briefing
+
+on:
+  schedule:
+${cronLines}
+  workflow_dispatch:
+
+concurrency:
+  group: daily-briefing-job
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install lightweight deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install beautifulsoup4
+
+      - name: Step 1 - Research & save TOP 10 candidates
+        env:
+          GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: \${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: \${{ secrets.OPENROUTER_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: \${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: \${{ secrets.CLOUDFLARE_API_TOKEN }}
+          YOUTUBE_API_KEY: \${{ secrets.YOUTUBE_API_KEY }}
+          PUBLIC_REPO: \${{ secrets.PUBLIC_REPO }}
+          PUBLIC_REPO_TOKEN: \${{ secrets.PUBLIC_REPO_TOKEN }}
+        run: python scripts/run_briefing.py --prepare
+
+      - name: Step 2 - Commit & push state safely (with retry)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state/ status.json || true
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: save 1st briefing candidates"
+            for i in 1 2 3; do
+              git pull --rebase && git push && break
+              sleep 3
+            done
+          fi
+
+      - name: Step 3 - Send 1st approval Telegram message
+        env:
+          TELEGRAM_BOT_TOKEN: \${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: \${{ secrets.TELEGRAM_CHAT_ID }}
+          PUBLIC_REPO: \${{ secrets.PUBLIC_REPO }}
+          PUBLIC_REPO_TOKEN: \${{ secrets.PUBLIC_REPO_TOKEN }}
+        run: python scripts/run_briefing.py --notify
+`;
+    }
+
+    async function fetchRepoText(repo, path) {
       const headers = { "Accept": "application/vnd.github+json" };
       if (state.ghToken) headers["Authorization"] = `Bearer ${state.ghToken}`;
       const url = `https://api.github.com/repos/${repo}/contents/${path}?t=${Date.now()}`;
       const res = await fetch(url, { headers, cache: "no-store" });
       if (!res.ok) return null;
       const payload = await res.json();
-      return JSON.parse(decodeB64Utf8(payload.content));
+      return decodeB64Utf8(payload.content);
+    }
+
+    async function fetchRepoJson(repo, path) {
+      const txt = await fetchRepoText(repo, path);
+      return txt ? JSON.parse(txt) : null;
+    }
+
+    async function putRepoText(repo, path, rawText, msg) {
+      if (!state.ghToken) {
+        openModal("settingsModal");
+        throw new Error("GitHub PAT 토큰이 필요합니다.");
+      }
+      const url = `https://api.github.com/repos/${repo}/contents/${path}`;
+      const headers = {
+        "Authorization": `Bearer ${state.ghToken}`,
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json"
+      };
+      let sha;
+      const getRes = await fetch(url, { headers, cache: "no-store" });
+      if (getRes.ok) sha = (await getRes.json()).sha;
+      const putRes = await fetch(url, {
+        method: "PUT",
+        headers,
+        body: JSON.stringify({
+          message: msg,
+          content: encodeB64Utf8(rawText),
+          ...(sha ? { sha } : {})
+        })
+      });
+      if (!putRes.ok) {
+        const errBody = await putRes.text();
+        throw new Error(`HTTP ${putRes.status}: ${errBody.slice(0, 120)}`);
+      }
+      return true;
+    }
+
+    async function putRepoJson(repo, path, obj, msg) {
+      return await putRepoText(repo, path, JSON.stringify(obj, null, 2), msg);
     }
 
     async function fetchPendingCommandsList() {
@@ -683,9 +876,7 @@
         }
         if (!live || live.state !== "running") {
           const booting = await checkActionsBootingFallback();
-          if (booting) {
-            live = booting;
-          }
+          if (booting) live = booting;
         }
         if (live) {
           const nowRunning = live.state === "running";
@@ -744,34 +935,6 @@
         wrap.classList.add("hidden");
         timeEl.textContent = lv.updated_at_kst ? `마지막 완료: ${lv.updated_at_kst}` : "-";
       }
-    }
-
-    async function putRepoJson(repo, path, obj, msg) {
-      if (!state.ghToken) {
-        openModal("settingsModal");
-        showToast("먼저 연동 설정에서 GitHub PAT 토큰을 입력하세요.");
-        return false;
-      }
-      const url = `https://api.github.com/repos/${repo}/contents/${path}`;
-      const headers = {
-        "Authorization": `Bearer ${state.ghToken}`,
-        "Accept": "application/vnd.github+json",
-        "Content-Type": "application/json"
-      };
-      let sha;
-      const getRes = await fetch(url, { headers, cache: "no-store" });
-      if (getRes.ok) sha = (await getRes.json()).sha;
-      const putRes = await fetch(url, {
-        method: "PUT",
-        headers,
-        body: JSON.stringify({
-          message: msg,
-          content: encodeB64Utf8(JSON.stringify(obj, null, 2)),
-          ...(sha ? { sha } : {})
-        })
-      });
-      if (!putRes.ok) throw new Error(`HTTP ${putRes.status}`);
-      return true;
     }
 
     async function deleteRepoFileIfExists(repo, path, msg) {
@@ -834,7 +997,7 @@
         return;
       }
       try {
-        const [cfg, st, reg, pipe, gr, errs, revs, pend] = await Promise.all([
+        const [cfg, st, reg, pipe, gr, errs, revs, pend, wfText] = await Promise.all([
           fetchRepoJson(state.privateRepo, "config.json"),
           fetchRepoJson(state.privateRepo, "status.json"),
           fetchRepoJson(state.privateRepo, "state/model_registry.json"),
@@ -842,13 +1005,19 @@
           fetchRepoJson(state.privateRepo, "state/growth_report.json"),
           fetchRepoJson(state.privateRepo, "state/error_logs.json"),
           fetchRepoJson(state.privateRepo, "state/revision_notes.json"),
-          fetchPendingCommandsList()
+          fetchPendingCommandsList(),
+          fetchRepoText(state.privateRepo, ".github/workflows/daily_briefing.yml")
         ]);
 
         if (cfg) {
           if (Array.isArray(cfg.agents) && cfg.agents.length) state.agents = cfg.agents;
           if (Array.isArray(cfg.active_skills) && cfg.active_skills.length) state.skills = cfg.active_skills;
           if (Array.isArray(cfg.schedules) && cfg.schedules.length) state.schedules = cfg.schedules;
+        }
+        if (wfText) {
+          state.dailyWorkflowYaml = wfText;
+          const wfSchedules = parseSchedulesFromWorkflowYaml(wfText, state.schedules);
+          if (wfSchedules) state.schedules = wfSchedules;
         }
         if (st) state.status = { ...state.status, ...st };
         if (reg) state.modelRegistry = reg;
@@ -859,7 +1028,7 @@
         state.pendingOrders = pend;
 
         document.getElementById("lastSyncLabel").textContent = `동기화 완료 (${new Date().toLocaleTimeString("ko-KR")})`;
-        addLog(`[동기화] 비공개(${state.privateRepo}) + 공개(${state.publicRepo}) 최신 상태 반영`);
+        addLog(`[동기화] 비공개(${state.privateRepo}) + 실제 스케줄(daily_briefing.yml) 반영`);
         renderAll();
       } catch (e) {
         document.getElementById("lastSyncLabel").textContent = `동기화 오류: ${e.message}`;
@@ -885,6 +1054,30 @@
       }
     }
 
+    async function syncCalendarToGitHub() {
+      if (!state.schedules.length) {
+        return showToast("최소 1개 이상의 스케줄을 남겨주세요.");
+      }
+      try {
+        await pushConfigToPrivate();
+        const newYaml = buildDailyBriefingYamlFromSchedules();
+        await putRepoText(
+          state.privateRepo,
+          ".github/workflows/daily_briefing.yml",
+          newYaml,
+          "chore: update briefing schedule from dashboard calendar"
+        );
+        addLog("[캘린더반영] config.json + .github/workflows/daily_briefing.yml 실제 예약 시간 업데이트 완료!");
+        showToast("✅ 실제 GitHub 예약 시간표(daily_briefing.yml)까지 반영되었습니다!");
+      } catch (e) {
+        if (String(e.message).includes("403") || String(e.message).includes("404") || String(e.message).includes("workflow")) {
+          showToast("⚠️ config.json은 저장됐지만 daily_briefing.yml 수정 권한이 없습니다. PAT 토큰에 'Workflows: Read and write'를 켜거나 아래 YAML을 복사해 붙여넣으세요.");
+        } else {
+          showToast(`캘린더 반영 실패: ${e.message}`);
+        }
+      }
+    }
+
     async function sendDashboardCommand(action, payloadObj) {
       const cmdId = `cmd_${Date.now()}_${Math.floor(Math.random() * 1000)}`;
       const cmdPayload = {
@@ -900,13 +1093,11 @@
           state.pendingOrders.push(cmdPayload);
           renderOffice();
         }
-        if (dispatched) {
-          setTimeout(pollLiveStatus, 2500);
-        }
-        addLog(`[명령전송] '${action}' 접수 완료 (${dispatched ? "즉시 실행 시작 · 실시간 현황판 확인" : "최대 5분 이내 자동 실행"})`);
+        if (dispatched) setTimeout(pollLiveStatus, 2500);
+        addLog(`[명령전송] '${action}' 접수 완료 (${dispatched ? "즉시 실행 시작" : "최대 5분 이내 자동 실행"})`);
         showToast(dispatched
           ? "지금 바로 실행을 시작했습니다! 상단 실시간 현황판에서 일하는 직원을 확인하세요."
-          : "지시가 안전하게 접수되었습니다! (최대 5분 이내 자동 처리)");
+          : "지시가 안전하게 접수되었습니다!");
       } catch (e) {
         showToast(`명령 전송 실패: ${e.message}`);
       }
@@ -1043,7 +1234,7 @@
 
       document.getElementById("prodCountText").textContent = `${pkgCount}건 완료`;
       document.getElementById("prodBar").style.width = `${Math.min(100, Math.max(4, pkgCount * 20))}%`;
-      document.getElementById("schedBadgeText").textContent = state.schedules.map(s => s.timeKst).join(" / ") + " KST";
+      document.getElementById("schedBadgeText").textContent = (state.schedules.map(s => s.timeKst).join(" / ") || "미설정") + " KST";
 
       const m = state.modelRegistry.models || {};
       document.getElementById("groqModelBadge").textContent = m.groq?.primary || "llama-3.3-70b";
@@ -1579,16 +1770,58 @@
 
     function renderSchedules() {
       document.getElementById("scheduleListView").innerHTML = state.schedules.map(s => `
-        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border text-xs">
-          <div><span class="font-bold">매일 ${s.timeKst} KST</span> · ${s.desc} <span class="font-mono text-slate-400">(${s.cronUtc})</span></div>
-          <button onclick="deleteSchedule('${s.id}')" class="text-rose-600 font-semibold">삭제</button>
+        <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border text-xs">
+          <div class="min-w-0">
+            <div class="font-bold text-slate-900">매일 ${escapeHtml(s.timeKst)} KST <span class="font-normal text-slate-600">· ${escapeHtml(s.desc)}</span></div>
+            <div class="font-mono text-[11px] text-slate-400">cron: '${escapeHtml(s.cronUtc)}'</div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="openEditScheduleModal('${s.id}')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 font-semibold text-slate-700 hover:bg-slate-100">✏️ 수정</button>
+            <button onclick="deleteSchedule('${s.id}')" class="px-2.5 py-1 rounded-lg border border-rose-200 text-rose-600 font-semibold hover:bg-rose-50">삭제</button>
+          </div>
         </div>
       `).join("");
+
+      const pre = document.getElementById("workflowCronPreview");
+      if (pre) pre.textContent = buildDailyBriefingYamlFromSchedules();
     }
 
-    function deleteSchedule(id) {
+    function openEditScheduleModal(id) {
+      editSchedId = id;
+      const s = state.schedules.find(x => x.id === id);
+      if (!s) return;
+      document.getElementById("editSchedTime").value = s.timeKst;
+      document.getElementById("editSchedDesc").value = s.desc;
+      openModal("editSchedModal");
+    }
+
+    async function saveScheduleEdit() {
+      const s = state.schedules.find(x => x.id === editSchedId);
+      if (!s) return;
+      const timeKst = document.getElementById("editSchedTime").value || s.timeKst;
+      const desc = document.getElementById("editSchedDesc").value.trim() || s.desc;
+      s.timeKst = timeKst;
+      s.cronUtc = kstTimeToUtcCron(timeKst);
+      s.desc = desc;
+      closeModal("editSchedModal");
+      renderSchedules();
+      renderTopStats();
+      await syncCalendarToGitHub();
+    }
+
+    async function deleteSchedule(id) {
+      if (state.schedules.length <= 1) {
+        return showToast("최소 1개의 예약 시간은 유지해주세요.");
+      }
       state.schedules = state.schedules.filter(s => s.id !== id);
-      renderSchedules(); renderTopStats();
+      renderSchedules();
+      renderTopStats();
+      await syncCalendarToGitHub();
+    }
+
+    async function copyDailyWorkflowYaml() {
+      await navigator.clipboard.writeText(buildDailyBriefingYamlFromSchedules());
+      showToast("daily_briefing.yml 전체 코드가 복사되었습니다!");
     }
 
     function renderLogs() {
@@ -1705,13 +1938,19 @@
       }
     });
 
-    document.getElementById("addScheduleBtn").addEventListener("click", () => {
-      const timeKst = document.getElementById("schedTimeInput").value || "12:00";
+    document.getElementById("schedTimeInput").addEventListener("input", (e) => {
+      document.getElementById("schedCronPreview").textContent = `UTC cron: '${kstTimeToUtcCron(e.target.value || "12:07")}'`;
+    });
+
+    document.getElementById("addScheduleBtn").addEventListener("click", async () => {
+      const timeKst = document.getElementById("schedTimeInput").value || "12:07";
       const desc = document.getElementById("schedDescInput").value.trim() || "정기 콘텐츠 브리핑";
-      const [h, m] = timeKst.split(":").map(Number);
-      state.schedules.push({ id: "s_" + Date.now(), timeKst, cronUtc: `${m} ${(h - 9 + 24) % 24} * * *`, desc });
+      const cronUtc = kstTimeToUtcCron(timeKst);
+      state.schedules.push({ id: "s_" + Date.now(), timeKst, cronUtc, desc });
       document.getElementById("schedDescInput").value = "";
-      renderSchedules(); renderTopStats();
+      renderSchedules();
+      renderTopStats();
+      await syncCalendarToGitHub();
     });
 
     window.addEventListener("DOMContentLoaded", () => {
