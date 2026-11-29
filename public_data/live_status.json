@@ -1,11 +1,11 @@
 {
-  "state": "idle",
+  "state": "running",
   "workflow": "check_approval",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "대기 중 (작업 완료)",
-  "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-11-29 19:11:32"
+  "agent_id": "a2",
+  "agent_nickname": "메타동기",
+  "team": "비서실",
+  "task": "1차 승인 확인 완료 — 제작팀 호출 중...",
+  "topic": "동해 AI 데이터센터 건설, 국내 AI 경쟁력 강화",
+  "progress_pct": 10,
+  "updated_at_kst": "2026-11-29 19:13:16"
 }
