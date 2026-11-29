@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
-  "team": "기획·카피팀",
-  "task": "알맹이 6장 캐러셀 카피 및 강조점([[밑줄]]/{{방점}}) 작성 중...",
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "1,100~1,500자 블로그 전문 정보 칼럼 집필 중...",
   "topic": "폐원전 부지 활용 1000조 규모, 새로운 투자 기회",
-  "progress_pct": 35,
-  "updated_at_kst": "2026-11-30 07:39:48"
+  "progress_pct": 50,
+  "updated_at_kst": "2026-11-30 07:39:57"
 }
