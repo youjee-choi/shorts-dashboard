@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "check_approval",
-  "agent_id": "a15",
-  "agent_nickname": "블래키그로스",
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
   "team": "발행·그로스팀",
-  "task": "댓글·반응 수집 및 그로스 피드백 분석 중...",
-  "topic": "소형아파트 청약 경쟁률 급등, 가격 상승 비결은?",
-  "progress_pct": 90,
-  "updated_at_kst": "2026-11-30 07:43:40"
+  "task": "인스타그램 & 스레드 캐러셀 동시 업로드 중...",
+  "topic": "폐원전 부지가 AI 금맥? 1,000조 시장의 비밀",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-11-30 07:44:44"
 }
