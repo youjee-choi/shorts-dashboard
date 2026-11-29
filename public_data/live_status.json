@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "1,100~1,500자 블로그 전문 정보 칼럼 집필 중...",
+  "agent_id": "a9",
+  "agent_nickname": "이브이아트",
+  "team": "디자인·캐러셀팀",
+  "task": "슬라이드별 맞춤 실사(Pixabay) 및 배경 이미지 수집 중...",
   "topic": "소형 아파트 청약 경쟁률 급등, 가격 상승 비결은?",
-  "progress_pct": 50,
-  "updated_at_kst": "2026-11-30 07:38:23"
+  "progress_pct": 65,
+  "updated_at_kst": "2026-11-30 07:39:14"
 }
