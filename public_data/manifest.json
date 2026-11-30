@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-11-30 21:30:53",
+  "updated_at_kst": "2026-11-30 21:31:18",
   "items": [
     {
       "job_id": "pkg_20261129_092400_4",
@@ -322,20 +322,6 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_185127_0/slide_06.jpg"
       ],
       "published": true
-    },
-    {
-      "job_id": "pkg_20261130_190304_0",
-      "title": "펀드가 만든 주가 급등",
-      "created_at_kst": "2026-11-30 19:03:34",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_06.jpg"
-      ],
-      "published": false
     },
     {
       "job_id": "pkg_20261130_190829_2",
