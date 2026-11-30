@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
   "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "task": "알맹이 6장 카드뉴스 카피 및 강조점 작성 중...",
   "topic": "인터넷우체국 해킹으로 73만명 개인정보 유출",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-11-30 22:06:57"
+  "progress_pct": 38,
+  "updated_at_kst": "2026-11-30 22:06:59"
 }
