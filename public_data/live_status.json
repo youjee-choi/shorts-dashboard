@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 6장 렌더링 중...",
+  "agent_id": "a13",
+  "agent_nickname": "거북왕HTML",
+  "team": "블로그·SEO팀",
+  "task": "완성 카드뉴스·블로그 원고 공개 저장소 업로드 중...",
   "topic": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니]",
-  "progress_pct": 78,
-  "updated_at_kst": "2026-11-30 12:21:34"
+  "progress_pct": 90,
+  "updated_at_kst": "2026-11-30 12:21:36"
 }
