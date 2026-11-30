@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-11-30 21:30:43",
+  "updated_at_kst": "2026-11-30 21:30:53",
   "items": [
     {
       "job_id": "pkg_20261129_092400_4",
@@ -334,20 +334,6 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_04.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_06.jpg"
-      ],
-      "published": false
-    },
-    {
-      "job_id": "pkg_20261130_190723_0",
-      "title": "증권시장안정 펀드 급등 비밀",
-      "created_at_kst": "2026-11-30 19:07:53",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_06.jpg"
       ],
       "published": false
     },
