@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 업로드 중...",
-  "topic": "AI 펀드 67% 손실, 원인과 교훈",
-  "progress_pct": 92,
-  "updated_at_kst": "2026-11-30 22:52:23"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "iM Zero 음성송금 ‘iM Zero’ 출시, 말로 이체 가능",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-11-30 22:52:50"
 }
