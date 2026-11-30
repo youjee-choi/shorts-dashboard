@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
-  "team": "기획·카피팀",
-  "task": "알맹이 6장 카드뉴스 카피 및 강조점 작성 중...",
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "1,100~1,500자 블로그 전문 칼럼 집필 중...",
   "topic": "국내 챗GPT 주간 이용자 1년 만에 40%↑, 세계 5위 구독률",
-  "progress_pct": 38,
+  "progress_pct": 48,
   "updated_at_kst": "2026-11-30 22:09:08"
 }
