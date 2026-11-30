@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-11-30 22:10:35",
+  "updated_at_kst": "2026-11-30 22:52:46",
   "items": [
     {
       "job_id": "pkg_20261129_092400_4",
@@ -238,6 +238,20 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_221005_82_2/slide_06.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261130_225156_24_4",
+      "title": "말로 하는 iM Zero 음성송금",
+      "created_at_kst": "2026-11-30 22:52:46",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_225156_24_4/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_225156_24_4/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_225156_24_4/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_225156_24_4/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_225156_24_4/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_225156_24_4/slide_06.jpg"
+      ],
+      "published": false
     }
   ]
 }
