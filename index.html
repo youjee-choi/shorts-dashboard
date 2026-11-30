@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI 콘텐츠 1인 기업 — 캐러셀 · 스레드 · 블로그 스튜디오</title>
+  <title>AI 콘텐츠 1인 기업 — 캐러셀+블로그 자동화</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -29,13 +29,13 @@
   <!-- Header -->
   <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3 shrink-0">
+      <div class="flex items-center gap-2.5 shrink-0">
         <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white shadow-sm">
           <i data-lucide="layers" class="w-5 h-5"></i>
         </div>
         <div>
           <div class="font-bold text-slate-900 text-sm sm:text-base leading-tight">AI 콘텐츠 1인 기업</div>
-          <div class="text-[11px] text-slate-500">캐러셀 + 블로그 자동화</div>
+          <div class="text-[11px] text-slate-500 whitespace-nowrap">캐러셀+블로그 자동화</div>
         </div>
       </div>
 
@@ -205,7 +205,7 @@
       <div id="officePhotoView" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
       <div id="officeCommandView" class="hidden bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
-        <div class="font-bold text-sm text-slate-900">무료 15명 AI 직원 협업 흐름 (1차 10개 주제 → 제작 → 2차 승인 → 발행 → 후기 루프)</div>
+        <div class="font-bold text-sm text-slate-900">무료 15명 AI 직원 병렬 조립라인 (1개 끝나기 전에 다음 주제 이어받아 동시 가동)</div>
         <div id="collaborationSteps" class="grid grid-cols-1 md:grid-cols-6 gap-3"></div>
       </div>
 
@@ -223,7 +223,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 class="font-bold text-base text-slate-900">1차(유입 주제 10개 후보) · 2차(완성 캐러셀 6장·블로그) 결제함</h2>
-          <p class="text-xs text-slate-500">정치 이슈를 제외한 유입 TOP 10 주제 중 원하는 번호를 고르세요.</p>
+          <p class="text-xs text-slate-500">승인한 주제는 색상/배지로 구분되어 중복 클릭을 방지하며, 여러 개를 체크해 한꺼번에 파이프라인 제작할 수 있습니다.</p>
         </div>
         <button onclick="syncFromGitHub()" class="px-3 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 text-xs font-semibold hover:bg-indigo-100">새로고침</button>
       </div>
@@ -235,7 +235,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 class="font-bold text-base text-slate-900">공개 레포 저장 캐러셀(6장) & 블로그 완성 원고 보관함</h2>
-          <p class="text-xs text-slate-500">블로그 원고 복사, 인스타·스레드 동시 발행, 불필요한 파일 삭제(GitHub 연동)를 한곳에서 처리하세요.</p>
+          <p class="text-xs text-slate-500">블로그 원고·그림 자체 복사, 인스타·스레드 동시 발행, 파일 삭제(GitHub 연동)를 한곳에서 처리하세요.</p>
         </div>
         <button onclick="syncPublicLibrary()" class="px-3 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700">보관함 새로고침</button>
       </div>
@@ -346,7 +346,7 @@
       </div>
     </section>
 
-    <!-- TAB 8: 캘린더 (수정 + GitHub daily_briefing.yml 실제 동기화) -->
+    <!-- TAB 8: 캘린더 -->
     <section id="tab-calendar" class="tab-panel hidden space-y-4">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
         <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
@@ -372,7 +372,6 @@
           </div>
           <div id="schedCronPreview" class="text-[11px] font-mono bg-slate-100 px-3 py-2 rounded-lg text-slate-600">UTC cron: '7 3 * * *'</div>
           <button id="addScheduleBtn" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">+ 추가 및 GitHub에 반영</button>
-          <p class="text-[11px] text-slate-400">💡 팁: GitHub 정각(00분)은 트래픽이 몰려 지연되므로 07분, 15분처럼 어중간한 분을 추천합니다. 자동 반영을 위해 PAT 토큰에 <b>Workflows: Read and write</b> 권한을 켜두세요.</p>
         </div>
       </div>
 
@@ -504,9 +503,9 @@
     </div>
   </div>
 
-  <!-- Modal: 블로그 원고 미리보기 -->
+  <!-- Modal: 블로그 원고 미리보기 & 그림 자체 복사 -->
   <div id="blogModal" class="hidden fixed inset-0 bg-slate-900/60 z-50 flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
       <div class="p-4 border-b border-slate-200 flex items-center justify-between gap-2 bg-slate-50">
         <div class="min-w-0">
           <div id="blogModalTitle" class="font-bold text-sm text-slate-900 truncate">블로그 원고 미리보기</div>
@@ -514,9 +513,17 @@
         </div>
         <button onclick="closeModal('blogModal')" class="px-2.5 py-1 rounded-lg border text-xs">닫기</button>
       </div>
+
+      <!-- 본문용 깨끗한 실사 사진 '그림 자체 복사' 영역 (품질 저하 방지) -->
+      <div id="blogImagesShelf" class="hidden p-3 bg-indigo-50/70 border-b border-indigo-100 space-y-2">
+        <div class="text-[11px] font-bold text-indigo-900">🖼️ 블로그 품질 보호용 이미지 (클릭하면 외부 링크가 아닌 '실제 그림'이 복사되어 에디터 Ctrl+V 시 자체 서버에 업로드됩니다)</div>
+        <div id="blogImagesRow" class="flex gap-3 overflow-x-auto pb-1"></div>
+      </div>
+
       <div class="p-3 border-b border-slate-100 flex flex-wrap gap-2 bg-white">
         <button onclick="copyBlogRich()" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">네이버 블로그용 서식 복사</button>
-        <button onclick="copyBlogHtml()" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">티스토리 HTML 소스 복사</button>
+        <button onclick="copyBlogHtmlClean()" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">티스토리 글+표 HTML 복사 (이미지 자리표시·고품질 추천)</button>
+        <button onclick="copyBlogHtml()" class="px-3 py-1.5 rounded-lg border border-indigo-200 text-indigo-700 hover:bg-indigo-50 text-xs font-semibold">전체 HTML 복사 (링크포함)</button>
         <button onclick="copyBlogText()" class="px-3 py-1.5 rounded-lg border border-slate-300 hover:bg-slate-50 text-xs font-semibold">순수 텍스트 복사</button>
       </div>
       <div id="blogModalBody" class="p-5 overflow-y-auto blog-preview flex-1"></div>
@@ -559,13 +566,13 @@
       { id: "a3", team: "리서치팀", role: "실검·뉴스 탐정", nickname: "개굴탐정", pokeId: 658, model: "crawl4ai-markdown", collab: "구글 트렌드·뉴스 RSS (정치 제외) + Crawl4AI 원문 추출" },
       { id: "a4", team: "리서치팀", role: "유튜브 급상승 분석관", nickname: "고라파덕트렌드", pokeId: 54, model: "youtube-trends-api", collab: "한국 유튜브 조회 급상승 주제·훅 패턴 수집" },
       { id: "a5", team: "리서치팀", role: "유입 점수 평가관", nickname: "뮤츠스코어", pokeId: 150, model: "groq-latest-free", collab: "검색량·시급성·공유력 채점 → TOP 10 선별" },
-      { id: "a6", team: "기획·카피팀", role: "팩트 정제관", nickname: "루카리오팩트", pokeId: 448, model: "crawl4ai-markdown", collab: "기사 본문 내 실제 수치·조건·일정만 추출" },
-      { id: "a7", team: "기획·카피팀", role: "바이럴 카피라이터", nickname: "가디안작가", pokeId: 282, model: "groq-latest-free", collab: "알맹이 6장 캐러셀(밑줄·방점 강조) + 스레드 글" },
-      { id: "a8", team: "기획·카피팀", role: "인간미·품질 검수관", nickname: "팬텀검수", pokeId: 94, model: "openrouter-latest-free", collab: "AI 상투어 차단 및 사람 말투 재작성 검수" },
+      { id: "a6", team: "기획·카피팀", role: "팩트 정제관", nickname: "루카리오팩트", pokeId: 448, model: "crawl4ai-markdown", collab: "원문에서 광고/노이즈 제거 후 검증된 핵심 팩트 10줄 정제" },
+      { id: "a7", team: "기획·카피팀", role: "바이럴 카피라이터", nickname: "가디안작가", pokeId: 282, model: "groq-latest-free", collab: "알맹이 6장 캐러셀(밑줄·방점 강조) 스토리보드 작성" },
+      { id: "a8", team: "기획·카피팀", role: "인간미·품질 검수관", nickname: "팬텀검수", pokeId: 94, model: "openrouter-latest-free", collab: "캐러셀·블로그 AI 상투어 제거 및 사람 말투 최종 검수" },
       { id: "a9", team: "디자인·캐러셀팀", role: "실사·아트 디렉터", nickname: "이브이아트", pokeId: 133, model: "pixabay-real-photo", collab: "슬라이드별 맞춤 Pixabay 실사 최우선 + 나노바나나/FLUX 보완" },
       { id: "a10", team: "디자인·캐러셀팀", role: "웹 조판 렌더러", nickname: "리자몽조판", pokeId: 6, model: "playwright-card-renderer", collab: "밝은 매거진 카드 · 초대형 글자 · 밑줄/방점 조판" },
-      { id: "a11", team: "디자인·캐러셀팀", role: "SNS 패키지 매니저", nickname: "토게피패키지", pokeId: 175, model: "cloudflare-llama-free", collab: "인스타 해시태그·캡션 + 스레드 문구 분리" },
-      { id: "a12", team: "블로그·SEO팀", role: "SEO·GEO 구조 설계관", nickname: "에브이SEO", pokeId: 196, model: "gemini-latest-free", collab: "소제목·표·FAQ 포함 1,000~1,500자 전문 원고" },
+      { id: "a11", team: "디자인·캐러셀팀", role: "SNS 패키지 매니저", nickname: "토게피패키지", pokeId: 175, model: "cloudflare-llama-free", collab: "인스타 알고리즘 캡션+해시태그 & 스레드 답글유도 문구 전담" },
+      { id: "a12", team: "블로그·SEO팀", role: "SEO·GEO 구조 설계관", nickname: "에브이SEO", pokeId: 196, model: "gemini-latest-free", collab: "소제목·표·FAQ 포함 1,100~1,500자 전문 원고 집필" },
       { id: "a13", team: "블로그·SEO팀", role: "HTML 조판 매니저", nickname: "거북왕HTML", pokeId: 9, model: "playwright-card-renderer", collab: "깨끗한 실사 이미지 배치 → 공개 레포 업로드" },
       { id: "a14", team: "발행·그로스팀", role: "멀티채널 발행 매니저", nickname: "님피아발행", pokeId: 700, model: "cloudflare-flux-image", collab: "2차 승인 즉시 인스타·스레드 캐러셀 동시 발행" },
       { id: "a15", team: "발행·그로스팀", role: "후기·댓글 그로스관", nickname: "블래키그로스", pokeId: 197, model: "gemini-latest-free", collab: "발행 후 댓글·도달·저장 수집 및 전과정 피드백" }
@@ -605,11 +612,12 @@
       agents: DEFAULT_AGENTS,
       skills: DEFAULT_SKILLS,
       schedules: DEFAULT_SCHEDULES,
-      dailyWorkflowYaml: "",
-      pipeline: { stage: "대기", briefing_id: "", candidates: [], current_job: null },
+      pipeline: { stage: "대기", briefing_id: "", candidates: [], candidate_statuses: {}, current_job: null },
       manifestItems: [],
       revisionNotes: [],
       pendingOrders: [],
+      pendingPickIndices: new Set(),
+      localApprovedIndices: new Set(),
       liveStatus: { state: "idle", agent_id: "", agent_nickname: "", team: "", task: "대기 중", progress_pct: 0, updated_at_kst: "" },
       wasRunning: false,
       errorLogs: { updated_at_kst: "", errors: [] },
@@ -637,7 +645,7 @@
       el.className = "toast-enter bg-slate-900 text-white text-xs px-4 py-2.5 rounded-xl shadow-lg";
       el.textContent = msg;
       document.getElementById("toastContainer").appendChild(el);
-      setTimeout(() => el.remove(), 4000);
+      setTimeout(() => el.remove(), 4200);
     }
 
     function pokeImg(id) {
@@ -821,24 +829,30 @@ jobs:
       return await putRepoText(repo, path, JSON.stringify(obj, null, 2), msg);
     }
 
-    async function fetchPendingCommandsList() {
-      if (!state.ghToken) return [];
+    async function fetchPendingCommandsDetails() {
+      if (!state.ghToken) return { orders: [], pickIndices: new Set() };
       try {
         const res = await fetch(`https://api.github.com/repos/${state.privateRepo}/contents/state/commands?t=${Date.now()}`, {
           headers: { "Authorization": `Bearer ${state.ghToken}`, "Accept": "application/vnd.github+json" },
           cache: "no-store"
         });
-        if (!res.ok) return [];
+        if (!res.ok) return { orders: [], pickIndices: new Set() };
         const files = await res.json();
-        if (!Array.isArray(files)) return [];
-        const items = [];
-        for (const f of files.slice(-10)) {
+        if (!Array.isArray(files)) return { orders: [], pickIndices: new Set() };
+        const orders = [];
+        const pickIndices = new Set();
+        for (const f of files.slice(-15)) {
           const obj = await fetchRepoJson(state.privateRepo, f.path);
-          if (obj && obj.action === "revision_note") items.push(obj);
+          if (!obj) continue;
+          if (obj.action === "revision_note") orders.push(obj);
+          if (obj.action === "pick_topic") {
+            if (Array.isArray(obj.indices)) obj.indices.forEach(i => pickIndices.add(String(i)));
+            else if (obj.index !== undefined) pickIndices.add(String(obj.index));
+          }
         }
-        return items;
+        return { orders, pickIndices };
       } catch (_) {
-        return [];
+        return { orders: [], pickIndices: new Set() };
       }
     }
 
@@ -997,7 +1011,7 @@ jobs:
         return;
       }
       try {
-        const [cfg, st, reg, pipe, gr, errs, revs, pend, wfText] = await Promise.all([
+        const [cfg, st, reg, pipe, gr, errs, revs, pendObj, wfText] = await Promise.all([
           fetchRepoJson(state.privateRepo, "config.json"),
           fetchRepoJson(state.privateRepo, "status.json"),
           fetchRepoJson(state.privateRepo, "state/model_registry.json"),
@@ -1005,7 +1019,7 @@ jobs:
           fetchRepoJson(state.privateRepo, "state/growth_report.json"),
           fetchRepoJson(state.privateRepo, "state/error_logs.json"),
           fetchRepoJson(state.privateRepo, "state/revision_notes.json"),
-          fetchPendingCommandsList(),
+          fetchPendingCommandsDetails(),
           fetchRepoText(state.privateRepo, ".github/workflows/daily_briefing.yml")
         ]);
 
@@ -1021,14 +1035,18 @@ jobs:
         }
         if (st) state.status = { ...state.status, ...st };
         if (reg) state.modelRegistry = reg;
-        if (pipe) state.pipeline = pipe;
+        if (pipe) {
+          if (pipe.briefing_id !== state.pipeline.briefing_id) state.localApprovedIndices.clear();
+          state.pipeline = pipe;
+        }
         if (gr) state.growthReport = gr;
         if (errs) state.errorLogs = errs;
         if (Array.isArray(revs)) state.revisionNotes = revs;
-        state.pendingOrders = pend;
+        state.pendingOrders = pendObj.orders;
+        state.pendingPickIndices = pendObj.pickIndices;
 
         document.getElementById("lastSyncLabel").textContent = `동기화 완료 (${new Date().toLocaleTimeString("ko-KR")})`;
-        addLog(`[동기화] 비공개(${state.privateRepo}) + 실제 스케줄(daily_briefing.yml) 반영`);
+        addLog(`[동기화] 비공개(${state.privateRepo}) + 실제 스케줄 반영`);
         renderAll();
       } catch (e) {
         document.getElementById("lastSyncLabel").textContent = `동기화 오류: ${e.message}`;
@@ -1088,11 +1106,16 @@ jobs:
       };
       try {
         await putRepoJson(state.privateRepo, `state/commands/${cmdId}.json`, cmdPayload, `chore: enqueue ${action}`);
-        const dispatched = await tryDispatchCheckApproval();
+        if (action === "pick_topic") {
+          if (Array.isArray(payloadObj.indices)) payloadObj.indices.forEach(i => state.localApprovedIndices.add(String(i)));
+          else if (payloadObj.index !== undefined) state.localApprovedIndices.add(String(payloadObj.index));
+          renderApprovals();
+        }
         if (action === "revision_note") {
           state.pendingOrders.push(cmdPayload);
           renderOffice();
         }
+        const dispatched = await tryDispatchCheckApproval();
         if (dispatched) setTimeout(pollLiveStatus, 2500);
         addLog(`[명령전송] '${action}' 접수 완료 (${dispatched ? "즉시 실행 시작" : "최대 5분 이내 자동 실행"})`);
         showToast(dispatched
@@ -1117,7 +1140,10 @@ jobs:
 
     function getErrorHint(msg) {
       const m = (msg || "").toLowerCase();
-      if (m.includes("session has expired") || m.includes("code\":190") || m.includes("oauth")) {
+      if (m.includes("2207051") || m.includes("application request limit") || m.includes("행동이 차단")) {
+        return "💡 해결 팁: 토큰 만료가 아닙니다! 짧은 시간 내 요청이 몰려 인스타그램 스팸 방어 쿨타임(2~24시간)이 걸렸습니다. 폰 인스타 앱에 확인 팝업이 떠 있는지 보시고 몇 시간 쉬었다가 다시 발행을 눌러보세요.";
+      }
+      if (m.includes("session has expired") || m.includes("code\":190") || m.includes("invalid oauth")) {
         return "💡 해결 팁: 토큰 유효기간이 만료되었습니다. Meta 개발자 페이지에서 60일 장기 토큰을 새로 발급해 GitHub Secrets에 교체해 주세요.";
       }
       if (m.includes("2207052") || m.includes("미디어를 가져올 수 없습니다")) {
@@ -1322,12 +1348,12 @@ jobs:
       }).join("");
 
       const steps = [
-        { s: "1. 리서치팀", d: "정치 제외 트렌드·뉴스·유튜브 수집 → 유입 TOP 10 선정" },
-        { s: "2. Crawl4AI·기획", d: "원문 추출 → 팩트·사람말투·밑줄/방점 알맹이 6장 설계" },
-        { s: "3. 디자인팀", d: "슬라이드별 Pixabay 실사 + 밝은 매거진 대형 글자 렌더링" },
-        { s: "4. 블로그·SEO팀", d: "깨끗한 실사 + 1,000~1,500자 전문 칼럼 공개 레포 저장" },
-        { s: "5. 2차 결제·발행", d: "텔레그램/대시보드 승인 시 인스타·스레드 동시 게시" },
-        { s: "6. 그로스 피드백", d: "발행 후 댓글·도달 수집 → 전 부서 다음 회차 자동 개선" }
+        { s: "1. 리서치·팩트", d: "개굴탐정 원문 수집 → 루카리오팩트 핵심 10줄 정제(즉시 다음 주제)" },
+        { s: "2. 카피·블로그(동시)", d: "가디안작가(6장) + 에브이SEO(1,500자) 병렬 작업" },
+        { s: "3. 품질·SNS 전담", d: "팬텀검수(사람말투) + 토게피패키지(인스타·스레드 최적화)" },
+        { s: "4. 실사·웹조판", d: "이브이아트(Pixabay) + 리자몽조판(1080×1350 렌더링)" },
+        { s: "5. 업로드·2차승인", d: "거북왕HTML 공개저장소 업로드 + 텔레그램 앨범 발송" },
+        { s: "6. 발행·그로스", d: "님피아발행(SNS) + 블래키그로스(댓글 분석 피드백)" }
       ];
       document.getElementById("collaborationSteps").innerHTML = steps.map(x => `
         <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
@@ -1340,6 +1366,10 @@ jobs:
     function renderApprovals() {
       const cands = state.pipeline.candidates || [];
       const job = state.pipeline.current_job;
+      const bid = state.pipeline.briefing_id || "";
+      const statuses = (state.pipeline.candidate_statuses && state.pipeline.candidate_statuses[bid]) || {};
+      const producedKeys = new Set(state.pipeline.produced_keys || []);
+
       let count = (cands.length > 0 && state.pipeline.stage === "1차_승인대기" ? 1 : 0) + (job && job.status === "2차_승인대기" ? 1 : 0);
       document.getElementById("navApprovalBadge").textContent = count;
 
@@ -1378,24 +1408,59 @@ jobs:
       if (cands.length > 0) {
         html += `
           <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">1차 주제 후보 ${cands.length}개 (${state.pipeline.stage || "대기"})</span>
-              <span class="text-xs text-slate-400">${state.pipeline.briefing_at_kst || ""}</span>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">1차 주제 후보 ${cands.length}개</span>
+                <span class="text-xs text-slate-400">${state.pipeline.briefing_at_kst || ""}</span>
+              </div>
+              <button onclick="produceCheckedTopics()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">🚀 체크한 주제들 한꺼번에 파이프라인 제작</button>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-              ${cands.map((c, idx) => `
-                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2 flex flex-col justify-between">
-                  <div>
-                    <div class="flex items-center justify-between text-[11px] text-indigo-600 font-semibold mb-1">
-                      <span>후보 #${idx + 1} · 📷 실사+밝은매거진형</span>
-                      <span>유입점수 ${c.score || 90}점</span>
+              ${cands.map((c, idx) => {
+                const sKey = String(idx);
+                let cState = statuses[sKey] || (producedKeys.has(`${bid}:${idx}`) ? "done" : "");
+                if (!cState && (state.pendingPickIndices.has(sKey) || state.localApprovedIndices.has(sKey))) {
+                  cState = "producing";
+                }
+
+                let cardStyle = "bg-slate-50 border-slate-200";
+                let badgeHtml = `<span class="text-indigo-600 font-semibold">후보 #${idx + 1} · 📷 실사+밝은매거진형</span>`;
+                let actionBtn = `
+                  <div class="flex items-center gap-2">
+                    <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 px-2.5 py-2 rounded-lg bg-white border cursor-pointer shrink-0">
+                      <input type="checkbox" class="cand-checkbox" value="${idx}" /> 선택
+                    </label>
+                    <button onclick="sendDashboardCommand('pick_topic', {briefing_id:'${bid}', index:${idx}})" class="flex-1 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">이 주제로 제작 시작 (1차 승인)</button>
+                  </div>`;
+
+                if (cState === "producing") {
+                  cardStyle = "bg-amber-50/80 border-2 border-amber-400";
+                  badgeHtml = `<span class="px-2 py-0.5 rounded-full bg-amber-500 text-white font-bold">⏳ 1차 승인됨 (제작 진행 중)</span>`;
+                  actionBtn = `<button disabled class="w-full py-2 rounded-lg bg-amber-200 text-amber-900 text-xs font-bold cursor-not-allowed">제작 파이프라인 진행 중 (중복 클릭 방지)</button>`;
+                } else if (cState === "done") {
+                  cardStyle = "bg-emerald-50/70 border-2 border-emerald-400";
+                  badgeHtml = `<span class="px-2 py-0.5 rounded-full bg-emerald-600 text-white font-bold">✅ 1차 승인 · 제작 완료</span>`;
+                  actionBtn = `<button onclick="switchTab('library')" class="w-full py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">📦 보관함에서 결과물 보기 →</button>`;
+                } else if (cState === "error") {
+                  cardStyle = "bg-rose-50/70 border-2 border-rose-300";
+                  badgeHtml = `<span class="px-2 py-0.5 rounded-full bg-rose-600 text-white font-bold">❌ 제작 오류</span>`;
+                  actionBtn = `<button onclick="sendDashboardCommand('pick_topic', {briefing_id:'${bid}', index:${idx}, force:true})" class="w-full py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold">🔄 다시 제작 시도</button>`;
+                }
+
+                return `
+                  <div class="p-3.5 rounded-xl border ${cardStyle} space-y-2.5 flex flex-col justify-between transition">
+                    <div>
+                      <div class="flex items-center justify-between text-[11px] mb-1.5">
+                        ${badgeHtml}
+                        <span class="text-slate-500 font-semibold">유입점수 ${c.score || 90}점</span>
+                      </div>
+                      <div class="font-bold text-sm text-slate-900">${escapeHtml(c.topic)}</div>
+                      <div class="text-xs text-slate-600 mt-1">${escapeHtml(c.hook_idea || "")}</div>
                     </div>
-                    <div class="font-bold text-sm text-slate-900">${c.topic}</div>
-                    <div class="text-xs text-slate-600 mt-1">${c.hook_idea || ""}</div>
+                    ${actionBtn}
                   </div>
-                  <button onclick="sendDashboardCommand('pick_topic', {briefing_id:'${state.pipeline.briefing_id || ""}', index:${idx}})" class="w-full py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold">이 주제로 제작 시작 (1차 승인)</button>
-                </div>
-              `).join("")}
+                `;
+              }).join("")}
             </div>
           </div>
         `;
@@ -1405,6 +1470,15 @@ jobs:
         html = `<div class="bg-white rounded-2xl border p-8 text-center text-xs text-slate-500">현재 대기 중인 1·2차 승인 안건이 없습니다.</div>`;
       }
       document.getElementById("approvalsContainer").innerHTML = html;
+    }
+
+    async function produceCheckedTopics() {
+      const checked = Array.from(document.querySelectorAll(".cand-checkbox:checked")).map(el => parseInt(el.value, 10));
+      if (!checked.length) {
+        return showToast("제작할 주제의 '선택' 체크박스를 1개 이상 체크하세요.");
+      }
+      const bid = state.pipeline.briefing_id || "";
+      await sendDashboardCommand("pick_topic", { briefing_id: bid, indices: checked });
     }
 
     function renderLibrary() {
@@ -1419,7 +1493,7 @@ jobs:
             <div>
               <span class="text-[11px] px-2 py-0.5 rounded-full ${item.published ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-700"} font-semibold">${item.published ? "발행 완료" : "제작 완료"}</span>
               <span class="text-[11px] text-slate-400 ml-2">${item.created_at_kst || ""}</span>
-              <h3 class="font-bold text-base text-slate-900 mt-1">${item.title}</h3>
+              <h3 class="font-bold text-base text-slate-900 mt-1">${escapeHtml(item.title)}</h3>
             </div>
             <div class="flex flex-wrap items-center gap-2">
               <button onclick="openBlogModal('${item.job_id}')" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">블로그 원고 열기 · 복사</button>
@@ -1487,6 +1561,28 @@ jobs:
       }
     }
 
+    async function copyActualImageToClipboard(imgUrl, label) {
+      try {
+        showToast(`${label} 그림을 복사하는 중...`);
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        await new Promise((resolve, reject) => {
+          img.onload = resolve;
+          img.onerror = reject;
+          img.src = imgUrl + (imgUrl.includes("?") ? "&" : "?") + "cb=" + Date.now();
+        });
+        const canvas = document.createElement("canvas");
+        canvas.width = img.naturalWidth;
+        canvas.height = img.naturalHeight;
+        canvas.getContext("2d").drawImage(img, 0, 0);
+        const pngBlob = await new Promise(resolve => canvas.toBlob(resolve, "image/png"));
+        await navigator.clipboard.write([new ClipboardItem({ "image/png": pngBlob })]);
+        showToast(`✅ '${label}' 그림 자체 복사 완료! 블로그 에디터에서 Ctrl+V 하세요.`);
+      } catch (e) {
+        showToast(`그림 복사 실패(브라우저 권한 확인): ${e.message || e}`);
+      }
+    }
+
     async function openBlogModal(jobId) {
       try {
         let data = await fetchRepoJson(state.publicRepo, `public_data/blogs/${jobId}.json`);
@@ -1499,6 +1595,26 @@ jobs:
         document.getElementById("blogModalTitle").textContent = data.seo_title || data.title;
         document.getElementById("blogModalTags").textContent = (data.tags || []).map(t => "#" + t).join(" ");
         document.getElementById("blogModalBody").innerHTML = data.html_body || "";
+
+        // 본문 이미지들을 추출해 [그림 자체 복사] 바를 렌더링
+        const tmp = document.createElement("div");
+        tmp.innerHTML = data.html_body || "";
+        const imgs = Array.from(tmp.querySelectorAll("img")).map(el => el.getAttribute("src")).filter(Boolean);
+        const shelf = document.getElementById("blogImagesShelf");
+        const row = document.getElementById("blogImagesRow");
+        if (imgs.length) {
+          shelf.classList.remove("hidden");
+          row.innerHTML = imgs.map((u, i) => `
+            <div class="shrink-0 bg-white p-1.5 rounded-xl border border-indigo-200 flex flex-col items-center gap-1.5">
+              <img src="${u}" class="w-28 h-20 object-cover rounded-lg" />
+              <button onclick="copyActualImageToClipboard('${u}', '이미지 ${i + 1}번')" class="w-full px-2 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[10px] font-bold">🖼️ 그림 ${i + 1} 복사</button>
+            </div>
+          `).join("");
+        } else {
+          shelf.classList.add("hidden");
+          row.innerHTML = "";
+        }
+
         openModal("blogModal");
       } catch (e) {
         showToast(e.message);
@@ -1525,10 +1641,21 @@ jobs:
       showToast("텍스트로 복사되었습니다.");
     }
 
+    async function copyBlogHtmlClean() {
+      if (!activeBlogData) return;
+      let idx = 0;
+      const cleaned = (activeBlogData.html_body || "").replace(/<p>\s*<img[^>]*>\s*<\/p>|<img[^>]*>/gi, () => {
+        idx += 1;
+        return `<p><strong>[👇 여기에 위 '그림 ${idx} 복사' 버튼으로 복사한 이미지를 붙여넣기 하세요]</strong></p>`;
+      });
+      await navigator.clipboard.writeText(`<h1>${activeBlogData.seo_title || ""}</h1>\n${cleaned}`);
+      showToast("외부 링크 없는 고품질 HTML이 복사되었습니다! 위 그림 버튼을 눌러 하나씩 Ctrl+V 하세요.");
+    }
+
     async function copyBlogHtml() {
       if (!activeBlogData) return;
       await navigator.clipboard.writeText(`<h1>${activeBlogData.seo_title || ""}</h1>\n${activeBlogData.html_body || ""}`);
-      showToast("티스토리/HTML 소스 코드가 복사되었습니다.");
+      showToast("전체 HTML 소스 코드가 복사되었습니다.");
     }
 
     async function copyBlogText() {
