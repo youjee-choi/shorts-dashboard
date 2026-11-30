@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 최신 기사 원문 심층 추출 중...",
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "알맹이 6장 캐러셀 카피 및 강조점([[밑줄]]/{{방점}}) 작성 중...",
   "topic": "삼성, CES서 인간 친화형 로봇 공개",
-  "progress_pct": 18,
-  "updated_at_kst": "2026-11-30 12:11:08"
+  "progress_pct": 35,
+  "updated_at_kst": "2026-11-30 12:11:14"
 }
