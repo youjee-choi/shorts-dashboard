@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-11-30 21:33:55",
+  "updated_at_kst": "2026-11-30 21:34:21",
   "items": [
     {
       "job_id": "pkg_20261129_092400_4",
@@ -98,20 +98,6 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121155_0/slide_06.jpg"
       ],
       "published": true
-    },
-    {
-      "job_id": "pkg_20261130_121409_0",
-      "title": "CES 삼성 인간친화 로봇",
-      "created_at_kst": "2026-11-30 12:14:32",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121409_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121409_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121409_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121409_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121409_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121409_0/slide_06.jpg"
-      ],
-      "published": false
     },
     {
       "job_id": "pkg_20261130_121508_3",
