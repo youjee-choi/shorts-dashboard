@@ -1,20 +1,6 @@
 {
-  "updated_at_kst": "2026-11-30 19:03:34",
+  "updated_at_kst": "2026-11-30 19:04:35",
   "items": [
-    {
-      "job_id": "pkg_20261128_224459_2",
-      "title": "韓총리, 삼전·하이닉스에 채용 요청",
-      "created_at_kst": "2026-11-28 22:45:33",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_224459_2/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_224459_2/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_224459_2/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_224459_2/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_224459_2/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_224459_2/slide_06.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261128_230325_0",
       "title": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?",
@@ -418,6 +404,20 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_04.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190304_0/slide_06.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261130_190405_2",
+      "title": "주담대 금리 역전, 중소기업보다 높다",
+      "created_at_kst": "2026-11-30 19:04:35",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190405_2/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190405_2/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190405_2/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190405_2/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190405_2/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190405_2/slide_06.jpg"
       ],
       "published": false
     }
