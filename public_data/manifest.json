@@ -1,20 +1,6 @@
 {
-  "updated_at_kst": "2026-11-30 19:06:45",
+  "updated_at_kst": "2026-11-30 19:07:53",
   "items": [
-    {
-      "job_id": "pkg_20261128_232021_4",
-      "title": "\"계좌 녹아\" 개미 10명 중 7명 물렸지만…\"곧 오를 것\" 희망회로 켰다 - 머니투데이",
-      "created_at_kst": "2026-11-28 23:20:43",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_232021_4/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_232021_4/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_232021_4/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_232021_4/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_232021_4/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261128_232021_4/slide_06.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261129_075940_1",
       "title": "엔비디아 칩, 돌고 돌아 미 항모전단 겨눈다",
@@ -418,6 +404,20 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190616_2/slide_04.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190616_2/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190616_2/slide_06.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261130_190723_0",
+      "title": "증권시장안정 펀드 급등 비밀",
+      "created_at_kst": "2026-11-30 19:07:53",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_190723_0/slide_06.jpg"
       ],
       "published": false
     }
