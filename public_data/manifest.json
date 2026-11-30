@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-11-30 21:31:18",
+  "updated_at_kst": "2026-11-30 21:31:40",
   "items": [
     {
       "job_id": "pkg_20261129_092400_4",
@@ -222,20 +222,6 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121823_9/slide_04.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121823_9/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121823_9/slide_06.jpg"
-      ],
-      "published": false
-    },
-    {
-      "job_id": "pkg_20261130_121910_2",
-      "title": "소아 RSV 예방 확대",
-      "created_at_kst": "2026-11-30 12:19:31",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121910_2/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121910_2/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121910_2/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121910_2/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121910_2/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_121910_2/slide_06.jpg"
       ],
       "published": false
     },
