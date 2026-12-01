@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "화장품 부당광고, 비염·두통 완화 주장 검증",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-01 20:36:34"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "AI 상투어 제거 및 사람 말투 최종 품질 검수 중...",
+  "topic": "엔비디아 사태와 미국·중국 반도체 규제 강화",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-01 20:36:45"
 }
