@@ -1,11 +1,11 @@
 {
-  "state": "idle",
-  "workflow": "daily_briefing",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "1차 승인 요청 발송 완료",
+  "state": "running",
+  "workflow": "check_approval",
+  "agent_id": "a2",
+  "agent_nickname": "메타동기",
+  "team": "비서실",
+  "task": "4개 주제 조립라인 병렬 가동 시작...",
   "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-12-01 19:39:38"
+  "progress_pct": 8,
+  "updated_at_kst": "2026-12-01 20:32:20"
 }
