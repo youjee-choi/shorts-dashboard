@@ -1,11 +1,11 @@
 {
-  "state": "idle",
+  "state": "running",
   "workflow": "daily_briefing",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "1차 승인 요청 발송 완료",
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "실시간 구글 트렌드·경제/IT/생활 뉴스 RSS 수집 중...",
   "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-12-01 14:44:16"
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-01 19:39:19"
 }
