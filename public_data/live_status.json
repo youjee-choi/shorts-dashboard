@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
   "team": "디자인·캐러셀팀",
-  "task": "슬라이드별 맞춤 실사(Pixabay) 및 배경 수집 중...",
+  "task": "1080×1350 밝은 매거진 카드뉴스 6장 렌더링 중...",
   "topic": "엔비디아 사태와 미국·중국 반도체 규제 강화",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-01 20:36:46"
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-01 20:36:52"
 }
