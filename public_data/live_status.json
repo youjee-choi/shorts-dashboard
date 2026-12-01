@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
-  "topic": "국민연금공단 최신 혜택 정리",
-  "progress_pct": 14,
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "1,100~1,500자 블로그 전문 칼럼 집필 중...",
+  "topic": "지역화폐 활용 꿀팁·절약법",
+  "progress_pct": 48,
   "updated_at_kst": "2026-12-01 11:07:47"
 }
