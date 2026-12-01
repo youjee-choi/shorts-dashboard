@@ -223,7 +223,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 class="font-bold text-base text-slate-900">1차(유입 주제 10개 후보) · 2차(완성 캐러셀 6장·블로그) 결제함</h2>
-          <p class="text-xs text-slate-500">승인한 주제는 색상/배지로 구분되어 중복 클릭을 방지하며, 여러 개를 체크해 한꺼번에 파이프라인 제작할 수 있습니다.</p>
+          <p class="text-xs text-slate-500">승인한 주제는 색상/배지로 구분되며, 슬라이드 클릭 시 팝업으로 크게 넘겨볼 수 있습니다.</p>
         </div>
         <button onclick="syncFromGitHub()" class="px-3 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 text-xs font-semibold hover:bg-indigo-100">새로고침</button>
       </div>
@@ -232,12 +232,19 @@
 
     <!-- TAB 3: 캐러셀 · 블로그 보관함 -->
     <section id="tab-library" class="tab-panel hidden space-y-4">
-      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-2">
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 class="font-bold text-base text-slate-900">공개 레포 저장 캐러셀(6장) & 블로그 완성 원고 보관함</h2>
-          <p class="text-xs text-slate-500">블로그 원고·그림 자체 복사, 인스타·스레드 동시 발행, 파일 삭제(GitHub 연동)를 한곳에서 처리하세요.</p>
+          <div class="flex flex-wrap items-center gap-2">
+            <h2 class="font-bold text-base text-slate-900">공개 레포 저장 캐러셀(6장) & 블로그 보관함</h2>
+            <span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px] font-semibold">⏰ 48시간 경과 시 자동 삭제</span>
+          </div>
+          <p class="text-xs text-slate-500 mt-0.5">슬라이드를 누르면 팝업으로 바로 넘겨볼 수 있고, 여러 개를 체크해 한 번에 삭제할 수 있습니다.</p>
         </div>
-        <button onclick="syncPublicLibrary()" class="px-3 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700">보관함 새로고침</button>
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="toggleAllLibraryCheckboxes()" class="px-3 py-1.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-xs font-semibold">☑️ 전체 선택/해제</button>
+          <button id="batchDeleteLibBtn" onclick="deleteSelectedPackagesFromRepo()" class="px-3.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold">🗑️ 선택 삭제 (0개)</button>
+          <button onclick="syncPublicLibrary()" class="px-3 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700">새로고침</button>
+        </div>
       </div>
       <div id="libraryContainer" class="space-y-4"></div>
     </section>
@@ -385,6 +392,25 @@
     </section>
   </main>
 
+  <!-- Modal: 캐러셀 팝업 라이트박스 (좌우 넘기기) -->
+  <div id="carouselLightboxModal" class="hidden fixed inset-0 bg-slate-950/85 z-50 flex flex-col items-center justify-center p-3 sm:p-5">
+    <div class="w-full max-w-xl flex items-center justify-between text-white mb-2.5 px-1">
+      <div class="min-w-0 pr-2">
+        <div id="lightboxTitle" class="font-bold text-sm truncate">카드뉴스 미리보기</div>
+        <div id="lightboxCounter" class="text-xs text-slate-300">1 / 6</div>
+      </div>
+      <button onclick="closeModal('carouselLightboxModal')" class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold shrink-0">✕ 닫기</button>
+    </div>
+
+    <div class="relative w-full max-w-xl flex items-center justify-center">
+      <button onclick="stepLightbox(-1)" class="absolute left-2 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-slate-900/75 hover:bg-slate-900 text-white font-bold text-lg flex items-center justify-center shadow-lg border border-white/20">◀</button>
+      <img id="lightboxImg" src="" class="max-h-[70vh] w-auto rounded-2xl shadow-2xl border border-white/15 object-contain bg-slate-900" alt="슬라이드 확대" />
+      <button onclick="stepLightbox(1)" class="absolute right-2 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-slate-900/75 hover:bg-slate-900 text-white font-bold text-lg flex items-center justify-center shadow-lg border border-white/20">▶</button>
+    </div>
+
+    <div id="lightboxThumbs" class="w-full max-w-xl flex justify-center gap-2 overflow-x-auto mt-3 pb-1"></div>
+  </div>
+
   <!-- Modal: GitHub 연동 설정 -->
   <div id="settingsModal" class="hidden fixed inset-0 bg-slate-900/50 z-50 flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-lg w-full p-5 space-y-4 shadow-xl">
@@ -402,7 +428,7 @@
           <input id="ghPublicRepoField" type="text" placeholder="예: youjee-choi/shorts-dashboard" class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
         <div>
-          <label class="block text-slate-700 font-semibold mb-1">3) GitHub PAT 토큰 (Contents · Actions · Workflows 모두 Read and write 권장)</label>
+          <label class="block text-slate-700 font-semibold mb-1">3) GitHub PAT 토큰 (Contents & Actions: Read and write)</label>
           <input id="ghTokenField" type="password" placeholder="github_pat_..." class="w-full px-3 py-2 rounded-xl border border-slate-200" />
         </div>
       </div>
@@ -514,7 +540,6 @@
         <button onclick="closeModal('blogModal')" class="px-2.5 py-1 rounded-lg border text-xs">닫기</button>
       </div>
 
-      <!-- 본문용 깨끗한 실사 사진 '그림 자체 복사' 영역 (품질 저하 방지) -->
       <div id="blogImagesShelf" class="hidden p-3 bg-indigo-50/70 border-b border-indigo-100 space-y-2">
         <div class="text-[11px] font-bold text-indigo-900">🖼️ 블로그 품질 보호용 이미지 (클릭하면 외부 링크가 아닌 '실제 그림'이 복사되어 에디터 Ctrl+V 시 자체 서버에 업로드됩니다)</div>
         <div id="blogImagesRow" class="flex gap-3 overflow-x-auto pb-1"></div>
@@ -612,6 +637,7 @@
       agents: DEFAULT_AGENTS,
       skills: DEFAULT_SKILLS,
       schedules: DEFAULT_SCHEDULES,
+      dailyWorkflowYaml: "",
       pipeline: { stage: "대기", briefing_id: "", candidates: [], candidate_statuses: {}, current_job: null },
       manifestItems: [],
       revisionNotes: [],
@@ -632,6 +658,9 @@
     let editSchedId = null;
     let activeBlogData = null;
     let pollTimer = null;
+    let lightboxSlides = [];
+    let lightboxIdx = 0;
+    let lightboxTitle = "";
 
     function addLog(msg) {
       const t = new Date().toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" });
@@ -654,6 +683,46 @@
 
     function openModal(id) { document.getElementById(id).classList.remove("hidden"); }
     function closeModal(id) { document.getElementById(id).classList.add("hidden"); }
+
+    function openCarouselViewer(slides, startIdx, title) {
+      if (!slides || !slides.length) return;
+      lightboxSlides = slides;
+      lightboxIdx = Math.max(0, Math.min(startIdx || 0, slides.length - 1));
+      lightboxTitle = title || "카드뉴스 미리보기";
+      renderLightbox();
+      openModal("carouselLightboxModal");
+    }
+
+    function openLibraryViewer(jobId, startIdx) {
+      const item = state.manifestItems.find(x => x.job_id === jobId);
+      if (!item) return;
+      openCarouselViewer(item.slide_paths || [], startIdx, item.title);
+    }
+
+    function stepLightbox(delta) {
+      if (!lightboxSlides.length) return;
+      lightboxIdx = (lightboxIdx + delta + lightboxSlides.length) % lightboxSlides.length;
+      renderLightbox();
+    }
+
+    function renderLightbox() {
+      document.getElementById("lightboxTitle").textContent = lightboxTitle;
+      document.getElementById("lightboxCounter").textContent = `${lightboxIdx + 1} / ${lightboxSlides.length}`;
+      document.getElementById("lightboxImg").src = lightboxSlides[lightboxIdx];
+      document.getElementById("lightboxThumbs").innerHTML = lightboxSlides.map((u, i) => `
+        <button onclick="lightboxIdx=${i};renderLightbox()" class="shrink-0 rounded-lg overflow-hidden border-2 ${i === lightboxIdx ? "border-indigo-400 scale-105" : "border-white/20 opacity-60 hover:opacity-100"} transition">
+          <img src="${u}" class="w-12 h-14 object-cover" />
+        </button>
+      `).join("");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      const modal = document.getElementById("carouselLightboxModal");
+      if (modal.classList.contains("hidden")) return;
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      else if (e.key === "ArrowRight") stepLightbox(1);
+      else if (e.key === "Escape") closeModal("carouselLightboxModal");
+    });
 
     function switchTab(tab) {
       document.querySelectorAll(".tab-panel").forEach(p => p.classList.add("hidden"));
@@ -757,17 +826,26 @@ jobs:
           PUBLIC_REPO_TOKEN: \${{ secrets.PUBLIC_REPO_TOKEN }}
         run: python scripts/run_briefing.py --prepare
 
-      - name: Step 2 - Commit & push state safely (with retry)
+      - name: Step 2 - Commit & push state safely (conflict-free)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add state/ status.json || true
+          git add -A state/ status.json || true
           if ! git diff --staged --quiet; then
             git commit -m "chore: save 1st briefing candidates"
+            pushed=0
             for i in 1 2 3; do
-              git pull --rebase && git push && break
+              git rebase --abort 2>/dev/null || true
+              if git pull --rebase -X theirs && git push; then
+                pushed=1
+                break
+              fi
               sleep 3
             done
+            if [ "\$pushed" -ne 1 ]; then
+              echo "git push failed"
+              exit 1
+            fi
           fi
 
       - name: Step 3 - Send 1st approval Telegram message
@@ -827,6 +905,45 @@ jobs:
 
     async function putRepoJson(repo, path, obj, msg) {
       return await putRepoText(repo, path, JSON.stringify(obj, null, 2), msg);
+    }
+
+    async function deleteRepoFolderFiles(repo, folderPath, msg) {
+      const headers = {
+        "Authorization": `Bearer ${state.ghToken}`,
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json"
+      };
+      const res = await fetch(`https://api.github.com/repos/${repo}/contents/${folderPath}?t=${Date.now()}`, { headers, cache: "no-store" });
+      if (!res.ok) return;
+      const files = await res.json();
+      if (!Array.isArray(files)) return;
+      for (const f of files) {
+        if (f.type === "file" && f.sha) {
+          await fetch(`https://api.github.com/repos/${repo}/contents/${f.path}`, {
+            method: "DELETE",
+            headers,
+            body: JSON.stringify({ message: msg, sha: f.sha })
+          });
+        }
+      }
+    }
+
+    async function deleteRepoFileIfExists(repo, path, msg) {
+      const url = `https://api.github.com/repos/${repo}/contents/${path}`;
+      const headers = {
+        "Authorization": `Bearer ${state.ghToken}`,
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json"
+      };
+      const getRes = await fetch(url, { headers, cache: "no-store" });
+      if (!getRes.ok) return;
+      const fileData = await getRes.json();
+      if (!fileData.sha) return;
+      await fetch(url, {
+        method: "DELETE",
+        headers,
+        body: JSON.stringify({ message: msg, sha: fileData.sha })
+      });
     }
 
     async function fetchPendingCommandsDetails() {
@@ -951,24 +1068,6 @@ jobs:
       }
     }
 
-    async function deleteRepoFileIfExists(repo, path, msg) {
-      const url = `https://api.github.com/repos/${repo}/contents/${path}`;
-      const headers = {
-        "Authorization": `Bearer ${state.ghToken}`,
-        "Accept": "application/vnd.github+json",
-        "Content-Type": "application/json"
-      };
-      const getRes = await fetch(url, { headers, cache: "no-store" });
-      if (!getRes.ok) return;
-      const fileData = await getRes.json();
-      if (!fileData.sha) return;
-      await fetch(url, {
-        method: "DELETE",
-        headers,
-        body: JSON.stringify({ message: msg, sha: fileData.sha })
-      });
-    }
-
     async function tryDispatchCheckApproval() {
       if (!state.ghToken) return false;
       try {
@@ -1089,7 +1188,7 @@ jobs:
         showToast("✅ 실제 GitHub 예약 시간표(daily_briefing.yml)까지 반영되었습니다!");
       } catch (e) {
         if (String(e.message).includes("403") || String(e.message).includes("404") || String(e.message).includes("workflow")) {
-          showToast("⚠️ config.json은 저장됐지만 daily_briefing.yml 수정 권한이 없습니다. PAT 토큰에 'Workflows: Read and write'를 켜거나 아래 YAML을 복사해 붙여넣으세요.");
+          showToast("⚠️ config.json은 저장됐지만 daily_briefing.yml 수정 권한이 없습니다. 아래 YAML을 복사해 직접 붙여넣으세요.");
         } else {
           showToast(`캘린더 반영 실패: ${e.message}`);
         }
@@ -1348,7 +1447,7 @@ jobs:
       }).join("");
 
       const steps = [
-        { s: "1. 리서치·팩트", d: "개굴탐정 원문 수집 → 루카리오팩트 핵심 10줄 정제(즉시 다음 주제)" },
+        { s: "1. 리서치·팩트", d: "개굴탐정+고라파덕 동시 수집 → 루카리오팩트 정제" },
         { s: "2. 카피·블로그(동시)", d: "가디안작가(6장) + 에브이SEO(1,500자) 병렬 작업" },
         { s: "3. 품질·SNS 전담", d: "팬텀검수(사람말투) + 토게피패키지(인스타·스레드 최적화)" },
         { s: "4. 실사·웹조판", d: "이브이아트(Pixabay) + 리자몽조판(1080×1350 렌더링)" },
@@ -1382,18 +1481,22 @@ jobs:
               <span class="px-3 py-1 rounded-full bg-indigo-600 text-white text-xs font-bold">2차 최종 승인 대기</span>
               <span class="text-xs text-slate-500">${job.created_at_kst || ""}</span>
             </div>
-            <div class="font-bold text-base text-slate-900">${job.title}</div>
+            <div class="font-bold text-base text-slate-900">${escapeHtml(job.title)}</div>
             <div class="flex gap-2.5 overflow-x-auto pb-2">
-              ${slides.map((u, i) => `<img src="${u}?t=${Date.now()}" class="w-40 aspect-[4/5] object-cover rounded-xl border border-slate-200 shrink-0" title="슬라이드 ${i+1}" />`).join("")}
+              ${slides.map((u, i) => `
+                <button type="button" onclick="openCarouselViewer(state.pipeline.current_job.slide_urls, ${i}, state.pipeline.current_job.title)" class="shrink-0 group relative">
+                  <img src="${u}?t=${Date.now()}" class="w-40 aspect-[4/5] object-cover rounded-xl border border-slate-200 group-hover:opacity-90" title="클릭해서 크게 보기 (${i+1}장)" />
+                </button>
+              `).join("")}
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
               <div class="p-3 rounded-xl bg-slate-50 border">
                 <div class="font-bold text-slate-700 mb-1">인스타그램 캡션</div>
-                <div class="whitespace-pre-wrap text-slate-600">${job.ig_caption || ""}</div>
+                <div class="whitespace-pre-wrap text-slate-600">${escapeHtml(job.ig_caption || "")}</div>
               </div>
               <div class="p-3 rounded-xl bg-slate-50 border">
                 <div class="font-bold text-slate-700 mb-1">스레드 대화유도 문구</div>
-                <div class="whitespace-pre-wrap text-slate-600">${job.threads_text || ""}</div>
+                <div class="whitespace-pre-wrap text-slate-600">${escapeHtml(job.threads_text || "")}</div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 justify-end">
@@ -1481,19 +1584,37 @@ jobs:
       await sendDashboardCommand("pick_topic", { briefing_id: bid, indices: checked });
     }
 
+    function updateLibSelectionCount() {
+      const n = document.querySelectorAll(".lib-checkbox:checked").length;
+      const btn = document.getElementById("batchDeleteLibBtn");
+      if (btn) btn.textContent = `🗑️ 선택 삭제 (${n}개)`;
+    }
+
+    function toggleAllLibraryCheckboxes() {
+      const boxes = Array.from(document.querySelectorAll(".lib-checkbox"));
+      if (!boxes.length) return;
+      const allChecked = boxes.every(b => b.checked);
+      boxes.forEach(b => { b.checked = !allChecked; });
+      updateLibSelectionCount();
+    }
+
     function renderLibrary() {
       const container = document.getElementById("libraryContainer");
       if (!state.manifestItems.length) {
         container.innerHTML = `<div class="bg-white rounded-2xl border p-8 text-center text-xs text-slate-500">아직 공개 저장소에 생성된 캐러셀·블로그가 없습니다.</div>`;
+        updateLibSelectionCount();
         return;
       }
       container.innerHTML = state.manifestItems.slice().reverse().map(item => `
         <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <span class="text-[11px] px-2 py-0.5 rounded-full ${item.published ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-700"} font-semibold">${item.published ? "발행 완료" : "제작 완료"}</span>
-              <span class="text-[11px] text-slate-400 ml-2">${item.created_at_kst || ""}</span>
-              <h3 class="font-bold text-base text-slate-900 mt-1">${escapeHtml(item.title)}</h3>
+            <div class="flex items-start gap-2.5">
+              <input type="checkbox" class="lib-checkbox mt-1 w-4 h-4 rounded accent-rose-600 cursor-pointer shrink-0" value="${item.job_id}" onchange="updateLibSelectionCount()" />
+              <div>
+                <span class="text-[11px] px-2 py-0.5 rounded-full ${item.published ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-700"} font-semibold">${item.published ? "발행 완료" : "제작 완료"}</span>
+                <span class="text-[11px] text-slate-400 ml-2">${item.created_at_kst || ""}</span>
+                <h3 class="font-bold text-base text-slate-900 mt-1">${escapeHtml(item.title)}</h3>
+              </div>
             </div>
             <div class="flex flex-wrap items-center gap-2">
               <button onclick="openBlogModal('${item.job_id}')" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">블로그 원고 열기 · 복사</button>
@@ -1501,18 +1622,20 @@ jobs:
                 ? `<span class="px-3.5 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold">✅ 인스타·스레드 발행됨</span>`
                 : `<button onclick="publishFromLibrary('${item.job_id}')" class="px-4 py-2 rounded-xl bg-gradient-to-r from-pink-600 to-violet-600 hover:opacity-90 text-white text-xs font-semibold">🚀 인스타·스레드 동시 발행</button>`
               }
-              <button onclick="deletePackageFromRepo('${item.job_id}')" class="px-3.5 py-2 rounded-xl border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-semibold">🗑️ 삭제 (깃허브 연동)</button>
+              <button onclick="deletePackagesByIds(['${item.job_id}'])" class="px-3.5 py-2 rounded-xl border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-semibold">🗑️ 삭제</button>
             </div>
           </div>
           <div class="flex gap-2.5 overflow-x-auto pb-1">
             ${(item.slide_paths || []).map((p, i) => `
-              <a href="${p}" target="_blank" class="shrink-0">
-                <img src="${p}" class="w-36 aspect-[4/5] object-cover rounded-xl border border-slate-200 hover:opacity-90" alt="슬라이드 ${i+1}" />
-              </a>
+              <button type="button" onclick="openLibraryViewer('${item.job_id}', ${i})" class="shrink-0 group relative focus:outline-none">
+                <img src="${p}" class="w-36 aspect-[4/5] object-cover rounded-xl border border-slate-200 group-hover:opacity-90 group-hover:ring-2 group-hover:ring-indigo-400 transition" alt="슬라이드 ${i+1}" />
+                <span class="absolute bottom-1.5 right-1.5 bg-slate-900/75 text-white text-[10px] px-1.5 py-0.5 rounded-md opacity-0 group-hover:opacity-100 transition">🔍 확대</span>
+              </button>
             `).join("")}
           </div>
         </div>
       `).join("");
+      updateLibSelectionCount();
     }
 
     async function publishFromLibrary(jobId) {
@@ -1522,40 +1645,39 @@ jobs:
       await sendDashboardCommand("pub_go", { job_id: jobId });
     }
 
-    async function deletePackageFromRepo(jobId) {
+    async function deleteSelectedPackagesFromRepo() {
+      const checkedIds = Array.from(document.querySelectorAll(".lib-checkbox:checked")).map(el => el.value);
+      if (!checkedIds.length) return showToast("삭제할 항목의 체크박스를 1개 이상 선택하세요.");
+      await deletePackagesByIds(checkedIds);
+    }
+
+    async function deletePackagesByIds(jobIds) {
       if (!state.ghToken) {
         openModal("settingsModal");
         return showToast("삭제하려면 먼저 연동 설정에서 GitHub PAT 토큰을 입력하세요.");
       }
-      const target = state.manifestItems.find(x => x.job_id === jobId);
-      if (!target) return;
-      if (!confirm(`'${target.title}' 콘텐츠와 GitHub에 저장된 이미지·블로그 파일을 모두 삭제할까요?`)) return;
+      if (!confirm(`선택한 ${jobIds.length}개 콘텐츠와 GitHub에 저장된 이미지·블로그 파일을 모두 삭제할까요?`)) return;
 
-      showToast("GitHub 저장소에서 파일 삭제 중입니다...");
+      showToast(`${jobIds.length}개 항목의 GitHub 파일을 삭제 중입니다...`);
       try {
-        const slideCount = (target.slide_paths || []).length || 6;
-        for (let i = 1; i <= Math.max(slideCount, 7); i++) {
-          const fname = `public_data/carousels/${jobId}/slide_${String(i).padStart(2, "0")}.jpg`;
-          await deleteRepoFileIfExists(state.publicRepo, fname, `chore: delete ${fname}`);
+        for (const jobId of jobIds) {
+          await deleteRepoFolderFiles(state.publicRepo, `public_data/carousels/${jobId}`, `chore: delete carousel folder ${jobId}`);
+          await deleteRepoFileIfExists(state.publicRepo, `public_data/blogs/${jobId}.html`, `chore: delete blog html ${jobId}`);
+          await deleteRepoFileIfExists(state.publicRepo, `public_data/blogs/${jobId}.json`, `chore: delete blog json ${jobId}`);
         }
-        for (let b = 1; b <= 3; b++) {
-          await deleteRepoFileIfExists(state.publicRepo, `public_data/carousels/${jobId}/blog_photo_0${b}.jpg`, `chore: delete blog photo ${b}`);
-        }
-        await deleteRepoFileIfExists(state.publicRepo, `public_data/carousels/${jobId}/blog_cover_photo.jpg`, `chore: delete cover`);
-        await deleteRepoFileIfExists(state.publicRepo, `public_data/blogs/${jobId}.html`, `chore: delete blog html`);
-        await deleteRepoFileIfExists(state.publicRepo, `public_data/blogs/${jobId}.json`, `chore: delete blog json`);
 
-        const nextItems = state.manifestItems.filter(x => x.job_id !== jobId);
+        const idSet = new Set(jobIds);
+        const nextItems = state.manifestItems.filter(x => !idSet.has(x.job_id));
         await putRepoJson(
           state.publicRepo,
           "public_data/manifest.json",
           { updated_at_kst: new Date().toLocaleString("sv-SE", { timeZone: "Asia/Seoul" }), items: nextItems },
-          `chore: remove ${jobId} from manifest`
+          `chore: remove ${jobIds.length} item(s) from manifest`
         );
         state.manifestItems = nextItems;
         renderLibrary();
-        addLog(`[삭제완료] '${target.title}' 공개 저장소 파일 및 목록 삭제 완료`);
-        showToast("보관함과 GitHub 저장소에서 완전히 삭제되었습니다.");
+        addLog(`[삭제완료] ${jobIds.length}개 보관함 콘텐츠 및 GitHub 파일 일괄 삭제 완료`);
+        showToast(`✅ ${jobIds.length}개 항목이 보관함과 GitHub에서 완전히 삭제되었습니다.`);
       } catch (e) {
         showToast(`삭제 실패: ${e.message}`);
       }
@@ -1596,7 +1718,6 @@ jobs:
         document.getElementById("blogModalTags").textContent = (data.tags || []).map(t => "#" + t).join(" ");
         document.getElementById("blogModalBody").innerHTML = data.html_body || "";
 
-        // 본문 이미지들을 추출해 [그림 자체 복사] 바를 렌더링
         const tmp = document.createElement("div");
         tmp.innerHTML = data.html_body || "";
         const imgs = Array.from(tmp.querySelectorAll("img")).map(el => el.getAttribute("src")).filter(Boolean);
