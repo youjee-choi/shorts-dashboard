@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "스마트 워치로 수면 관리, 건강한 생활 습관 만들기",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-01 22:55:55"
+  "agent_id": "a13",
+  "agent_nickname": "거북왕HTML",
+  "team": "블로그·SEO팀",
+  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
+  "topic": "AI 문서 자동작성 퀵 독스, 업무 효율 2배 비법",
+  "progress_pct": 92,
+  "updated_at_kst": "2026-12-01 22:55:57"
 }
