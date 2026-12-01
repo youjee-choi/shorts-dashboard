@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "1,100~1,500자 블로그 전문 칼럼 집필 중...",
-  "topic": "화장품 부당광고, 비염·두통 완화 주장 검증",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-01 20:35:28"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 6장 렌더링 중...",
+  "topic": "증안펀드 투입으로 공매도 위협 완화",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-01 20:35:35"
 }
