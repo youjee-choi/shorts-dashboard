@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-01 20:37:15",
+  "updated_at_kst": "2026-12-01 20:38:17",
   "items": [
     {
       "job_id": "pkg_20261129_092400_4",
@@ -334,6 +334,20 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203646_60_1/slide_04.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203646_60_1/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203646_60_1/slide_06.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261201_203749_83_3",
+      "title": "환율 1600원 시대 해외여행 환전 꿀팁",
+      "created_at_kst": "2026-12-01 20:38:17",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_06.jpg"
       ],
       "published": false
     }
