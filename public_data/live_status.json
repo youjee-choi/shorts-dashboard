@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
   "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 6장 렌더링 중...",
-  "topic": "수소연료전지 전망과 투자 포인트",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-01 11:08:59"
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "topic": "국민연금공단 최신 혜택 정리",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-01 11:09:00"
 }
