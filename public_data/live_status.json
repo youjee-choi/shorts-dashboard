@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 업로드 중...",
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
   "topic": "엔비디아 사태와 미국·중국 반도체 규제 강화",
-  "progress_pct": 92,
-  "updated_at_kst": "2026-12-01 20:36:55"
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-01 20:37:16"
 }
