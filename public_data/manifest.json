@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-01 11:09:51",
+  "updated_at_kst": "2026-12-01 11:09:59",
   "items": [
     {
       "job_id": "pkg_20261129_092400_4",
@@ -292,6 +292,20 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_110850_27_0/slide_04.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_110850_27_0/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_110850_27_0/slide_06.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261201_110900_48_2",
+      "title": "국민연금 최신 혜택 정리",
+      "created_at_kst": "2026-12-01 11:09:59",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_110900_48_2/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_110900_48_2/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_110900_48_2/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_110900_48_2/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_110900_48_2/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_110900_48_2/slide_06.jpg"
       ],
       "published": false
     }
