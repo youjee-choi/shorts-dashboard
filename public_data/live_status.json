@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "스마트 워치로 수면 관리, 건강한 생활 습관 만들기",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-01 22:56:28"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "다자녀 청약통장 사기 현황과 예방 가이드",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-01 22:56:38"
 }
