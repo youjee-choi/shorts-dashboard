@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
   "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
-  "topic": "다자녀 청약통장 사기 현황과 예방 가이드",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-01 22:54:58"
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "AI 문서 자동작성 퀵 독스, 업무 효율 2배 비법",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-01 22:54:59"
 }
