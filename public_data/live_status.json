@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "국민연금공단 최신 혜택 정리",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-01 11:07:55"
+  "task": "AI 상투어 제거 및 사람 말투 최종 품질 검수 중...",
+  "topic": "지역화폐 활용 꿀팁·절약법",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-01 11:08:01"
 }
