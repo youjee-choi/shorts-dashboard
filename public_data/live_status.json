@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 업로드 중...",
-  "topic": "화장품 부당광고, 비염·두통 완화 주장 검증",
-  "progress_pct": 92,
-  "updated_at_kst": "2026-12-01 20:36:11"
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "유튜브 인기 훅 반영해 알맹이 6장 카드뉴스 작성 중...",
+  "topic": "달러-엔 환율 변동, 해외여행 비용 절감 팁",
+  "progress_pct": 40,
+  "updated_at_kst": "2026-12-01 20:36:12"
 }
