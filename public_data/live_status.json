@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "슬라이드별 맞춤 실사(Pixabay) 및 배경 수집 중...",
-  "topic": "지역화폐 활용 꿀팁·절약법",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-01 11:08:03"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "AI 상투어 제거 및 사람 말투 최종 품질 검수 중...",
+  "topic": "수소연료전지 전망과 투자 포인트",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-01 11:08:49"
 }
