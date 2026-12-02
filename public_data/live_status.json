@@ -1,11 +1,11 @@
 {
-  "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "전기차 보조금 신청 체크리스트",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-02 23:08:55"
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-02 23:09:00"
 }
