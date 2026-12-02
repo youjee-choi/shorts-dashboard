@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
   "team": "기획·카피팀",
-  "task": "AI 상투어 제거 및 사람 말투 최종 품질 검수 중...",
-  "topic": "다자녀 청약통장 부정청약 현황",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-02 09:34:35"
+  "task": "유튜브 인기 훅 반영해 알맹이 7장 카드뉴스 작성 중...",
+  "topic": "전기차 구매 보조금 개편",
+  "progress_pct": 40,
+  "updated_at_kst": "2026-12-02 09:34:36"
 }
