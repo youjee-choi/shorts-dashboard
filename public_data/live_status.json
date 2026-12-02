@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "daily_briefing",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
+  "agent_id": "a5",
+  "agent_nickname": "뮤츠스코어",
   "team": "리서치팀",
-  "task": "YouTube Data API로 한국 인기 급상승 영상 및 조회수 분석 중...",
+  "task": "유입 점수 채점 및 정치 제외 TOP 10 주제 선별 중...",
   "topic": "",
-  "progress_pct": 45,
-  "updated_at_kst": "2026-12-02 23:51:13"
+  "progress_pct": 70,
+  "updated_at_kst": "2026-12-02 23:51:15"
 }
