@@ -1,11 +1,11 @@
 {
-  "state": "idle",
+  "state": "running",
   "workflow": "check_approval",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "대기 중 (작업 완료)",
+  "agent_id": "a2",
+  "agent_nickname": "메타동기",
+  "team": "비서실",
+  "task": "1개 주제 조립라인 병렬 가동 시작...",
   "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-12-02 22:58:59"
+  "progress_pct": 8,
+  "updated_at_kst": "2026-12-02 23:05:58"
 }
