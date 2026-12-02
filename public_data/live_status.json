@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
-  "team": "기획·카피팀",
-  "task": "유튜브 인기 훅 반영해 알맹이 7장 카드뉴스 작성 중...",
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 1,100~1,500자 블로그 작성 중...",
   "topic": "반도체 호황이 만든 투자 포인트 4가지",
-  "progress_pct": 40,
+  "progress_pct": 48,
   "updated_at_kst": "2026-12-02 21:18:44"
 }
