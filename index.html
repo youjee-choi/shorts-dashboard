@@ -18,8 +18,13 @@
     .blog-preview h3 { font-size: 1rem; font-weight: 700; margin: 0.85rem 0 0.4rem; color: #1e293b; }
     .blog-preview p { font-size: 0.88rem; line-height: 1.75; margin-bottom: 0.7rem; color: #334155; }
     .blog-preview table { width: 100%; border-collapse: collapse; margin: 0.9rem 0; font-size: 0.82rem; }
+    .blog-preview .table-wrap { max-width: 100%; overflow-x: auto; }
     .blog-preview th, .blog-preview td { border: 1px solid #cbd5e1; padding: 0.5rem 0.65rem; text-align: left; }
     .blog-preview th { background-color: #f1f5f9; font-weight: 700; }
+    .blog-preview .source-list a { color: #4f46e5; text-decoration: underline; overflow-wrap: anywhere; }
+    .blog-preview .blog-key-image { margin: 1rem 0 1.35rem; }
+    .blog-preview .blog-key-image img { max-width: 100%; width: 100%; max-height: 360px; object-fit: cover; border-radius: 12px; }
+    .blog-preview .blog-key-image figcaption { margin-top: .35rem; text-align: center; color: #64748b; font-size: .75rem; }
     .blog-preview img { max-width: 360px; width: 100%; border-radius: 12px; margin: 0.85rem auto; display: block; border: 1px solid #e2e8f0; }
     .blog-preview ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 0.75rem; font-size: 0.86rem; color: #334155; }
   </style>
@@ -42,7 +47,7 @@
       <nav class="hidden xl:flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
         <button data-tab="office" class="tab-btn active px-3 py-1.5 rounded-lg text-xs font-semibold transition">사무실 (15명)</button>
         <button data-tab="approvals" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-1.5">
-          1·2차 결제함 <span id="navApprovalBadge" class="bg-amber-500 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold">0</span>
+          1·2차 승인함 <span id="navApprovalBadge" class="bg-amber-500 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold">0</span>
         </button>
         <button data-tab="library" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition">캐러셀 · 블로그 보관함</button>
         <button data-tab="errors" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-700 hover:bg-rose-50 transition flex items-center gap-1.5">
@@ -75,7 +80,7 @@
 
     <div id="mobileNav" class="hidden xl:hidden border-t border-slate-100 px-4 py-2 bg-white flex flex-wrap gap-1.5">
       <button data-tab="office" class="tab-btn active px-3 py-1.5 rounded-lg text-xs font-semibold">사무실</button>
-      <button data-tab="approvals" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">1·2차 결제함</button>
+      <button data-tab="approvals" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">1·2차 승인함</button>
       <button data-tab="library" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-indigo-700">캐러셀·블로그</button>
       <button data-tab="errors" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-700">오류·알림</button>
       <button data-tab="skills" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600">스킬</button>
@@ -121,8 +126,8 @@
 
       <div class="bg-white rounded-2xl border border-indigo-200 p-4 shadow-sm">
         <div class="flex items-center justify-between mb-2">
-          <span class="font-bold text-xs text-slate-900">디자인 · Pixabay 실사+조판</span>
-          <span id="imageModelBadge" class="text-[10px] px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold">밝은 매거진 6장</span>
+          <span class="font-bold text-xs text-slate-900">디자인 · 핵심정보별 사진+조판</span>
+          <span id="imageModelBadge" class="text-[10px] px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold">핵심정보 7개 · 이미지 7장</span>
         </div>
         <div class="flex justify-between text-xs mb-1">
           <span class="text-slate-500">오늘 제작 패키지</span>
@@ -218,11 +223,11 @@
       </div>
     </section>
 
-    <!-- TAB 2: 1·2차 결제함 -->
+    <!-- TAB 2: 1·2차 승인함 -->
     <section id="tab-approvals" class="tab-panel hidden space-y-4">
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h2 class="font-bold text-base text-slate-900">1차(유입 주제 10개 후보) · 2차(완성 캐러셀 6장·블로그) 결제함</h2>
+          <h2 class="font-bold text-base text-slate-900">1차(유입 주제 후보) · 2차(완성 캐러셀·블로그) 승인함</h2>
           <p class="text-xs text-slate-500">승인한 주제는 색상/배지로 구분되며, 슬라이드 클릭 시 팝업으로 크게 넘겨볼 수 있습니다.</p>
         </div>
         <button onclick="syncFromGitHub()" class="px-3 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 text-xs font-semibold hover:bg-indigo-100">새로고침</button>
@@ -235,7 +240,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div>
           <div class="flex flex-wrap items-center gap-2">
-            <h2 class="font-bold text-base text-slate-900">공개 레포 저장 캐러셀(6장) & 블로그 보관함</h2>
+            <h2 class="font-bold text-base text-slate-900">공개 저장소 캐러셀 & 블로그 보관함</h2>
             <span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px] font-semibold">⏰ 48시간 경과 시 자동 삭제</span>
           </div>
           <p class="text-xs text-slate-500 mt-0.5">슬라이드를 누르면 팝업으로 바로 넘겨볼 수 있고, 여러 개를 체크해 한 번에 삭제할 수 있습니다.</p>
@@ -302,7 +307,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 class="font-bold text-base text-slate-900">무료 AI 직원 배치 (15명) & 최신 모델 수동 검색/지정</h2>
-          <p class="text-xs text-slate-500">주 1회 자동 점검 외에 지금 바로 최신 무료 모델을 검색하거나, 원하는 모델명을 직접 지정해 저장할 수 있습니다.</p>
+          <p class="text-xs text-slate-500">직원 설정에는 AI 모델뿐 아니라 연결된 자동화 도구/API도 표시됩니다. 최신 AI 모델 점검은 아래에서 따로 관리합니다.</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <button onclick="triggerManualModelSearch()" class="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-semibold flex items-center gap-1.5">
@@ -569,16 +574,17 @@
       { id: 248, name: "마기라스" }, { id: 376, name: "메타그로스" }, { id: 778, name: "따라큐" }
     ];
 
-    const FREE_ENGINES = [
+    const MODEL_TOOL_OPTIONS = [
       "gemini-latest-free", "groq-latest-free", "openrouter-latest-free", "cloudflare-llama-free",
       "pixabay-real-photo", "gemini-nanobanana-image", "cloudflare-flux-image",
-      "playwright-card-renderer", "crawl4ai-markdown", "youtube-trends-api"
+      "playwright-card-renderer", "crawl4ai-markdown", "youtube-trends-api",
+      "github-actions-api", "github-git-data-api", "instagram-threads-graph-api"
     ];
 
     const KNOWN_PROVIDER_MODELS = {
       gemini: ["gemini-4-hydrogen", "gemini-2.5-pro", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"],
       gemini_image: ["gemini-2.5-flash-image", "gemini-2.0-flash-exp-image-generation", "imagen-3.0-generate-002"],
-      groq: ["llama-3.3-70b-versatile", "meta-llama/llama-4-scout-17b-16e-instruct", "meta-llama/llama-4-maverick-17b-128e-instruct", "qwen-qwq-32b", "llama-3.1-8b-instant"],
+      groq: ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"],
       openrouter: ["meta-llama/llama-3.3-70b-instruct:free", "google/gemma-3-27b-it:free", "deepseek/deepseek-chat-v3-0324:free", "qwen/qwen3-32b:free"],
       cloudflare: ["@cf/meta/llama-3.3-70b-instruct-fp8-fast", "@cf/meta/llama-3.1-70b-instruct", "@cf/qwen/qwen1.5-14b-chat-awq"]
     };
@@ -587,26 +593,26 @@
 
     const DEFAULT_AGENTS = [
       { id: "a1", team: "비서실", role: "수석비서실장", nickname: "피카실장", pokeId: 25, model: "gemini-latest-free", collab: "대표님 지시 접수 및 6개 부서 총괄" },
-      { id: "a2", team: "비서실", role: "결제·동기화관", nickname: "메타동기", pokeId: 376, model: "playwright-card-renderer", collab: "텔레그램↔대시보드 양방향 승인 및 중복 차단" },
+      { id: "a2", team: "비서실", role: "승인·동기화 담당", nickname: "메타동기", pokeId: 376, model: "github-actions-api", collab: "텔레그램↔대시보드 양방향 승인 및 중복 차단" },
       { id: "a3", team: "리서치팀", role: "실검·뉴스 탐정", nickname: "개굴탐정", pokeId: 658, model: "crawl4ai-markdown", collab: "구글 트렌드·뉴스 RSS (정치 제외) + Crawl4AI 원문 추출" },
       { id: "a4", team: "리서치팀", role: "유튜브 급상승 분석관", nickname: "고라파덕트렌드", pokeId: 54, model: "youtube-trends-api", collab: "한국 유튜브 조회 급상승 주제·훅 패턴 수집" },
-      { id: "a5", team: "리서치팀", role: "유입 점수 평가관", nickname: "뮤츠스코어", pokeId: 150, model: "groq-latest-free", collab: "검색량·시급성·공유력 채점 → TOP 10 선별" },
-      { id: "a6", team: "기획·카피팀", role: "팩트 정제관", nickname: "루카리오팩트", pokeId: 448, model: "crawl4ai-markdown", collab: "원문에서 광고/노이즈 제거 후 검증된 핵심 팩트 10줄 정제" },
-      { id: "a7", team: "기획·카피팀", role: "바이럴 카피라이터", nickname: "가디안작가", pokeId: 282, model: "groq-latest-free", collab: "알맹이 6장 캐러셀(밑줄·방점 강조) 스토리보드 작성" },
-      { id: "a8", team: "기획·카피팀", role: "인간미·품질 검수관", nickname: "팬텀검수", pokeId: 94, model: "openrouter-latest-free", collab: "캐러셀·블로그 AI 상투어 제거 및 사람 말투 최종 검수" },
-      { id: "a9", team: "디자인·캐러셀팀", role: "실사·아트 디렉터", nickname: "이브이아트", pokeId: 133, model: "pixabay-real-photo", collab: "슬라이드별 맞춤 Pixabay 실사 최우선 + 나노바나나/FLUX 보완" },
+      { id: "a5", team: "리서치팀", role: "유입 점수 평가관", nickname: "뮤츠스코어", pokeId: 150, model: "groq-latest-free", collab: "트렌드·뉴스·YouTube 신호를 시급성·공유성 기준으로 평가해 TOP 10 선별" },
+      { id: "a6", team: "기획·카피팀", role: "팩트 정제관", nickname: "루카리오팩트", pokeId: 448, model: "groq-latest-free", collab: "개굴탐정이 모은 원문에서 실제 수치·조건·일정만 추출" },
+      { id: "a7", team: "기획·카피팀", role: "바이럴 카피라이터", nickname: "가디안작가", pokeId: 282, model: "groq-latest-free", collab: "블로그에서 검증된 핵심정보 7개를 추려 7장 캐러셀로 구성" },
+      { id: "a8", team: "기획·카피팀", role: "문체·완결성 품질 검수관", nickname: "팬텀검수", pokeId: 94, model: "openrouter-latest-free", collab: "상투어 정리와 블로그 글자 수·표·FAQ·완결성 자동 확인" },
+      { id: "a9", team: "디자인·캐러셀팀", role: "이미지 수집·문자 검수관", nickname: "이브이아트", pokeId: 133, model: "gemini-nanobanana-image", collab: "핵심정보별 사진 7장 제작·연결, 외국어 문자 OCR 점검 및 교체; 사진 연관성·브랜드는 사람이 최종 확인" },
       { id: "a10", team: "디자인·캐러셀팀", role: "웹 조판 렌더러", nickname: "리자몽조판", pokeId: 6, model: "playwright-card-renderer", collab: "밝은 매거진 카드 · 초대형 글자 · 밑줄/방점 조판" },
-      { id: "a11", team: "디자인·캐러셀팀", role: "SNS 패키지 매니저", nickname: "토게피패키지", pokeId: 175, model: "cloudflare-llama-free", collab: "인스타 알고리즘 캡션+해시태그 & 스레드 답글유도 문구 전담" },
-      { id: "a12", team: "블로그·SEO팀", role: "SEO·GEO 구조 설계관", nickname: "에브이SEO", pokeId: 196, model: "gemini-latest-free", collab: "소제목·표·FAQ 포함 1,100~1,500자 전문 원고 집필" },
-      { id: "a13", team: "블로그·SEO팀", role: "HTML 조판 매니저", nickname: "거북왕HTML", pokeId: 9, model: "playwright-card-renderer", collab: "깨끗한 실사 이미지 배치 → 공개 레포 업로드" },
-      { id: "a14", team: "발행·그로스팀", role: "멀티채널 발행 매니저", nickname: "님피아발행", pokeId: 700, model: "cloudflare-flux-image", collab: "2차 승인 즉시 인스타·스레드 캐러셀 동시 발행" },
+      { id: "a11", team: "디자인·캐러셀팀", role: "SNS 패키지 매니저", nickname: "토게피패키지", pokeId: 175, model: "gemini-latest-free", collab: "Gemini로 인스타 캡션·해시태그와 스레드 문구 분리 작성" },
+      { id: "a12", team: "블로그·SEO팀", role: "SEO·GEO 구조 설계관", nickname: "에브이SEO", pokeId: 196, model: "gemini-latest-free", collab: "출처 링크를 반영한 1,100~1,500자 원고와 소제목·표·FAQ 작성" },
+      { id: "a13", team: "블로그·SEO팀", role: "HTML 조판 매니저", nickname: "거북왕HTML", pokeId: 9, model: "github-git-data-api", collab: "반응형 HTML·출처 링크 구성 후 공개 저장소에 일괄 업로드" },
+      { id: "a14", team: "발행·그로스팀", role: "멀티채널 발행 매니저", nickname: "님피아발행", pokeId: 700, model: "instagram-threads-graph-api", collab: "2차 승인 즉시 인스타·스레드 캐러셀 동시 발행" },
       { id: "a15", team: "발행·그로스팀", role: "후기·댓글 그로스관", nickname: "블래키그로스", pokeId: 197, model: "gemini-latest-free", collab: "발행 후 댓글·도달·저장 수집 및 전과정 피드백" }
     ];
 
     const DEFAULT_SKILLS = [
       { id: "sk1", name: "Human-Like Authentic Writing (사람이 쓴 듯한 문체)", prompt: "'~에 대해 알아보겠습니다', '~가 중요합니다', '결론적으로' 같은 AI 상투어를 금지합니다. 한국인 에디터처럼 짧은 호흡과 긴 호흡을 섞고 '~거든요', '~더라고요' 같은 자연스러운 구어체를 사용하세요.", enabled: true },
-      { id: "sk2", name: "Viral Hook & Curiosity Gap (AIDA/PAS)", prompt: "1번 커버 슬라이드는 숫자·반전·구체적 손익을 앞세워 0.5초 안에 스크롤을 멈추게 만들고, 핵심 키워드는 [[밑줄]] 또는 {{방점}}으로 강조하세요.", enabled: true },
-      { id: "sk3", name: "6-Slide Pure Value Carousel (쓰레기 슬라이드 금지)", prompt: "불필요한 체크리스트나 '저장/공유하세요' 전용 슬라이드를 만들지 말고, 1장 표지 + 2~6장 전부 실질 수치·방법·비교 정보만 채우세요.", enabled: true },
+      { id: "sk2", name: "Viral Hook & Curiosity Gap (AIDA/PAS)", prompt: "1번 커버 슬라이드는 숫자·반전·구체적 손익을 앞세워 0.5초 안에 스크롤을 멈추게 만들고, 핵심 키워드는 [[밑줄]] 또는 {{방점}}으로 강조하세요.", enabled: false },
+      { id: "sk3", name: "Instagram 7-Slide Storytelling", prompt: "1080×1350 카드뉴스 7장을 1장(훅)→2~7장(핵심 수치·비교·단계) 구조로 구성하세요.", enabled: true },
       { id: "sk4", name: "Threads Conversation Starter", prompt: "스레드 본문은 과장 광고를 빼고 핵심 인사이트 2줄 + 댓글로 자기 경험을 말하고 싶어지는 질문 1줄로 작성하세요.", enabled: true },
       { id: "sk5", name: "Korean Blog SEO & GEO", prompt: "네이버·구글·AI검색 노출에 최적화되도록 공감 도입→핵심 요약 박스→H2/H3 소제목→비교표→FAQ 순으로 1,100~1,500자 전문 원고를 구성하세요.", enabled: true },
       { id: "sk6", name: "Anti-Fluff & Fact-First", prompt: "추상적 조언 대신 크롤링된 원문의 실제 금액, 날짜, 비율(%), 신청 경로 등 검증된 팩트만 남기세요.", enabled: true },
@@ -1448,9 +1454,9 @@ jobs:
 
       const steps = [
         { s: "1. 리서치·팩트", d: "개굴탐정+고라파덕 동시 수집 → 루카리오팩트 정제" },
-        { s: "2. 카피·블로그(동시)", d: "가디안작가(6장) + 에브이SEO(1,500자) 병렬 작업" },
-        { s: "3. 품질·SNS 전담", d: "팬텀검수(사람말투) + 토게피패키지(인스타·스레드 최적화)" },
-        { s: "4. 실사·웹조판", d: "이브이아트(Pixabay) + 리자몽조판(1080×1350 렌더링)" },
+        { s: "2. 블로그 먼저 작성", d: "에브이SEO가 원고 작성 → 팬텀검수가 블로그 문체·완결성 확인" },
+        { s: "3. 핵심정보 7개 → 캐러셀", d: "가디안작가가 블로그와 검증 팩트에서 핵심 7개를 뽑아 카드 7장에 반영" },
+        { s: "4. 정보별 이미지 7장", d: "이브이아트가 각 핵심 사실에 맞춘 사진을 만들고 블로그·캐러셀에 함께 사용" },
         { s: "5. 업로드·2차승인", d: "거북왕HTML 공개저장소 업로드 + 텔레그램 앨범 발송" },
         { s: "6. 발행·그로스", d: "님피아발행(SNS) + 블래키그로스(댓글 분석 피드백)" }
       ];
@@ -1475,6 +1481,9 @@ jobs:
       let html = "";
       if (job && job.status === "2차_승인대기") {
         const slides = (job.slide_urls || []);
+        const hasQualityReport = Array.isArray(job.quality_warnings);
+        const qualityWarnings = (job.quality_warnings || []).map(escapeHtml);
+        const keyPoints = Array.isArray(job.key_points) ? job.key_points : [];
         html += `
           <div class="bg-white rounded-2xl border-2 border-indigo-400 p-5 shadow-sm space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
@@ -1482,6 +1491,11 @@ jobs:
               <span class="text-xs text-slate-500">${job.created_at_kst || ""}</span>
             </div>
             <div class="font-bold text-base text-slate-900">${escapeHtml(job.title)}</div>
+            ${keyPoints.length ? `<div class="rounded-xl border border-indigo-100 bg-indigo-50/60 p-3 text-xs"><div class="font-bold text-indigo-900 mb-1">블로그에서 뽑은 핵심 정보 ${keyPoints.length}개</div><ol class="list-decimal pl-5 space-y-1">${keyPoints.map(p => `<li>${escapeHtml(p.fact || "")}${p.must_keep ? ` <strong>(${escapeHtml(p.must_keep)})</strong>` : ""}</li>`).join("")}</ol><div class="mt-2 text-indigo-700">각 항목은 같은 번호의 슬라이드와 사진에 연결됩니다.</div></div>` : ""}
+            <div class="rounded-xl border ${qualityWarnings.length ? "border-amber-300 bg-amber-50 text-amber-900" : (hasQualityReport ? "border-emerald-200 bg-emerald-50 text-emerald-800" : "border-slate-300 bg-slate-50 text-slate-700")} p-3 text-xs">
+              <div class="font-bold mb-1">${qualityWarnings.length ? "자동 확인 알림" : (hasQualityReport ? "자동 확인 완료" : "자동 확인 기록 없음")}</div>
+              ${qualityWarnings.length ? `<ul class="list-disc pl-5">${qualityWarnings.map(w => `<li>${w}</li>`).join("")}</ul>` : (hasQualityReport ? "블로그 글자 수·FAQ·완결성과 확보된 원문 링크를 확인했습니다. 발행 전 각 사진이 같은 번호의 핵심 정보와 맞는지, 외국어 글자·브랜드 로고·수치를 직접 확인해 주세요." : "이전 제작물이라 자동 확인 기록이 없습니다. 사진·문구·사실·출처를 직접 확인해 주세요.")}
+            </div>
             <div class="flex gap-2.5 overflow-x-auto pb-2">
               ${slides.map((u, i) => `
                 <button type="button" onclick="openCarouselViewer(state.pipeline.current_job.slide_urls, ${i}, state.pipeline.current_job.title)" class="shrink-0 group relative">
@@ -1884,7 +1898,7 @@ jobs:
             <div>
               <div class="text-[11px] font-semibold text-indigo-600">${a.team} · ${a.role}</div>
               <div class="font-bold text-sm text-slate-900">${a.nickname}</div>
-              <div class="text-[11px] font-mono text-slate-500">${a.model}</div>
+              <div class="text-[11px] font-mono text-slate-500">모델/도구: ${escapeHtml(a.model)}</div>
             </div>
           </div>
           <div class="text-xs text-slate-600 bg-slate-50 p-2 rounded-lg">${a.collab}</div>
@@ -1956,7 +1970,7 @@ jobs:
       document.getElementById("swapRoleInput").value = a.role;
       document.getElementById("swapNicknameInput").value = a.nickname;
       document.getElementById("swapPokeSelect").innerHTML = POKEMON_LIST.map(p => `<option value="${p.id}" ${p.id === a.pokeId ? "selected" : ""}>${p.name}</option>`).join("");
-      document.getElementById("swapModelSelect").innerHTML = FREE_ENGINES.map(e => `<option value="${e}" ${e === a.model ? "selected" : ""}>${e}</option>`).join("");
+      document.getElementById("swapModelSelect").innerHTML = MODEL_TOOL_OPTIONS.map(e => `<option value="${e}" ${e === a.model ? "selected" : ""}>${e}</option>`).join("");
       document.getElementById("swapCollabInput").value = a.collab;
       openModal("swapModal");
     }
@@ -1983,7 +1997,7 @@ jobs:
     function openAddDeskForTeam(team) {
       document.getElementById("newDeskTeam").value = team;
       document.getElementById("newDeskPoke").innerHTML = POKEMON_LIST.map(p => `<option value="${p.id}">${p.name}</option>`).join("");
-      document.getElementById("newDeskModel").innerHTML = FREE_ENGINES.map(e => `<option value="${e}">${e}</option>`).join("");
+      document.getElementById("newDeskModel").innerHTML = MODEL_TOOL_OPTIONS.map(e => `<option value="${e}">${e}</option>`).join("");
       openModal("addDeskModal");
     }
 
