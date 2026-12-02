@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "1,100~1,500자 블로그 전문 칼럼 집필 중...",
-  "topic": "다자녀 청약통장 부정청약 현황",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-02 09:34:06"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "전기차 구매 보조금 개편",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-02 09:34:07"
 }
