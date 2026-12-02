@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
-  "topic": "레켐비 알츠하이머 조기치료",
-  "progress_pct": 92,
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "AI 상투어 제거 및 사람 말투 최종 품질 검수 중...",
+  "topic": "AI 안경 중국산 출시 대기",
+  "progress_pct": 58,
   "updated_at_kst": "2026-12-02 09:35:58"
 }
