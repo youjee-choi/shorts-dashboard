@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "슬라이드별 맞춤 실사(Pixabay) 및 배경 수집 중...",
-  "topic": "레켐비 알츠하이머 조기치료",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-02 09:35:21"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "다자녀 청약통장 부정청약 현황",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-02 09:35:23"
 }
