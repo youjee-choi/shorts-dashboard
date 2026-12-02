@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "1,100~1,500자 블로그 전문 칼럼 집필 중...",
-  "topic": "엔비디아 사태와 반도체 규제 최신 동향",
-  "progress_pct": 48,
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "topic": "비염·두통 완화 검증된 자연 요법",
+  "progress_pct": 64,
   "updated_at_kst": "2026-12-02 20:06:37"
 }
