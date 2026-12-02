@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "엔비디아 사태와 반도체 규제 최신 동향",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-02 20:10:01"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "레켐비 알츠하이머 조기치료 최신 연구",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-02 20:10:50"
 }
