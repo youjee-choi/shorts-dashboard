@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-02 13:27:14",
+  "updated_at_kst": "2026-12-02 20:02:42",
   "items": [
     {
       "job_id": "pkg_20261130_185127_0",
@@ -231,6 +231,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093600_84_4/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261202_200201_18_8",
+      "title": "엔비디아·반도체 규제 최신 동향",
+      "created_at_kst": "2026-12-02 20:02:42",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_200201_18_8/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_200201_18_8/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_200201_18_8/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_200201_18_8/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_200201_18_8/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_200201_18_8/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_200201_18_8/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
