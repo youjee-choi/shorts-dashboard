@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "1,100~1,500자 블로그 전문 칼럼 집필 중...",
-  "topic": "레켐비 알츠하이머 조기치료 최신 연구",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-02 20:09:15"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "엔비디아 사태와 반도체 규제 최신 동향",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-02 20:09:41"
 }
