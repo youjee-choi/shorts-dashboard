@@ -1,20 +1,6 @@
 {
-  "updated_at_kst": "2026-12-02 07:27:27",
+  "updated_at_kst": "2026-12-02 09:04:09",
   "items": [
-    {
-      "job_id": "pkg_20261130_072811_7",
-      "title": "폐원전 부지가 AI 금맥? 1,000조 시장의 비밀",
-      "created_at_kst": "2026-11-30 07:28:34",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_072811_7/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_072811_7/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_072811_7/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_072811_7/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_072811_7/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261130_072811_7/slide_06.jpg"
-      ],
-      "published": true
-    },
     {
       "job_id": "pkg_20261130_121155_0",
       "title": "삼성 CES 인간 친화형 로봇, 내 방에 들어올까?",
