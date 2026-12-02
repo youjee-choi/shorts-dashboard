@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 1,100~1,500자 블로그 작성 중...",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
   "topic": "스마트워치로 수면 관리하는 3가지 과학적 방법",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-02 22:21:52"
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-02 22:22:09"
 }
