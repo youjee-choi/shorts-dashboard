@@ -1,11 +1,11 @@
 {
-  "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "스마트워치로 수면 관리하는 3가지 과학적 방법",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-02 22:22:09"
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-02 22:23:07"
 }
