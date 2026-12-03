@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "idle",
   "workflow": "daily_briefing",
-  "agent_id": "a5",
-  "agent_nickname": "뮤츠스코어",
-  "team": "리서치팀",
-  "task": "유입 점수 채점 및 정치 제외 TOP 10 주제 선별 중...",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "1차 브리핑 준비 완료",
   "topic": "",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-03 14:53:06"
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-03 14:53:12"
 }
