@@ -1,48 +1,6 @@
 {
-  "updated_at_kst": "2026-12-02 23:29:00",
+  "updated_at_kst": "2026-12-03 20:52:26",
   "items": [
-    {
-      "job_id": "pkg_20261201_203436_25_0",
-      "title": "증안펀드 투입과 공매도",
-      "created_at_kst": "2026-12-01 20:35:57",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203436_25_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203436_25_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203436_25_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203436_25_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203436_25_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203436_25_0/slide_06.jpg"
-      ],
-      "published": true
-    },
-    {
-      "job_id": "pkg_20261201_203601_47_2",
-      "title": "비염 치료 화장품의 거짓말",
-      "created_at_kst": "2026-12-01 20:36:33",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203601_47_2/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203601_47_2/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203601_47_2/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203601_47_2/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203601_47_2/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203601_47_2/slide_06.jpg"
-      ],
-      "published": true
-    },
-    {
-      "job_id": "pkg_20261201_203749_83_3",
-      "title": "환율 1600원 시대 해외여행 환전 꿀팁",
-      "created_at_kst": "2026-12-01 20:38:17",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261201_203749_83_3/slide_06.jpg"
-      ],
-      "published": true
-    },
     {
       "job_id": "pkg_20261201_225536_02_1",
       "title": "AI 문서 자동작성",
