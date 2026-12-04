@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
   "topic": "빌 게이츠, 매주 사이버 공격 경고…보안 강화 필수",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-05 03:29:11"
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-05 03:29:48"
 }
