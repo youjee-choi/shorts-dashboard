@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
   "topic": "\"SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회\"",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-05 03:31:33"
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-05 03:31:34"
 }
