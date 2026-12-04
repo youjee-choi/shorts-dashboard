@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "전국민 AI비서 '모두의 AI' 출시, 일상 활용법",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-04 18:42:59"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "대웅제약 '나보타' 쿠웨이트 공식 출시, 글로벌 진출",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-04 18:43:02"
 }
