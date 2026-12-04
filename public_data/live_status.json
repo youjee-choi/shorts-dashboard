@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "idle",
   "workflow": "check_approval",
-  "agent_id": "a15",
-  "agent_nickname": "블래키그로스",
-  "team": "발행·그로스팀",
-  "task": "댓글·반응 수집 및 그로스 피드백 분석 중...",
-  "topic": "인천공항 면세점에 뜬 루프 파우치, 여행객을 위한 비연소 니코틴",
-  "progress_pct": 90,
-  "updated_at_kst": "2026-12-04 17:24:31"
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-04 17:24:56"
 }
