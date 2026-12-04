@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "관세청 '모두의 수출' 종합대책, 3000기업 지원",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-04 18:42:25"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "오픈AI 파동에 코스피 5% 급락, 투자 전략은?",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-04 18:42:28"
 }
