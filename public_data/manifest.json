@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-04 18:33:51",
+  "updated_at_kst": "2026-12-04 18:41:57",
   "items": [
     {
       "job_id": "pkg_20261202_200722_86_6",
@@ -195,6 +195,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_183310_35_0/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261204_184056_40_1",
+      "title": "조선업, 지금이 진짜 위기입니다",
+      "created_at_kst": "2026-12-04 18:41:57",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_184056_40_1/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_184056_40_1/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_184056_40_1/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_184056_40_1/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_184056_40_1/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_184056_40_1/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_184056_40_1/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
