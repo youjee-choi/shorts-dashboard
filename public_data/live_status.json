@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "\"SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회\"",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-05 03:32:10"
+  "workflow": "check_approval",
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
+  "team": "발행·그로스팀",
+  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "topic": "관세청 ‘모두의 수출’ 종합대책으로 3000기업 지원",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-05 03:32:14"
 }
