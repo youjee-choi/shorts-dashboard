@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "idle",
   "workflow": "check_approval",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "대표님 지시 파악 및 부서 배정 중: 피카실장! 게시물 후기, 댓글, 조회수 등에 대해 보고",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
   "topic": "",
-  "progress_pct": 12,
-  "updated_at_kst": "2026-12-04 18:18:46"
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-04 18:18:54"
 }
