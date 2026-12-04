@@ -1,11 +1,11 @@
 {
-  "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "2027년 조직개편 앞두고 SKT·SK하이닉스 주가와 투자 포인트",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-04 12:22:24"
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-04 12:23:41"
 }
