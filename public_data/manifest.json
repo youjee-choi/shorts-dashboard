@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-04 17:17:33",
+  "updated_at_kst": "2026-12-04 17:32:12",
   "items": [
     {
       "job_id": "pkg_20261202_200722_86_6",
@@ -120,6 +120,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_171651_41_2/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261204_173045_23_0",
+      "title": "전기차 보조금 놓치지 말고 챙기자",
+      "created_at_kst": "2026-12-04 17:32:12",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
