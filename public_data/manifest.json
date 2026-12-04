@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-05 03:16:57",
+  "updated_at_kst": "2026-12-05 03:20:32",
   "items": [
     {
       "job_id": "pkg_20261204_170651_02_1",
@@ -238,6 +238,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261205_031924_61_1",
+      "title": "강남 매물 쌓이고, 외곽은 매수 행렬",
+      "created_at_kst": "2026-12-05 03:20:32",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_07.jpg"
       ],
       "published": false
     }
