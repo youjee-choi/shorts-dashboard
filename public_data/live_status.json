@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "K조선 수주 급감·중국 점유율 80% 돌파",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-04 18:42:01"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "관세청 '모두의 수출' 종합대책, 3000기업 지원",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-04 18:42:03"
 }
