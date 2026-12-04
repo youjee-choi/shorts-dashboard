@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개를 직접 묘사한 사진 7장 제작 중...",
-  "topic": "대웅제약 '나보타' 쿠웨이트 공식 출시, 글로벌 진출",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-04 18:41:45"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "K조선 수주 급감·중국 점유율 80% 돌파",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-04 18:42:01"
 }
