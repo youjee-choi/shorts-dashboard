@@ -1,11 +1,11 @@
 {
-  "state": "running",
-  "workflow": "daily_briefing",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "1차 승인 주제 TOP 10 텔레그램 보고 전송 중...",
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
   "topic": "",
-  "progress_pct": 92,
-  "updated_at_kst": "2026-12-05 08:30:05"
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-05 08:30:08"
 }
