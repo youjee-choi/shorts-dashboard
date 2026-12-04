@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "보건지소 178곳, 기초진료·약 처방 확대 추진",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-05 03:10:32"
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "\"SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회\"",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-05 03:10:38"
 }
