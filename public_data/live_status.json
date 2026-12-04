@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "check_approval",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "대표님 지시 파악 및 부서 배정 중: 지금 시간 기준으로 컨텐츠 제작할 만한 뉴스나 이슈 있",
+  "workflow": "daily_briefing",
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "최근 7~14일 구글 트렌드·경제/IT/생활 뉴스 RSS 수집 중...",
   "topic": "",
-  "progress_pct": 12,
-  "updated_at_kst": "2026-12-04 18:18:19"
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-04 18:18:28"
 }
