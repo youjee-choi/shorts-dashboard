@@ -1,66 +1,6 @@
 {
-  "updated_at_kst": "2026-12-04 01:14:56",
+  "updated_at_kst": "2026-12-04 11:21:22",
   "items": [
-    {
-      "job_id": "pkg_20261202_093436_99_2",
-      "title": "다자녀 청약 부정청약 현황",
-      "created_at_kst": "2026-12-02 09:35:19",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093436_99_2/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093436_99_2/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093436_99_2/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093436_99_2/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093436_99_2/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093436_99_2/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093436_99_2/slide_07.jpg"
-      ],
-      "published": true
-    },
-    {
-      "job_id": "pkg_20261202_093450_36_0",
-      "title": "전기차 보조금, 지금 사야 할까?",
-      "created_at_kst": "2026-12-02 09:35:33",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093450_36_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093450_36_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093450_36_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093450_36_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093450_36_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093450_36_0/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093450_36_0/slide_07.jpg"
-      ],
-      "published": true
-    },
-    {
-      "job_id": "pkg_20261202_093521_52_3",
-      "title": "레켐비 알츠하이머 조기치료 가이드",
-      "created_at_kst": "2026-12-02 09:36:11",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093521_52_3/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093521_52_3/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093521_52_3/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093521_52_3/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093521_52_3/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093521_52_3/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093521_52_3/slide_07.jpg"
-      ],
-      "published": true
-    },
-    {
-      "job_id": "pkg_20261202_093600_84_4",
-      "title": "AI 안경, 중국산 출시 대기",
-      "created_at_kst": "2026-12-02 09:36:33",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093600_84_4/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093600_84_4/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093600_84_4/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093600_84_4/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093600_84_4/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093600_84_4/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_093600_84_4/slide_07.jpg"
-      ],
-      "published": true
-    },
     {
       "job_id": "pkg_20261202_200722_86_6",
       "title": "하루 5분 건강 루틴",
