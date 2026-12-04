@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "미국 11월 고용 충격, 예상 외 6천명 감소",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-05 03:27:47"
+  "workflow": "check_approval",
+  "agent_id": "a2",
+  "agent_nickname": "메타동기",
+  "team": "비서실",
+  "task": "1개 주제 조립라인 병렬 가동 시작...",
+  "topic": "",
+  "progress_pct": 8,
+  "updated_at_kst": "2026-12-05 03:27:56"
 }
