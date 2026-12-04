@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
   "topic": "관세청 '모두의 수출' 종합대책으로 3000기업 지원",
-  "progress_pct": 92,
-  "updated_at_kst": "2026-12-05 03:14:39"
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-05 03:14:58"
 }
