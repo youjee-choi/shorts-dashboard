@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "관세청 '모두의 수출' 종합대책으로 3000기업 지원",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-05 03:10:07"
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "OECD, AI가 주도하는 2027년 세계 경제 성장 전망 3.3%",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-05 03:10:11"
 }
