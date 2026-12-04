@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
-  "team": "기획·카피팀",
-  "task": "블로그 핵심 정보 7가지를 수치 중심 캐러셀로 구성 중...",
-  "topic": "SK하이닉스 2027년 조직개편 및 임원인사",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-04 17:55:25"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "토스뱅크 신규 서비스 ‘즉시 대출’ 소개",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-04 17:55:29"
 }
