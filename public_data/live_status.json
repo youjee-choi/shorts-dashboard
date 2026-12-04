@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
   "topic": "비트코인 7,000만원 급락, 숨은 원인과 투자 위험",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-05 03:23:30"
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-05 03:23:33"
 }
