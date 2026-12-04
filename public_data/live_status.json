@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "daily_briefing",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
   "team": "리서치팀",
-  "task": "실시간 구글 트렌드·경제/IT/생활 뉴스 RSS 수집 중...",
+  "task": "YouTube Data API로 한국 인기 급상승 영상 및 조회수 분석 중...",
   "topic": "",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-04 18:06:30"
+  "progress_pct": 45,
+  "updated_at_kst": "2026-12-04 18:06:33"
 }
