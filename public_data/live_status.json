@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개를 직접 묘사한 사진 7장 제작 중...",
-  "topic": "한국은행, 폭염·탄소 규제 겹치면 GDP 2.1% 감소 전망",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-04 18:43:15"
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
+  "team": "기획·카피팀",
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "ERL, 샌드·오레오 캔버스 뱀프 출시…풋웨어 트렌드",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-04 18:43:16"
 }
