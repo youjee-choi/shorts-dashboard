@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "비트코인 7,000만원 급락, 숨은 원인과 투자 위험",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-05 03:10:23"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "빌 게이츠, 매주 사이버 공격 경고…보안 강화 필수",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-05 03:10:26"
 }
