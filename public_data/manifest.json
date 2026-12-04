@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-05 03:20:32",
+  "updated_at_kst": "2026-12-05 03:23:15",
   "items": [
     {
       "job_id": "pkg_20261204_170651_02_1",
@@ -253,6 +253,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031924_61_1/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261205_032237_77_4",
+      "title": "빌 게이츠, 매주 사이버 공격 경고…보안 강화 필수",
+      "created_at_kst": "2026-12-05 03:23:15",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_032237_77_4/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_032237_77_4/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_032237_77_4/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_032237_77_4/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_032237_77_4/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_032237_77_4/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_032237_77_4/slide_07.jpg"
       ],
       "published": false
     }
