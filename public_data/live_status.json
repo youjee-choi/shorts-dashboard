@@ -1,11 +1,11 @@
 {
-  "state": "idle",
-  "workflow": "daily_briefing",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "1차 승인 요청 발송 완료",
+  "state": "running",
+  "workflow": "check_approval",
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "대표님 지시 파악 및 부서 배정 중: 주제 뽑아",
   "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-12-05 08:28:58"
+  "progress_pct": 12,
+  "updated_at_kst": "2026-12-05 08:29:47"
 }
