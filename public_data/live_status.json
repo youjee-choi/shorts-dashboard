@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "대웅제약 '나보타' 쿠웨이트 공식 출시, 글로벌 진출",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-04 18:39:26"
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "K조선 수주 급감·중국 점유율 80% 돌파",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-04 18:40:36"
 }
