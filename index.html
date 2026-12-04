@@ -14,6 +14,12 @@
     @keyframes slideUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes activeGlow { 0%, 100% { box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.35); } 50% { box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.18); } }
     .agent-working { animation: activeGlow 1.6s infinite; }
+    @keyframes fieldFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes fieldWorkBounce { 0%, 100% { transform: translateY(0px) scale(1.06); } 50% { transform: translateY(-10px) scale(1.12); } }
+    .field-agent { transition: left 2.4s ease-in-out, top 2.4s ease-in-out, transform 0.25s ease; }
+    .field-agent-idle .field-sprite { animation: fieldFloat 3.2s ease-in-out infinite; }
+    .field-agent-working .field-sprite { animation: fieldWorkBounce 1.1s ease-in-out infinite; filter: drop-shadow(0 0 12px rgba(16, 185, 129, 0.85)); }
+    .field-sprite { filter: drop-shadow(0 6px 8px rgba(15, 23, 42, 0.45)); }
     .blog-preview h2 { font-size: 1.15rem; font-weight: 700; margin: 1.1rem 0 0.5rem; color: #0f172a; border-left: 4px solid #4f46e5; padding-left: 0.6rem; }
     .blog-preview h3 { font-size: 1rem; font-weight: 700; margin: 0.85rem 0 0.4rem; color: #1e293b; }
     .blog-preview p { font-size: 0.88rem; line-height: 1.75; margin-bottom: 0.7rem; color: #334155; }
@@ -179,8 +185,9 @@
     <section id="tab-office" class="tab-panel space-y-5">
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="inline-flex bg-slate-100 p-1 rounded-xl">
-            <button id="modePhotoBtn" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white">6개 부서 오피스</button>
+          <div class="inline-flex flex-wrap bg-slate-100 p-1 rounded-xl gap-1">
+            <button id="modeFieldBtn" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white">🎮 포켓몬 필드</button>
+            <button id="modePhotoBtn" class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600">6개 부서 오피스</button>
             <button id="modeCommandBtn" class="px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600">협업 파이프라인</button>
           </div>
           <div class="flex items-center gap-2 text-xs">
@@ -207,7 +214,30 @@
         </div>
       </div>
 
-      <div id="officePhotoView" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="officeFieldView" class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-1.5" id="fieldThemeButtons">
+            <button type="button" data-theme="park" onclick="setOfficeFieldTheme('park')" class="field-theme-btn px-2.5 py-1 rounded-lg text-xs font-semibold border transition">🌿 공원</button>
+            <button type="button" data-theme="cyber" onclick="setOfficeFieldTheme('cyber')" class="field-theme-btn px-2.5 py-1 rounded-lg text-xs font-semibold border transition">🌃 사이버</button>
+            <button type="button" data-theme="pixel" onclick="setOfficeFieldTheme('pixel')" class="field-theme-btn px-2.5 py-1 rounded-lg text-xs font-semibold border transition">👾 픽셀</button>
+            <button type="button" data-theme="sakura" onclick="setOfficeFieldTheme('sakura')" class="field-theme-btn px-2.5 py-1 rounded-lg text-xs font-semibold border transition">🌸 벚꽃</button>
+            <button type="button" data-theme="rooftop" onclick="setOfficeFieldTheme('rooftop')" class="field-theme-btn px-2.5 py-1 rounded-lg text-xs font-semibold border transition">🏙️ 루프탑</button>
+          </div>
+          <div class="flex items-center gap-2 text-xs">
+            <span id="fieldLiveBadge" class="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 font-semibold">☕ 전원 대기 중</span>
+            <button type="button" id="fieldWanderToggleBtn" onclick="toggleFieldWander()" class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 font-semibold hover:bg-indigo-100 transition">🐾 산책 ON</button>
+          </div>
+        </div>
+
+        <div id="officeFieldStage" class="relative w-full h-[460px] sm:h-[520px] rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 select-none">
+          <img id="officeFieldBgImg" src="assets/fields/field_park.jpg" alt="오피스 필드 배경" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-b from-slate-950/25 via-transparent to-slate-950/55 pointer-events-none"></div>
+          <div id="officeFieldAgentsLayer" class="relative w-full h-full"></div>
+          <div id="officeFieldInspector" class="hidden absolute bottom-3 left-3 right-3 sm:left-auto sm:w-96 bg-white/95 backdrop-blur-md rounded-2xl border border-slate-200 p-3 shadow-xl flex items-center justify-between gap-3 z-20"></div>
+        </div>
+      </div>
+
+      <div id="officePhotoView" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
       <div id="officeCommandView" class="hidden bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
         <div class="font-bold text-sm text-slate-900">무료 15명 AI 직원 병렬 조립라인 (1개 끝나기 전에 다음 주제 이어받아 동시 가동)</div>
@@ -1466,7 +1496,156 @@ jobs:
           <div class="text-[11px] text-slate-600">${x.d}</div>
         </div>
       `).join("");
+
+      renderOfficeField();
     }
+
+    const OFFICE_FIELD_THEMES = {
+      park: "assets/fields/field_park.jpg",
+      cyber: "assets/fields/field_cyber.jpg",
+      pixel: "assets/fields/field_pixel.jpg",
+      sakura: "assets/fields/field_sakura.jpg",
+      rooftop: "assets/fields/field_rooftop.jpg"
+    };
+    const OFFICE_FIELD_SPOTS = [
+      { x: 14, y: 24 }, { x: 31, y: 20 }, { x: 50, y: 22 }, { x: 69, y: 20 }, { x: 86, y: 24 },
+      { x: 12, y: 48 }, { x: 30, y: 45 }, { x: 50, y: 47 }, { x: 70, y: 45 }, { x: 88, y: 48 },
+      { x: 16, y: 74 }, { x: 34, y: 72 }, { x: 52, y: 75 }, { x: 70, y: 72 }, { x: 85, y: 74 }
+    ];
+    let officeFieldTheme = localStorage.getItem("officeFieldTheme") || "park";
+    let officeFieldWander = true;
+    let officeFieldOffsets = {};
+    let selectedFieldAgentId = null;
+
+    function setOfficeFieldTheme(themeKey) {
+      if (!OFFICE_FIELD_THEMES[themeKey]) themeKey = "park";
+      officeFieldTheme = themeKey;
+      localStorage.setItem("officeFieldTheme", themeKey);
+      const bgImg = document.getElementById("officeFieldBgImg");
+      if (bgImg) bgImg.src = OFFICE_FIELD_THEMES[themeKey];
+      document.querySelectorAll(".field-theme-btn").forEach(btn => {
+        const active = btn.dataset.theme === themeKey;
+        btn.className = `field-theme-btn px-2.5 py-1 rounded-lg text-xs font-semibold border transition ${
+          active ? "bg-slate-900 text-white border-slate-900" : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
+        }`;
+      });
+    }
+
+    function toggleFieldWander() {
+      officeFieldWander = !officeFieldWander;
+      const btn = document.getElementById("fieldWanderToggleBtn");
+      if (btn) {
+        btn.textContent = officeFieldWander ? "🐾 산책 ON" : "⏸️ 산책 OFF";
+        btn.className = officeFieldWander
+          ? "px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 font-semibold hover:bg-indigo-100 transition"
+          : "px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 font-semibold hover:bg-slate-200 transition";
+      }
+      if (!officeFieldWander) {
+        officeFieldOffsets = {};
+        renderOfficeField();
+      }
+    }
+
+    function selectFieldAgent(agentId) {
+      selectedFieldAgentId = agentId || null;
+      const box = document.getElementById("officeFieldInspector");
+      if (!box) return;
+      if (!selectedFieldAgentId) {
+        box.classList.add("hidden");
+        return;
+      }
+      const m = state.agents.find(a => a.id === selectedFieldAgentId);
+      if (!m) {
+        box.classList.add("hidden");
+        return;
+      }
+      const lv = state.liveStatus || {};
+      const isWorking = lv.state === "running" && ((lv.agent_id && m.id === lv.agent_id) || (lv.agent_nickname && m.nickname === lv.agent_nickname));
+      box.classList.remove("hidden");
+      box.innerHTML = `
+        <div class="flex items-center gap-2.5 min-w-0">
+          <img src="${pokeImg(m.pokeId)}" class="w-11 h-11 rounded-xl bg-slate-50 p-1 border border-slate-200 object-contain shrink-0" />
+          <div class="min-w-0">
+            <div class="text-xs font-bold text-slate-900 truncate flex items-center gap-1.5">
+              <span>${escapeHtml(m.nickname)}</span>
+              <span class="px-1.5 py-0.5 rounded-full text-[10px] font-semibold ${isWorking ? "bg-emerald-100 text-emerald-700" : "bg-slate-100 text-slate-600"}">${isWorking ? "🟢 작업 중" : escapeHtml(m.team)}</span>
+            </div>
+            <div class="text-[11px] text-slate-600 truncate">${escapeHtml(isWorking ? (lv.task || m.role) : m.role)}</div>
+            <div class="text-[10px] text-indigo-600 font-mono truncate">${escapeHtml(m.model)}</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" onclick="openSwapModal('${m.id}')" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-[11px] font-semibold">수정</button>
+          <button type="button" onclick="selectFieldAgent(null)" class="px-2 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 text-[11px] font-semibold">닫기</button>
+        </div>
+      `;
+    }
+
+    function renderOfficeField() {
+      const layer = document.getElementById("officeFieldAgentsLayer");
+      if (!layer) return;
+      setOfficeFieldTheme(officeFieldTheme);
+
+      const lv = state.liveStatus || {};
+      const activeId = lv.state === "running" ? lv.agent_id : "";
+      const activeNick = lv.state === "running" ? lv.agent_nickname : "";
+
+      const workingAgent = state.agents.find(m => (activeId && m.id === activeId) || (activeNick && m.nickname === activeNick));
+      const badge = document.getElementById("fieldLiveBadge");
+      if (badge) {
+        if (workingAgent) {
+          badge.className = "px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold animate-pulse";
+          badge.textContent = `🟢 ${workingAgent.nickname} 작업 중`;
+        } else {
+          badge.className = "px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 font-semibold";
+          badge.textContent = "☕ 전원 대기 중";
+        }
+      }
+
+      layer.innerHTML = state.agents.map((m, idx) => {
+        const spot = OFFICE_FIELD_SPOTS[idx % OFFICE_FIELD_SPOTS.length];
+        const isWorking = (activeId && m.id === activeId) || (activeNick && m.nickname === activeNick);
+        const offset = (!isWorking && officeFieldWander && officeFieldOffsets[m.id]) ? officeFieldOffsets[m.id] : { dx: 0, dy: 0 };
+        const leftPct = Math.max(8, Math.min(92, spot.x + offset.dx));
+        const topPct = Math.max(16, Math.min(82, spot.y + offset.dy));
+        const delay = ((idx % 5) * 0.45).toFixed(2);
+        return `
+          <button type="button" onclick="selectFieldAgent('${m.id}')"
+            style="left: ${leftPct}%; top: ${topPct}%; transform: translate(-50%, -50%);"
+            class="field-agent ${isWorking ? "field-agent-working z-20" : "field-agent-idle z-10"} absolute flex flex-col items-center group focus:outline-none">
+            ${isWorking ? `<div class="mb-1 max-w-[180px] truncate px-2.5 py-1 rounded-full bg-emerald-600 text-white text-[10px] font-bold shadow-lg border border-emerald-300">💬 ${escapeHtml(lv.task || "작업 처리 중...")}</div>` : ""}
+            <div class="relative">
+              ${isWorking ? `<span class="absolute -inset-1.5 rounded-full bg-emerald-400/35 animate-ping"></span>` : ""}
+              <img src="${pokeImg(m.pokeId)}" alt="${escapeHtml(m.nickname)}"
+                style="animation-delay: ${delay}s;"
+                class="field-sprite relative w-14 h-14 sm:w-16 sm:h-16 object-contain group-hover:scale-110 transition-transform" />
+            </div>
+            <div class="mt-0.5 px-2 py-0.5 rounded-full text-[10px] font-bold shadow-md border backdrop-blur-sm whitespace-nowrap ${
+              isWorking
+                ? "bg-emerald-950/90 text-emerald-200 border-emerald-400"
+                : "bg-slate-900/75 text-white border-white/20 group-hover:bg-slate-900"
+            }">
+              ${escapeHtml(m.nickname)}
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      if (selectedFieldAgentId) selectFieldAgent(selectedFieldAgentId);
+    }
+
+    setInterval(() => {
+      if (!officeFieldWander) return;
+      const fieldEl = document.getElementById("officeFieldView");
+      if (!fieldEl || fieldEl.classList.contains("hidden")) return;
+      state.agents.forEach(m => {
+        officeFieldOffsets[m.id] = {
+          dx: Math.round((Math.random() - 0.5) * 8),
+          dy: Math.round((Math.random() - 0.5) * 6)
+        };
+      });
+      renderOfficeField();
+    }, 4500);
 
     function renderApprovals() {
       const cands = state.pipeline.candidates || [];
@@ -2123,18 +2302,29 @@ jobs:
       document.getElementById("mobileNav").classList.add("hidden");
     }));
     document.getElementById("mobileMenuBtn").addEventListener("click", () => document.getElementById("mobileNav").classList.toggle("hidden"));
-    document.getElementById("modePhotoBtn").addEventListener("click", () => {
-      document.getElementById("officePhotoView").classList.remove("hidden");
-      document.getElementById("officeCommandView").classList.add("hidden");
-      document.getElementById("modePhotoBtn").className = "px-4 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white";
-      document.getElementById("modeCommandBtn").className = "px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600";
-    });
-    document.getElementById("modeCommandBtn").addEventListener("click", () => {
-      document.getElementById("officePhotoView").classList.add("hidden");
-      document.getElementById("officeCommandView").classList.remove("hidden");
-      document.getElementById("modeCommandBtn").className = "px-4 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white";
-      document.getElementById("modePhotoBtn").className = "px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600";
-    });
+    function switchOfficeMode(mode) {
+      const views = {
+        field: document.getElementById("officeFieldView"),
+        photo: document.getElementById("officePhotoView"),
+        command: document.getElementById("officeCommandView")
+      };
+      const btns = {
+        field: document.getElementById("modeFieldBtn"),
+        photo: document.getElementById("modePhotoBtn"),
+        command: document.getElementById("modeCommandBtn")
+      };
+      Object.keys(views).forEach(k => {
+        if (views[k]) views[k].classList.toggle("hidden", k !== mode);
+        if (btns[k]) {
+          btns[k].className = k === mode
+            ? "px-4 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white"
+            : "px-4 py-1.5 rounded-lg text-xs font-bold text-slate-600";
+        }
+      });
+    }
+    document.getElementById("modeFieldBtn").addEventListener("click", () => switchOfficeMode("field"));
+    document.getElementById("modePhotoBtn").addEventListener("click", () => switchOfficeMode("photo"));
+    document.getElementById("modeCommandBtn").addEventListener("click", () => switchOfficeMode("command"));
 
     document.getElementById("openSettingsBtn").addEventListener("click", () => {
       document.getElementById("ghPrivateRepoField").value = state.privateRepo;
