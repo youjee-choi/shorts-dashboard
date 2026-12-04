@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-04 21:57:28",
+  "updated_at_kst": "2026-12-04 23:13:11",
   "items": [
-    {
-      "job_id": "pkg_20261202_230813_53_0",
-      "title": "전기차 보조금 신청 체크리스트 7가지",
-      "created_at_kst": "2026-12-02 23:08:53",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_230813_53_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_230813_53_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_230813_53_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_230813_53_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_230813_53_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_230813_53_0/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261202_230813_53_0/slide_07.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261204_170651_02_1",
       "title": "토스증권 연금 1% 환급, 놓치지 마세요",
