@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "토스뱅크 신규 서비스 ‘즉시 대출’ 소개",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-04 17:55:53"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "SK하이닉스 2027년 조직개편 및 임원인사",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-04 17:56:16"
 }
