@@ -1,11 +1,11 @@
 {
-  "state": "idle",
+  "state": "running",
   "workflow": "daily_briefing",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "1차 브리핑 준비 완료",
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "1차 승인 주제 TOP 10 텔레그램 보고 전송 중...",
   "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-12-05 08:28:54"
+  "progress_pct": 92,
+  "updated_at_kst": "2026-12-05 08:28:57"
 }
