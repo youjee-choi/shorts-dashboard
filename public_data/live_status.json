@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "레켐비 알츠하이머 조기치료 최신 연구",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-04 17:53:30"
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "블로그 핵심 정보 7가지를 수치 중심 캐러셀로 구성 중...",
+  "topic": "AI 보안 경고와 비트코인 급락",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-04 17:53:33"
 }
