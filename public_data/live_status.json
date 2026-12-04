@@ -1,11 +1,11 @@
 {
-  "state": "idle",
+  "state": "running",
   "workflow": "check_approval",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "대기 중 (작업 완료)",
-  "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-12-05 03:34:50"
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
+  "team": "발행·그로스팀",
+  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "topic": "SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-05 07:30:52"
 }
