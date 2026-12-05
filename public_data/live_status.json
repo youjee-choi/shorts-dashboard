@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "SK에코플랜트 AI 인프라 조직개편, 기업 AI 도입 사례",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-05 19:31:24"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "대웅제약 ‘나보타’ 쿠웨이트 출시, 바이오헬스 해외 진출",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-05 19:31:27"
 }
