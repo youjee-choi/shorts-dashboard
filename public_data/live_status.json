@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
-  "topic": "SK에코플랜트 AI 인프라 조직개편, 기업 AI 도입 사례",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-05 19:32:12"
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "짝퉁 가방에 열 가하면 ‘숨은 지문’이 쏙~…AI 복제도 ‘차단’",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-05 19:32:14"
 }
