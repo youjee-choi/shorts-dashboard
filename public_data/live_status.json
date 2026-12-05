@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "SK에코플랜트 AI 인프라 조직개편, 기업 AI 도입 사례",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-05 19:32:51"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "토스트 굽는 15분 영상 1166만뷰…이삭토스트, 알바생에 500만원 포상",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-05 19:32:55"
 }
