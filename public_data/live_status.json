@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "토스트 굽는 15분 영상 1166만뷰…이삭토스트, 알바생에 500만원 포상",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-05 19:26:44"
+  "agent_id": "a9",
+  "agent_nickname": "이브이아트",
+  "team": "디자인·캐러셀팀",
+  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
+  "topic": "짝퉁 가방에 열 가하면 ‘숨은 지문’이 쏙~…AI 복제도 ‘차단’",
+  "progress_pct": 70,
+  "updated_at_kst": "2026-12-05 19:26:45"
 }
