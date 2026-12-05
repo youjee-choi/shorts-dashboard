@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-05 19:13:22",
+  "updated_at_kst": "2026-12-05 19:22:09",
   "items": [
     {
       "job_id": "pkg_20261204_170651_02_1",
@@ -360,6 +360,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_191253_02_2/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261205_192126_69_3",
+      "title": "한국 억만장자 재산 1조3000억, 부동산·주식 투자 인사이트",
+      "created_at_kst": "2026-12-05 19:22:09",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192126_69_3/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192126_69_3/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192126_69_3/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192126_69_3/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192126_69_3/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192126_69_3/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192126_69_3/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
