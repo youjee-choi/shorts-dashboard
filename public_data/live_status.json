@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "SK에코플랜트 AI 인프라 조직개편, 기업 AI 도입 사례",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-05 19:25:36"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "서해안권 전세수급지수 ‘경기도 최고’...“전세 부족한데 부천시 규제 완화는 언제쯤?”",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-05 19:25:38"
 }
