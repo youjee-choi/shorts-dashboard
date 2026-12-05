@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-05 03:32:08",
+  "updated_at_kst": "2026-12-05 14:34:31",
   "items": [
     {
       "job_id": "pkg_20261204_170651_02_1",
@@ -315,6 +315,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_033134_83_8/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261205_143402_94_8",
+      "title": "스마트폰 괴물 배터리, 새로운 시대의 에너지 혁신",
+      "created_at_kst": "2026-12-05 14:34:31",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_143402_94_8/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_143402_94_8/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_143402_94_8/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_143402_94_8/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_143402_94_8/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_143402_94_8/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_143402_94_8/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
