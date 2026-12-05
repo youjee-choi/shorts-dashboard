@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
-  "topic": "10억대 아파트 급증, 내 집 마련 타이밍",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-05 19:31:01"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "경기도 전세수급지수 최고, 전세비 절감 전략",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-05 19:31:02"
 }
