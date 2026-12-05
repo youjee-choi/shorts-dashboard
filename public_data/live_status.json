@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "SK에코플랜트 AI 인프라 조직개편, 기업 AI 도입 사례",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-05 19:31:28"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "대웅제약 ‘나보타’ 쿠웨이트 출시, 바이오헬스 해외 진출",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-05 19:31:38"
 }
