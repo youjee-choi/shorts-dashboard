@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "경기도 전세수급지수 최고, 전세비 절감 전략",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-05 19:23:56"
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
+  "team": "기획·카피팀",
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "대웅제약 ‘나보타’ 쿠웨이트 출시, 바이오헬스 해외 진출",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-05 19:23:58"
 }
