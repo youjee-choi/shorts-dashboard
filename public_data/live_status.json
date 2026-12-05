@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "짝퉁 가방에 열 가하면 ‘숨은 지문’이 쏙~…AI 복제도 ‘차단’",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-05 19:25:52"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "서해안권 전세수급지수 ‘경기도 최고’...“전세 부족한데 부천시 규제 완화는 언제쯤?”",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-05 19:25:55"
 }
