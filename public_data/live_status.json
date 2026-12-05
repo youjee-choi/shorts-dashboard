@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
+  "agent_id": "a9",
+  "agent_nickname": "이브이아트",
   "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "한국 억만장자 재산 1조3000억, 부동산·주식 투자 인사이트",
-  "progress_pct": 82,
+  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
+  "topic": "경기도 전세수급지수 최고, 전세비 절감 전략",
+  "progress_pct": 70,
   "updated_at_kst": "2026-12-05 19:30:47"
 }
