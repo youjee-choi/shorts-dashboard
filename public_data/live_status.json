@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
-  "topic": "10억대 아파트 급증, 내 집 마련 타이밍",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-05 19:29:15"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "한국 억만장자 재산 1조3000억, 부동산·주식 투자 인사이트",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-05 19:29:16"
 }
