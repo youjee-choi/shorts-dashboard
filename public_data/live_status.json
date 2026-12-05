@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "10억대 아파트 급증, 내 집 마련 타이밍",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-05 19:22:10"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "한국 억만장자 재산 1조3000억, 부동산·주식 투자 인사이트",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-05 19:22:12"
 }
