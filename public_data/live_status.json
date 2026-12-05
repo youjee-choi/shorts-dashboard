@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "한국 억만장자 재산 1조3000억, 부동산·주식 투자 인사이트",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-05 19:22:12"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "SK에코플랜트 AI 인프라 조직개편, 기업 AI 도입 사례",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-05 19:22:20"
 }
