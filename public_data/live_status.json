@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
   "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
   "topic": "토스트 굽는 15분 영상 1166만뷰…이삭토스트, 알바생에 500만원 포상",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-05 19:33:28"
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-05 19:33:35"
 }
