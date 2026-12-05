@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-05 19:27:48",
+  "updated_at_kst": "2026-12-05 19:31:02",
   "items": [
-    {
-      "job_id": "pkg_20261204_173045_23_0",
-      "title": "전기차 보조금 놓치지 말고 챙기자",
-      "created_at_kst": "2026-12-04 17:32:12",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261204_173045_23_0/slide_07.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261204_175340_71_3",
       "title": "AI 경고와 비트코인 급락, 숫자 없는 불안 사이에서",
@@ -448,6 +433,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192702_27_9/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192702_27_9/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_192702_27_9/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261205_193011_69_3",
+      "title": "한국 억만장자의 1.3조 자산 비법",
+      "created_at_kst": "2026-12-05 19:31:02",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_193011_69_3/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_193011_69_3/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_193011_69_3/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_193011_69_3/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_193011_69_3/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_193011_69_3/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_193011_69_3/slide_07.jpg"
       ],
       "published": false
     }
