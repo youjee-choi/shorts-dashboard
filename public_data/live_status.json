@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
-  "topic": "한국 억만장자 재산 1조3000억, 부동산·주식 투자 인사이트",
-  "progress_pct": 92,
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "topic": "10억대 아파트 급증, 내 집 마련 타이밍",
+  "progress_pct": 64,
   "updated_at_kst": "2026-12-05 19:21:53"
 }
