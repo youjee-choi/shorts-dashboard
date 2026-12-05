@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "10억대 아파트 급증, 내 집 마련 타이밍",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-05 19:31:13"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "SK에코플랜트 AI 인프라 조직개편, 기업 AI 도입 사례",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-05 19:31:20"
 }
