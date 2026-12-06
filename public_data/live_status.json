@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
   "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
   "topic": "스마트폰 배터리 폭발 방지, 최신 배터리 관리 팁",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-06 09:17:35"
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-06 09:17:36"
 }
