@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "자동차보험 비용 절감 꿀팁",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-06 19:45:39"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "AI 보안 위협·기업 대비 전략",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-06 19:45:40"
 }
