@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "스마트폰 배터리 폭발 방지, 최신 배터리 관리 팁",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-06 09:17:36"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "수술 로봇 도입, 10년 새 8배 성장 비결",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-06 09:17:39"
 }
