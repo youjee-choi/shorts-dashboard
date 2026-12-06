@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "AI 보안 위협, 인터넷 비밀번호 2주 만에 노출 위험",
-  "progress_pct": 48,
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "비트코인 4만 달러 급락, 투자 위험 관리 체크리스트",
+  "progress_pct": 14,
   "updated_at_kst": "2026-12-06 09:13:54"
 }
