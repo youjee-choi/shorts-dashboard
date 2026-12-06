@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "미국 주식·채권 역대 최대 순매수, 개인 투자 포트폴리오 전략",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-06 13:35:18"
+  "agent_id": "a13",
+  "agent_nickname": "거북왕HTML",
+  "team": "블로그·SEO팀",
+  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
+  "topic": "청약 특별공급 활용법·2027 대단지 공급 현황",
+  "progress_pct": 92,
+  "updated_at_kst": "2026-12-06 13:35:19"
 }
