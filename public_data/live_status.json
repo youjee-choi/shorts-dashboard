@@ -1,11 +1,11 @@
 {
-  "state": "idle",
-  "workflow": "daily_briefing",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "1차 승인 요청 발송 완료",
-  "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-12-06 13:38:00"
+  "state": "running",
+  "workflow": "produce_package",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "속초시 민생회복지원금 99% 사용률, 지역 상권 활성화 비결",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-06 13:37:48"
 }
