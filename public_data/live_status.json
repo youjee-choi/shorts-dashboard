@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "HD 한국조선해양 주가·투자 포인트",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-06 19:50:31"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "노화 방지 최신 건강식품·생활 습관",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-06 19:50:34"
 }
