@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "daily_briefing",
-  "agent_id": "a5",
-  "agent_nickname": "뮤츠스코어",
-  "team": "리서치팀",
-  "task": "유입 점수 채점 및 정치 제외 TOP 10 주제 선별 중...",
-  "topic": "",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-06 13:37:29"
+  "workflow": "produce_package",
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "스위스 알프스 향수 컬렉션, 트렌드와 구매 가이드",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-06 13:37:28"
 }
