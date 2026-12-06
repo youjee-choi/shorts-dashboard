@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "속초시 민생회복지원금 99% 사용률, 지역 상권 활성화 비결",
-  "progress_pct": 20,
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "스위스 알프스 향수 컬렉션, 트렌드와 구매 가이드",
+  "progress_pct": 58,
   "updated_at_kst": "2026-12-06 13:36:53"
 }
