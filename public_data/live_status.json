@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "스마트폰 배터리 폭발 방지, 최신 배터리 관리 팁",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-06 09:17:41"
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "청약 특별공급 활용법, 분양권 투자 수익률 높이는 법",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-06 09:17:43"
 }
