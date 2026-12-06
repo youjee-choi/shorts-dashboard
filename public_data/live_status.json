@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "속초시 민생회복지원금 99% 사용률, 지역 상권 활성화 비결",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-06 13:38:09"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "스위스 알프스 향수 컬렉션, 트렌드와 구매 가이드",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-06 13:38:11"
 }
