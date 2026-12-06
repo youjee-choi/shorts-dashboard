@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
   "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
-  "topic": "비트코인 양자 보안 업그레이드와 투자 위험",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-06 19:45:24"
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "자동차보험 비용 절감 꿀팁",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-06 19:45:26"
 }
