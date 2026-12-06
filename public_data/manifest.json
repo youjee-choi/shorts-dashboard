@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-06 09:19:07",
+  "updated_at_kst": "2026-12-06 13:33:12",
   "items": [
-    {
-      "job_id": "pkg_20261205_031617_98_1",
-      "title": "강남 집값 급락·전세 위기, 외곽은 매수 활황",
-      "created_at_kst": "2026-12-05 03:16:57",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_031617_98_1/slide_07.jpg"
-      ],
-      "published": true
-    },
     {
       "job_id": "pkg_20261205_031924_61_1",
       "title": "강남 매물 쌓이고, 외곽은 매수 행렬",
@@ -450,6 +435,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_091835_25_8/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261206_133240_36_0",
+      "title": "휴직 급증 대비 재택 효율 팁",
+      "created_at_kst": "2026-12-06 13:33:12",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133240_36_0/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133240_36_0/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133240_36_0/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133240_36_0/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133240_36_0/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133240_36_0/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133240_36_0/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
