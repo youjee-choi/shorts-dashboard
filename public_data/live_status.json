@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
   "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "AI 초지능 6~18개월 내 실현, 일상 적용 사례",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-06 13:36:26"
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "코웨이 제로 음식물 처리기, 가정 쓰레기 80% 줄이는 법",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-06 13:36:28"
 }
