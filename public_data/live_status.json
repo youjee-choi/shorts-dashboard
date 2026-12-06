@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "수술 로봇 도입, 10년 새 8배 성장 비결",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-06 09:16:49"
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "AI 스캠 광고 급증, 소비자 보호 체크리스트",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-06 09:16:51"
 }
