@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "AI 스캠 광고 급증, 소비자 보호 체크리스트",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-06 09:16:53"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "청약 특별공급 활용법, 분양권 투자 수익률 높이는 법",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-06 09:16:56"
 }
