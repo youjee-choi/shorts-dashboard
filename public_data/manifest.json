@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-05 19:38:53",
+  "updated_at_kst": "2026-12-06 09:15:36",
   "items": [
     {
       "job_id": "pkg_20261204_184145_03_3",
@@ -435,6 +435,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261205_193401_60_8/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261206_091504_14_4",
+      "title": "예방 접종 최신 일정 및 비용, 놓치면 손해 보는 팁",
+      "created_at_kst": "2026-12-06 09:15:36",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_091504_14_4/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_091504_14_4/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_091504_14_4/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_091504_14_4/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_091504_14_4/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_091504_14_4/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_091504_14_4/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
