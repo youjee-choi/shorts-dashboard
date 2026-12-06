@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a11",
-  "agent_nickname": "토게피패키지",
+  "agent_id": "a9",
+  "agent_nickname": "이브이아트",
   "team": "디자인·캐러셀팀",
-  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
   "topic": "AI 보안 위협, 인터넷 비밀번호 2주 만에 노출 위험",
-  "progress_pct": 64,
+  "progress_pct": 70,
   "updated_at_kst": "2026-12-06 09:15:47"
 }
