@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "스마트폰 배터리 폭발 방지, 최신 배터리 관리 팁",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-06 09:17:46"
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "topic": "청약 특별공급 활용법, 분양권 투자 수익률 높이는 법",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-06 09:17:47"
 }
