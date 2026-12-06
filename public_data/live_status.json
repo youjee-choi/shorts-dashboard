@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "청약 특별공급 활용법·2027 대단지 공급 현황",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-06 13:34:23"
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
+  "team": "기획·카피팀",
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "미국 주식·채권 역대 최대 순매수, 개인 투자 포트폴리오 전략",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-06 13:34:30"
 }
