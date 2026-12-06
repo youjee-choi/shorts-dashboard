@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "청약 특별공급 활용법·2027 대단지 공급 현황",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-06 13:35:04"
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "topic": "휴직 급증에 대비하는 재택근무 효율 5가지 팁",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-06 13:35:06"
 }
