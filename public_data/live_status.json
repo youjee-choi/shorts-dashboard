@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "코웨이 제로 음식물 처리기, 가정 쓰레기 80% 줄이는 법",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-06 13:36:48"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "스위스 알프스 향수 컬렉션, 트렌드와 구매 가이드",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-06 13:36:49"
 }
