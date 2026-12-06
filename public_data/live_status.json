@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "휴직 급증에 대비하는 재택근무 효율 5가지 팁",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-06 13:35:20"
+  "agent_id": "a13",
+  "agent_nickname": "거북왕HTML",
+  "team": "블로그·SEO팀",
+  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
+  "topic": "미국 주식·채권 역대 최대 순매수, 개인 투자 포트폴리오 전략",
+  "progress_pct": 92,
+  "updated_at_kst": "2026-12-06 13:35:23"
 }
