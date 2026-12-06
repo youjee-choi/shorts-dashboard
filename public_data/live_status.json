@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "미국 주식·채권 역대 최대 순매수, 개인 투자 포트폴리오 전략",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-06 13:36:08"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "AI 초지능 6~18개월 내 실현, 일상 적용 사례",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-06 13:36:09"
 }
