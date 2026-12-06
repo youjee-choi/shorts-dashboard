@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
   "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "미국 주식·채권 역대 최대 순매수, 개인 투자 포트폴리오 전략",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-06 13:35:03"
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "topic": "청약 특별공급 활용법·2027 대단지 공급 현황",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-06 13:35:04"
 }
