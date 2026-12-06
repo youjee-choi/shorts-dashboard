@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
-  "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
-  "topic": "AI 초지능 6~18개월 내 실현·일상 적용",
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "topic": "일본 엔 환율 변동·해외여행 예산 관리",
   "progress_pct": 64,
-  "updated_at_kst": "2026-12-06 19:49:37"
+  "updated_at_kst": "2026-12-06 19:49:38"
 }
