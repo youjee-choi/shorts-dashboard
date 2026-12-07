@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "삼성 가정용 히트펌프 보일러 출시",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-07 09:33:59"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "치매 건보 급여 유지·임상 현장 안도",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-07 09:34:03"
 }
