@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "코웨이 제로 음식물 처리기·미생물형 2종",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-07 09:26:59"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "삼성 가정용 히트펌프 보일러 출시",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-07 09:27:02"
 }
