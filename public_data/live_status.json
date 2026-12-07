@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "코웨이 제로 음식물 처리기·미생물형 2종",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-07 09:36:21"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "AI 초지능 6~18개월 내 실현·일상 적용 사례",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-07 09:36:23"
 }
