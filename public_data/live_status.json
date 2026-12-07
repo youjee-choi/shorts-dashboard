@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
   "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "주식피해지원금 신청 방법과 꼭 알아야 할 유의사항",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-07 16:02:09"
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "AI 비서 전화 개인정보 위험, 안전하게 쓰는 5가지 팁",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-07 16:02:11"
 }
