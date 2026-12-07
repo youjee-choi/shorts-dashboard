@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "삼성 가정용 히트펌프 보일러 출시",
-  "progress_pct": 70,
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "라이도 렌드·보안 강화형 대출 프로토콜",
+  "progress_pct": 48,
   "updated_at_kst": "2026-12-07 09:26:00"
 }
