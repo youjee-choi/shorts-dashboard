@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "주식피해지원금 신청 방법과 꼭 알아야 할 유의사항",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-07 16:02:55"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "알비서 AI 에이전트 베타 출시, 일상 업무 3분 자동화 비법",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-07 16:03:00"
 }
