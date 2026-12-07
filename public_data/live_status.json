@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "‘증권사 직원 사칭’ 리딩방 기승…“가짜 앱 설치 조심하세요”",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-07 16:04:49"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "대만 증시만 유독 낙폭 확대…\"대만 기업들, AI 서버 출하 중단\"",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-07 16:05:03"
 }
