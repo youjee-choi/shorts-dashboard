@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
-  "topic": "삼성 가정용 히트펌프 보일러 출시",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-07 09:34:31"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "라이도 렌드·보안 강화형 대출 프로토콜",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-07 09:34:32"
 }
