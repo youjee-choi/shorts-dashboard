@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
-  "topic": "LG에너지솔루션 사이버 공격, 가정용 배터리 구매 전 체크리스트",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-07 16:02:34"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "알비서 AI 에이전트 베타 출시, 일상 업무 3분 자동화 비법",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-07 16:02:35"
 }
