@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "가계대출 관리·대출 문턱 상승 전망",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-07 09:32:24"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "강북 아파트 매물 급증·청약 전략",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-07 09:32:29"
 }
