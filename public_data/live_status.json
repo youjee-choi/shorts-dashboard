@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a11",
-  "agent_nickname": "토게피패키지",
-  "team": "디자인·캐러셀팀",
-  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
-  "topic": "미성년자 청약통장, KB스타뱅킹으로 5분 만에 개설하는 서류 없이 하는 꿀팁",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-07 21:05:06"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "고향사랑기부제 '위기브' 활용법: 세액공제받고 속초 오징어·닭강정 0원으로 받기",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-07 21:05:07"
 }
