@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
-  "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
-  "topic": "삼성 휴머노이드에 전고체 배터리 탑재: 로봇 시대의 '꿈의 배터리'가 내 지갑을 흔든다",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-07 21:05:52"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "엔비디아 특수관계자 거래 논란: 젠슨 황 개인 사생활이 기업 회계에 미치는 영향",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-07 21:05:56"
 }
