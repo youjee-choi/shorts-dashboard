@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "고향사랑기부제 '위기브' 활용법: 세액공제받고 속초 오징어·닭강정 0원으로 받기",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-07 21:05:07"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "리쥬란 정품 인증 앱 출시: 가품 섞인 시술 받을까 봐 불안했던 분들 위한 체크리스트",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-07 21:05:09"
 }
