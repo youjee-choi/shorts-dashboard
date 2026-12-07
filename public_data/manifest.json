@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-07 17:53:18",
+  "updated_at_kst": "2026-12-07 21:04:42",
   "items": [
     {
       "job_id": "pkg_20261206_133809_87_6",
@@ -435,6 +435,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160530_09_8/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261207_210316_79_0",
+      "title": "산업은행·굿닥 해킹 피해 방지: 3분 안에 내 정보 확인하는 법",
+      "created_at_kst": "2026-12-07 21:04:42",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_210316_79_0/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_210316_79_0/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_210316_79_0/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_210316_79_0/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_210316_79_0/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_210316_79_0/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_210316_79_0/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
