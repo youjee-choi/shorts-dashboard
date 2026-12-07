@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
-  "topic": "‘신산업 창업지원’ 금융회사 면책…“생산적 금융 적극 참여 기대”",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-07 16:05:43"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "‘증권사 직원 사칭’ 리딩방 기승…“가짜 앱 설치 조심하세요”",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-07 16:05:51"
 }
