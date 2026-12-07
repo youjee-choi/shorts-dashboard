@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "산업은행·굿닥 해킹 피해 방지: 내 주민번호·계좌번호 유출 여부 3분 만에 확인하는 법",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-07 21:01:50"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "미성년자 청약통장, KB스타뱅킹으로 5분 만에 개설하는 서류 없이 하는 꿀팁",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-07 21:01:52"
 }
