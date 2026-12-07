@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-07 00:14:21",
+  "updated_at_kst": "2026-12-07 09:23:56",
   "items": [
     {
       "job_id": "pkg_20261205_192645_43_8",
@@ -435,6 +435,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_195123_38_6/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261207_092323_85_0",
+      "title": "AI 악용 막는 보안 문지기",
+      "created_at_kst": "2026-12-07 09:23:56",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_092323_85_0/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_092323_85_0/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_092323_85_0/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_092323_85_0/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_092323_85_0/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_092323_85_0/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_092323_85_0/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
