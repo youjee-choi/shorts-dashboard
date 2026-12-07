@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
   "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
   "topic": "고향사랑기부제 '위기브' 활용법: 세액공제받고 속초 오징어·닭강정 0원으로 받기",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-07 21:06:47"
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-07 21:06:53"
 }
