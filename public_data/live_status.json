@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "대만 증시만 유독 낙폭 확대…\"대만 기업들, AI 서버 출하 중단\"",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-07 16:04:25"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "알비서 AI 에이전트 베타 출시, 일상 업무 3분 자동화 비법",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-07 16:04:27"
 }
