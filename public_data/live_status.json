@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "알비서 AI 에이전트 베타 출시, 일상 업무 3분 자동화 비법",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-07 16:03:07"
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "플라스틱 PLLA vs 스컬트라, 최신 안티에이징 주사 비교 분석",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-07 16:03:09"
 }
