@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-07 16:05:00",
+  "updated_at_kst": "2026-12-07 16:05:53",
   "items": [
-    {
-      "job_id": "pkg_20261206_133520_60_0",
-      "title": "휴직 급증에 대비하는 재택근무 효율 5가지 팁",
-      "created_at_kst": "2026-12-06 13:36:24",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133520_60_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133520_60_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133520_60_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133520_60_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133520_60_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133520_60_0/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261206_133520_60_0/slide_07.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261206_133659_63_3",
       "title": "AI 초지능, 18개월 내 일상 도착",
@@ -448,6 +433,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160425_98_7/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160425_98_7/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160425_98_7/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261207_160356_58_5",
+      "title": "플라스틱 PLLA vs 스컬트라",
+      "created_at_kst": "2026-12-07 16:05:53",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_07.jpg"
       ],
       "published": false
     }
