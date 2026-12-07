@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
   "topic": "AI 초지능 6~18개월 내 실현·일상 적용 사례",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-07 09:29:15"
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-07 09:29:24"
 }
