@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "LG에너지솔루션 사이버 공격, 가정용 배터리 구매 전 체크리스트",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-07 16:03:03"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "플라스틱 PLLA vs 스컬트라, 최신 안티에이징 주사 비교 분석",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-07 16:03:04"
 }
