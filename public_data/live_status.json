@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
-  "topic": "미성년자 청약통장, KB스타뱅킹으로 5분 만에 개설하는 서류 없이 하는 꿀팁",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-07 21:04:50"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "고향사랑기부제 '위기브' 활용법: 세액공제받고 속초 오징어·닭강정 0원으로 받기",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-07 21:04:54"
 }
