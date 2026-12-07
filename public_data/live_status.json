@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "산업은행·굿닥 해킹 피해 방지: 내 주민번호·계좌번호 유출 여부 3분 만에 확인하는 법",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-07 21:04:47"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "미성년자 청약통장, KB스타뱅킹으로 5분 만에 개설하는 서류 없이 하는 꿀팁",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-07 21:04:50"
 }
