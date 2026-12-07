@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
+  "agent_id": "a13",
+  "agent_nickname": "거북왕HTML",
   "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "2026 크리스마스 송 플레이리스트: 유튜브 급상승 곡으로 만드는 연말 홈파티 BGM",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-07 21:06:45"
+  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
+  "topic": "엔비디아 특수관계자 거래 논란: 젠슨 황 개인 사생활이 기업 회계에 미치는 영향",
+  "progress_pct": 92,
+  "updated_at_kst": "2026-12-07 21:06:47"
 }
