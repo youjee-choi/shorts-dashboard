@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "가계대출 관리·대출 문턱 상승 전망",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-07 09:33:06"
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
+  "team": "기획·카피팀",
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "치매 건보 급여 유지·임상 현장 안도",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-07 09:33:07"
 }
