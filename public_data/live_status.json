@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
-  "topic": "삼성 가정용 히트펌프 보일러 출시",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-07 09:25:52"
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "라이도 렌드·보안 강화형 대출 프로토콜",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-07 09:25:55"
 }
