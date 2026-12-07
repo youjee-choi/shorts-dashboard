@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "미성년자 청약통장, KB스타뱅킹으로 5분 만에 개설하는 서류 없이 하는 꿀팁",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-07 21:01:52"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "리쥬란 정품 인증 앱 출시: 가품 섞인 시술 받을까 봐 불안했던 분들 위한 체크리스트",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-07 21:02:16"
 }
