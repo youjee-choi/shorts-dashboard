@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "AI 비서 전화 개인정보 위험, 안전하게 쓰는 5가지 팁",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-07 16:02:02"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "주식피해지원금 신청 방법과 꼭 알아야 할 유의사항",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-07 16:02:08"
 }
