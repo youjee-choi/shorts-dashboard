@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "비트코인 양자 보안·거래소 새 지갑 출시",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-07 09:31:59"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "AI 악용 무력화 보안 문지기·KAIST 위조방지 기술",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-07 09:32:01"
 }
