@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
-  "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
-  "topic": "라이도 렌드·보안 강화형 대출 프로토콜",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-07 09:35:08"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "코웨이 제로 음식물 처리기·미생물형 2종",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-07 09:35:10"
 }
