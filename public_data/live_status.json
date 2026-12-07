@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a11",
-  "agent_nickname": "토게피패키지",
+  "agent_id": "a9",
+  "agent_nickname": "이브이아트",
   "team": "디자인·캐러셀팀",
-  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
   "topic": "LG에너지솔루션 사이버 공격, 가정용 배터리 구매 전 체크리스트",
-  "progress_pct": 64,
+  "progress_pct": 70,
   "updated_at_kst": "2026-12-07 16:02:52"
 }
