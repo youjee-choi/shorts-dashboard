@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "플라스틱 PLLA vs 스컬트라, 최신 안티에이징 주사 비교 분석",
-  "progress_pct": 70,
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "대만 증시만 유독 낙폭 확대…\"대만 기업들, AI 서버 출하 중단\"",
+  "progress_pct": 58,
   "updated_at_kst": "2026-12-07 16:03:56"
 }
