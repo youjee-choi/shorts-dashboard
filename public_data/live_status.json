@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "치매 건보 급여 유지·임상 현장 안도",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-07 09:25:16"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "삼성 가정용 히트펌프 보일러 출시",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-07 09:25:23"
 }
