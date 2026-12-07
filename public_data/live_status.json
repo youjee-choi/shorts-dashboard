@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "비트코인 양자 보안·거래소 새 지갑 출시",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-07 09:26:42"
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "topic": "라이도 렌드·보안 강화형 대출 프로토콜",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-07 09:26:43"
 }
