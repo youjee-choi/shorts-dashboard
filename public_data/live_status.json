@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "주식피해지원금 신청 방법과 꼭 알아야 할 유의사항",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-07 16:01:38"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "LG에너지솔루션 사이버 공격, 가정용 배터리 구매 전 체크리스트",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-07 16:01:40"
 }
