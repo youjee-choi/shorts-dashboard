@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
-  "topic": "LG에너지솔루션 사이버 공격, 가정용 배터리 구매 전 체크리스트",
-  "progress_pct": 92,
-  "updated_at_kst": "2026-12-07 16:03:05"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "플라스틱 PLLA vs 스컬트라, 최신 안티에이징 주사 비교 분석",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-07 16:03:06"
 }
