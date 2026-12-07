@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "엔비디아 특수관계자 거래 논란: 젠슨 황 개인 사생활이 기업 회계에 미치는 영향",
-  "progress_pct": 20,
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "삼성 휴머노이드에 전고체 배터리 탑재: 로봇 시대의 '꿈의 배터리'가 내 지갑을 흔든다",
+  "progress_pct": 68,
   "updated_at_kst": "2026-12-07 21:05:58"
 }
