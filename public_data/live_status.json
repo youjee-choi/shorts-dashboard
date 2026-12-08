@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
-  "topic": "겨울철 면역력 강화 식단, 저렴하게 실천법",
-  "progress_pct": 92,
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "부자아빠 가상자산 전량 매도, 암호화폐 투자 교훈",
+  "progress_pct": 98,
   "updated_at_kst": "2026-12-08 14:09:38"
 }
