@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "카카오뱅크 트래블 체크카드 출시, 해외 결제 꿀팁",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-08 14:06:43"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "오스테오관절염 신약 개발 난제와 최신 치료법",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-08 14:06:46"
 }
