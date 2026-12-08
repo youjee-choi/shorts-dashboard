@@ -680,6 +680,7 @@
       pendingOrders: [],
       pendingPickIndices: new Set(),
       localApprovedIndices: new Set(),
+      localRemakeKeys: new Set(),
       liveStatus: { state: "idle", agent_id: "", agent_nickname: "", team: "", task: "대기 중", progress_pct: 0, updated_at_kst: "" },
       wasRunning: false,
       errorLogs: { updated_at_kst: "", errors: [] },
@@ -1171,7 +1172,10 @@ jobs:
         if (st) state.status = { ...state.status, ...st };
         if (reg) state.modelRegistry = reg;
         if (pipe) {
-          if (pipe.briefing_id !== state.pipeline.briefing_id) state.localApprovedIndices.clear();
+          if (pipe.briefing_id !== state.pipeline.briefing_id) {
+            state.localApprovedIndices.clear();
+            state.localRemakeKeys.clear();
+          }
           state.pipeline = pipe;
         }
         if (gr) state.growthReport = gr;
@@ -1179,6 +1183,15 @@ jobs:
         if (Array.isArray(revs)) state.revisionNotes = revs;
         state.pendingOrders = pendObj.orders;
         state.pendingPickIndices = pendObj.pickIndices;
+        if (state.liveStatus.state !== "running") {
+          for (const rk of Array.from(state.localRemakeKeys)) {
+            const idxPart = rk.split(":")[1];
+            const stNow = (state.pipeline.candidate_statuses && state.pipeline.candidate_statuses[state.pipeline.briefing_id] || {})[idxPart];
+            if (stNow !== "producing" && !state.pendingPickIndices.has(idxPart)) {
+              state.localRemakeKeys.delete(rk);
+            }
+          }
+        }
 
         document.getElementById("lastSyncLabel").textContent = `동기화 완료 (${new Date().toLocaleTimeString("ko-KR")})`;
         addLog(`[동기화] 비공개(${state.privateRepo}) + 실제 스케줄 반영`);
@@ -1714,8 +1727,11 @@ jobs:
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
               ${cands.map((c, idx) => {
                 const sKey = String(idx);
-                let cState = statuses[sKey] || (producedKeys.has(`${bid}:${idx}`) ? "done" : "");
-                if (!cState && (state.pendingPickIndices.has(sKey) || state.localApprovedIndices.has(sKey))) {
+                const remakeKey = `${bid}:${idx}`;
+                let cState = statuses[sKey] || (producedKeys.has(remakeKey) ? "done" : "");
+                if (cState === "done" && (state.pendingPickIndices.has(sKey) || state.localRemakeKeys.has(remakeKey))) {
+                  cState = "producing";
+                } else if (!cState && (state.pendingPickIndices.has(sKey) || state.localApprovedIndices.has(sKey))) {
                   cState = "producing";
                 }
 
@@ -1736,7 +1752,11 @@ jobs:
                 } else if (cState === "done") {
                   cardStyle = "bg-emerald-50/70 border-2 border-emerald-400";
                   badgeHtml = `<span class="px-2 py-0.5 rounded-full bg-emerald-600 text-white font-bold">✅ 1차 승인 · 제작 완료</span>`;
-                  actionBtn = `<button onclick="switchTab('library')" class="w-full py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">📦 보관함에서 결과물 보기 →</button>`;
+                  actionBtn = `
+                    <div class="flex items-center gap-2">
+                      <button onclick="switchTab('library')" class="flex-1 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">📦 결과물 보기 →</button>
+                      <button onclick="remakeTopic('${bid}', ${idx})" class="px-3 py-2 rounded-lg bg-white border border-emerald-400 text-emerald-800 hover:bg-emerald-100 text-xs font-semibold shrink-0">🔄 다시 제작</button>
+                    </div>`;
                 } else if (cState === "error") {
                   cardStyle = "bg-rose-50/70 border-2 border-rose-300";
                   badgeHtml = `<span class="px-2 py-0.5 rounded-full bg-rose-600 text-white font-bold">❌ 제작 오류</span>`;
@@ -1766,6 +1786,15 @@ jobs:
         html = `<div class="bg-white rounded-2xl border p-8 text-center text-xs text-slate-500">현재 대기 중인 1·2차 승인 안건이 없습니다.</div>`;
       }
       document.getElementById("approvalsContainer").innerHTML = html;
+    }
+
+    async function remakeTopic(bid, idx) {
+      const cands = state.pipeline.candidates || [];
+      const topicName = (cands[idx] && cands[idx].topic) ? cands[idx].topic : `#${idx + 1}`;
+      if (!confirm(`'${topicName}' 주제를 새로 다시 제작할까요?\n(기존 결과물은 보관함에 유지되며 새 버전이 추가됩니다.)`)) return;
+      state.localRemakeKeys.add(`${bid}:${idx}`);
+      renderApprovals();
+      await sendDashboardCommand("pick_topic", { briefing_id: bid, index: idx, force: true });
     }
 
     async function produceCheckedTopics() {
