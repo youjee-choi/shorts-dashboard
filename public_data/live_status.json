@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
   "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "국제유가 1.9% 급락, 공급 과잉이 의미하는 것",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-08 09:12:03"
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "달러 강세 지속과 금리 인상 종결 전망",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-08 09:12:10"
 }
