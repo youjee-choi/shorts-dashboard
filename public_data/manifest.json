@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-08 21:26:38",
+  "updated_at_kst": "2026-12-08 21:29:30",
   "items": [
     {
       "job_id": "pkg_20261207_160339_20_4",
@@ -418,21 +418,6 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_192011_30_9/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_192011_30_9/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_192011_30_9/slide_07.jpg"
-      ],
-      "published": false
-    },
-    {
-      "job_id": "pkg_20261208_205140_23_1",
-      "title": "전기추진선박 육성 정책·투자 기회 총정리",
-      "created_at_kst": "2026-12-08 20:52:41",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_205140_23_1/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_205140_23_1/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_205140_23_1/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_205140_23_1/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_205140_23_1/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_205140_23_1/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_205140_23_1/slide_07.jpg"
       ],
       "published": false
     },
