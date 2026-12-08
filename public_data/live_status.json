@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
   "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
   "topic": "정부, 대미투자 1호에 76억달러 추가 송금 검토…총 100억달러 - 한국무역협회",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-08 19:15:32"
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-08 19:15:34"
 }
