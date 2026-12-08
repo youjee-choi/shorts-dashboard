@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
   "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "테슬라·스페이스X 합병 무산, 머스크 제국 위기",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-08 09:13:30"
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "삼성전자 주가 상승 기대와 투자 포인트",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-08 09:13:37"
 }
