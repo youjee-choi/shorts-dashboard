@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
-  "topic": "KT 5G 무제한 월 5만원대 요금제, 포인트 환급 활용법",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-08 14:06:58"
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "오스테오관절염 신약 개발 난제와 최신 치료법",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-08 14:07:00"
 }
