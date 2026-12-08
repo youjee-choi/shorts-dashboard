@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
   "topic": "정부, 대미투자 1호에 76억달러 추가 송금 검토…총 100억달러 - 한국무역협회",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-08 19:16:44"
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-08 19:16:52"
 }
