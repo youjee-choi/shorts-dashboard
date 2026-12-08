@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "겨울철 면역력 강화 식단, 저렴하게 실천법",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-08 14:09:15"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "AI 사기 광고 전부 구매 후기, 사기 피하는 법",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-08 14:09:21"
 }
