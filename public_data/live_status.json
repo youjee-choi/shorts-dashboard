@@ -1,11 +1,11 @@
 {
-  "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "부자아빠 가상자산 전량 매도·시점 분석과 교훈",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-08 22:11:51"
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-08 22:11:56"
 }
