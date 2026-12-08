@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
   "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "겨울철 면역력 강화 식단, 저렴하게 실천법",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-08 14:09:26"
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "topic": "AI 사기 광고 전부 구매 후기, 사기 피하는 법",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-08 14:09:35"
 }
