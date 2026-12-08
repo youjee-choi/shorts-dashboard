@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-08 21:59:57",
+  "updated_at_kst": "2026-12-08 22:11:50",
   "items": [
     {
       "job_id": "pkg_20261207_160425_98_7",
@@ -435,6 +435,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_215331_24_9/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261208_221113_64_9",
+      "title": "부자아빠 가상자산 전량 매도·시점 분석과 교훈",
+      "created_at_kst": "2026-12-08 22:11:50",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_221113_64_9/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_221113_64_9/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_221113_64_9/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_221113_64_9/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_221113_64_9/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_221113_64_9/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_221113_64_9/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
