@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "양자내성암호 도입으로 삼성SDS 매출 9% 상승",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-08 09:14:27"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "테슬라·스페이스X 합병 무산, 머스크 제국 위기",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-08 09:15:01"
 }
