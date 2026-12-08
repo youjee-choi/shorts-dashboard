@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "부자아빠 가상자산 전량 매도, 암호화폐 투자 교훈",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-08 14:08:55"
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "topic": "겨울철 면역력 강화 식단, 저렴하게 실천법",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-08 14:09:08"
 }
