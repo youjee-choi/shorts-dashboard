@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "한컴 AI 플랫폼 '에이전틱 OS' 베타 공개, 기업 업무 자동화 포인트",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-08 19:14:43"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "메타 유럽 AI 에이전트 '뮤즈' 출시, 개인 AI 활용법",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-08 19:14:47"
 }
