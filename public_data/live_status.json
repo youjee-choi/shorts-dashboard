@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "KT 5G 무제한 월 5만원대 요금제, 포인트 환급 활용법",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-08 14:06:42"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "카카오뱅크 트래블 체크카드 출시, 해외 결제 꿀팁",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-08 14:06:43"
 }
