@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "카카오뱅크 트래블 체크카드 출시, 해외 결제 꿀팁",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-08 14:06:52"
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "topic": "오스테오관절염 신약 개발 난제와 최신 치료법",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-08 14:06:54"
 }
