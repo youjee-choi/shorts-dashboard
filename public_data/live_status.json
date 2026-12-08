@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "한컴 AI 플랫폼 '에이전틱 OS' 베타 공개, 기업 업무 자동화 포인트",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-08 19:15:43"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "정부, 대미투자 1호에 76억달러 추가 송금 검토…총 100억달러 - 한국무역협회",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-08 19:16:07"
 }
