@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
   "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "KT 5G 무제한 월 5만원대 요금제, 포인트 환급 활용법",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-08 14:07:31"
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "topic": "카카오뱅크 트래블 체크카드 출시, 해외 결제 꿀팁",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-08 14:07:40"
 }
