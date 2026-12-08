@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "달러 강세 지속과 금리 인상 종결 전망",
-  "progress_pct": 48,
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "국제유가 1.9% 급락, 공급 과잉이 의미하는 것",
+  "progress_pct": 14,
   "updated_at_kst": "2026-12-08 09:11:06"
 }
