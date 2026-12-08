@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "테슬라·스페이스X 합병 무산, 머스크 제국 위기",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-08 09:14:15"
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
+  "team": "기획·카피팀",
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "양자내성암호 도입으로 삼성SDS 매출 9% 상승",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-08 09:14:16"
 }
