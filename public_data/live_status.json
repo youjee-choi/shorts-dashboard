@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "부자아빠 가상자산 전량 매도, 암호화폐 투자 교훈",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-08 14:09:11"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "겨울철 면역력 강화 식단, 저렴하게 실천법",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-08 14:09:13"
 }
