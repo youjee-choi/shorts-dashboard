@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
-  "topic": "AI 사기 광고 전부 구매 후기, 사기 피하는 법",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-08 14:08:33"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "부자아빠 가상자산 전량 매도, 암호화폐 투자 교훈",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-08 14:08:36"
 }
