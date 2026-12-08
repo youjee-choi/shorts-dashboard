@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "KT 5G 무제한 월 5만원대 요금제, 포인트 환급 활용법",
-  "progress_pct": 28,
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "오스테오관절염 신약 개발 난제와 최신 치료법",
+  "progress_pct": 48,
   "updated_at_kst": "2026-12-08 14:06:39"
 }
