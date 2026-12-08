@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
-  "topic": "안랩이 제시한 2027년 사이버 위협 키워드 'AGENT'와 기업 대비 전략",
-  "progress_pct": 14,
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "한컴 AI 플랫폼 '에이전틱 OS' 베타 공개, 기업 업무 자동화 포인트",
+  "progress_pct": 48,
   "updated_at_kst": "2026-12-08 19:14:47"
 }
