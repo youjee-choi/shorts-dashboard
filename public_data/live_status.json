@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
-  "topic": "카카오뱅크 트래블 체크카드 출시, 해외 결제 꿀팁",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-08 14:07:28"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "KT 5G 무제한 월 5만원대 요금제, 포인트 환급 활용법",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-08 14:07:31"
 }
