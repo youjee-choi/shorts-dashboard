@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "KT 5G 무제한 월 5만원대 요금제, 포인트 환급 활용법",
-  "progress_pct": 70,
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "topic": "카카오뱅크 트래블 체크카드 출시, 해외 결제 꿀팁",
+  "progress_pct": 64,
   "updated_at_kst": "2026-12-08 14:07:18"
 }
