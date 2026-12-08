@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "삼성전자 주가 상승 기대와 투자 포인트",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-08 09:11:14"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "국제유가 1.9% 급락, 공급 과잉이 의미하는 것",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-08 09:11:16"
 }
