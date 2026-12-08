@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "카카오뱅크 트래블 체크카드 출시, 해외 결제 꿀팁",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-08 14:08:29"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "일본 3분기 0.2% 역성장, 수출·소비 부진 원인 분석",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-08 14:08:30"
 }
