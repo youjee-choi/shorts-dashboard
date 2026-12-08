@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "check_approval",
-  "agent_id": "a14",
-  "agent_nickname": "님피아발행",
+  "agent_id": "a15",
+  "agent_nickname": "블래키그로스",
   "team": "발행·그로스팀",
-  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "task": "댓글·반응 수집 및 그로스 피드백 분석 중...",
   "topic": "2040년 광역철도 3000km",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-08 19:34:49"
+  "progress_pct": 90,
+  "updated_at_kst": "2026-12-08 19:36:22"
 }
