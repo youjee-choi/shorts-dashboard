@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "일본 3분기 0.2% 역성장, 수출·소비 부진 원인 분석",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-08 14:08:07"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "부자아빠 가상자산 전량 매도, 암호화폐 투자 교훈",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-08 14:08:12"
 }
