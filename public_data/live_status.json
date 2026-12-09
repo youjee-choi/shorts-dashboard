@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "가정의 달? 아니, 설 앞두고 지역별 민생안정지원금 20만원 지급 현황 정리",
-  "progress_pct": 48,
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "바르는 PDRN 스티커, 바르는 시술로 노화 관리? 휴온스 신제품 효과 분석",
+  "progress_pct": 14,
   "updated_at_kst": "2026-12-09 21:39:50"
 }
