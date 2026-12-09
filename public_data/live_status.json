@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "헬스장 PT 계약 해지·환급 분쟁 피하는 3가지 실전 체크리스트",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-09 21:38:47"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "전용 60㎡ 이하 소형 아파트 청약 경쟁률 급증, 왜 이렇게 뜨나?",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-09 21:38:49"
 }
