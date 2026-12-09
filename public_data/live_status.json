@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "전용 60㎡ 이하 소형 아파트 청약 경쟁률 급증, 왜 이렇게 뜨나?",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-09 21:38:49"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "AI 해킹 시대에 내 은행계좌 지키는 5가지 보안 설정법",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-09 21:38:54"
 }
