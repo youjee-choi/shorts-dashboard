@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
   "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
+  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
   "topic": "뮤즈 한국 출시 관련 기사 조사해서 바로 캐러셀 제작",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-10 06:31:37"
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-10 06:31:49"
 }
