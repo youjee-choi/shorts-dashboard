@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "앤트로픽, 클로드 암호 해독 금지하는 보안 업데이트 단행",
-  "progress_pct": 28,
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "뉴욕증시, 금리 결정 앞두고 반등‥사이버보안주 껑충",
+  "progress_pct": 48,
   "updated_at_kst": "2026-12-09 12:14:49"
 }
