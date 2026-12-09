@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "헬스장 PT 계약 해지·환급 분쟁 피하는 3가지 실전 체크리스트",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-09 21:39:23"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "서초 디에이치 반포124, 5007가구 대단지 청약 전략 및 분상제 포인트",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-09 21:39:27"
 }
