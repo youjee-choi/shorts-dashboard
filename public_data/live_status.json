@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "check_approval",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "대표님 지시 파악 및 부서 배정 중: 뮤즈가 한국에 출시되어 현재 구글스토어를 통해 설치가 ",
-  "topic": "",
-  "progress_pct": 12,
-  "updated_at_kst": "2026-12-10 06:36:46"
+  "workflow": "produce_package",
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "뮤즈(Myuz) 한국 출시 및 구글 플레이스토어 다운로드 안내 (초대코드 LWSBS2)",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-10 06:37:11"
 }
