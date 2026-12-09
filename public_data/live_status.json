@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "주가누르기 방지법 통과...수혜 종목은",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-09 12:13:38"
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "엔비디아 스캔들, 신용등급 강등 위기",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-09 12:13:40"
 }
