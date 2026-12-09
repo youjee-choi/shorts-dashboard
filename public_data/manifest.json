@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-09 22:31:23",
+  "updated_at_kst": "2026-12-09 22:59:46",
   "items": [
     {
       "job_id": "pkg_20261209_121524_61_8",
@@ -435,6 +435,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_222744_05_9/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261209_225907_29_0",
+      "title": "하루 2분 고강도 운동, 치매 예방 효과 과학적으로 검증",
+      "created_at_kst": "2026-12-09 22:59:46",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_225907_29_0/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_225907_29_0/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_225907_29_0/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_225907_29_0/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_225907_29_0/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_225907_29_0/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_225907_29_0/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
