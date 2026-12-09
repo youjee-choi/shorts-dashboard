@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "check_approval",
-  "agent_id": "a15",
-  "agent_nickname": "블래키그로스",
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
   "team": "발행·그로스팀",
-  "task": "댓글·반응 수집 및 그로스 피드백 분석 중...",
-  "topic": "메타, 소형 AI 모델 '뮤즈 엠버 1.1' 출시",
-  "progress_pct": 90,
-  "updated_at_kst": "2026-12-09 12:35:15"
+  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "topic": "엔비디아 신용등급 위기 2026",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-09 12:35:29"
 }
