@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-09 20:12:29",
+  "updated_at_kst": "2026-12-09 21:23:54",
   "items": [
-    {
-      "job_id": "pkg_20261208_191652_69_4",
-      "title": "정부, 대미투자 1호 76억달러 추가 송금 검토",
-      "created_at_kst": "2026-12-08 19:18:09",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_191652_69_4/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_191652_69_4/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_191652_69_4/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_191652_69_4/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_191652_69_4/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_191652_69_4/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261208_191652_69_4/slide_07.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261208_191848_66_2",
       "title": "2027년 AGENT 위협 대비",
@@ -450,6 +435,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_201152_51_4/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261209_212328_04_9",
+      "title": "신경어 AI, 우리 생활 바꾼다",
+      "created_at_kst": "2026-12-09 21:23:54",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_212328_04_9/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_212328_04_9/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_212328_04_9/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_212328_04_9/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_212328_04_9/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_212328_04_9/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_212328_04_9/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
