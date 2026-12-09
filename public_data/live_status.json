@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a11",
-  "agent_nickname": "토게피패키지",
-  "team": "디자인·캐러셀팀",
-  "task": "인스타 SEO 캡션·스레드 대화형 본문·토픽 태그·첫 댓글 제작 중...",
-  "topic": "담배 끊으면 콩팥도 건강해진다? 6~8년 금연의 놀라운 변화",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-09 22:59:55"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "코로나19 새 변이 'PJ.2.1' 확산, 겨울철 감염병 예방 수칙",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-09 22:59:57"
 }
