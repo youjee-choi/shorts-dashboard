@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
-  "topic": "메타, 소형 AI 모델 '뮤즈 엠버 1.1' 출시",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-09 12:11:22"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "엔비디아 스캔들, 신용등급 강등 위기",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-09 12:11:23"
 }
