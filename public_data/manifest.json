@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-09 12:12:54",
+  "updated_at_kst": "2026-12-09 12:13:25",
   "items": [
-    {
-      "job_id": "pkg_20261207_160356_58_5",
-      "title": "플라스틱 PLLA vs 스컬트라",
-      "created_at_kst": "2026-12-07 16:05:53",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261207_160356_58_5/slide_07.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261207_160530_09_8",
       "title": "증권사 직원 사칭 리딩방 위험",
@@ -448,6 +433,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121209_62_0/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121209_62_0/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121209_62_0/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261209_121255_40_2",
+      "title": "메타, 소형 AI 모델 '뮤즈 엠버 1.1' 출시",
+      "created_at_kst": "2026-12-09 12:13:25",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121255_40_2/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121255_40_2/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121255_40_2/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121255_40_2/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121255_40_2/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121255_40_2/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_121255_40_2/slide_07.jpg"
       ],
       "published": false
     }
