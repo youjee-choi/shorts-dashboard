@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "아마데우스 장애로 항공편 지연, 탑승권 변경 및 보상 청구 꿀팁",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-09 21:42:03"
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "일본 엔화 환율 변동, 여행·투자자 위한 현명하게 환전하는 타이밍",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-09 21:42:04"
 }
