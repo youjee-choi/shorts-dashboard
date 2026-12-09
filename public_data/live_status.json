@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
   "team": "기획·카피팀",
-  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
   "topic": "뮤즈(Myuz) 한국 출시 및 구글 플레이스토어 다운로드 안내 (초대코드 LWSBS2)",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-10 06:37:23"
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-10 06:37:37"
 }
