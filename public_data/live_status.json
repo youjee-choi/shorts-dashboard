@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
   "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "가정의 달? 아니, 설 앞두고 지역별 민생안정지원금 20만원 지급 현황 정리",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-09 21:41:15"
+  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "바르는 PDRN 스티커, 바르는 시술로 노화 관리? 휴온스 신제품 효과 분석",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-09 21:41:17"
 }
