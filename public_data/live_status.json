@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
-  "topic": "주가누르기 방지법 통과...수혜 종목은",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-09 12:13:32"
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "topic": "구글, 이미지·편집 AI '나노 바나나 3' 출시",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-09 12:13:33"
 }
