@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "전용 60㎡ 이하 소형 아파트 청약 경쟁률 급증, 왜 이렇게 뜨나?",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-09 21:37:54"
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "AI 해킹 시대에 내 은행계좌 지키는 5가지 보안 설정법",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-09 21:37:58"
 }
