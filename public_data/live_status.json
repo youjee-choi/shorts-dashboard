@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "기대수명 늘어나는 이유와 건강 관리 팁",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-09 19:22:22"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "AI 해킹 급증! 은행계좌 지키는 5가지 방법",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-09 19:22:42"
 }
