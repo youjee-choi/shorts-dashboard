@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "로봇 감속기 양산라인 구축, 국내 로봇 산업 투자 기회와 전망",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-09 21:42:22"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "아마데우스 장애로 항공편 지연, 탑승권 변경 및 보상 청구 꿀팁",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-09 21:42:25"
 }
