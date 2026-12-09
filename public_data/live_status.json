@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
-  "topic": "기대수명 늘어나는 이유와 건강 관리 팁",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-09 19:22:18"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "강남 아파트서 걸으며 돈 버는 비법, 실전 팁",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-09 19:22:20"
 }
