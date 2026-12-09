@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "check_approval",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "대표님 지시 파악 및 부서 배정 중: 뮤즈가 한국에 출시되었어. 자료 조사하고, \"현재 구글",
-  "topic": "",
-  "progress_pct": 12,
-  "updated_at_kst": "2026-12-10 07:15:44"
+  "workflow": "produce_package",
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "뮤즈 한국 출시 캐러셀",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-10 07:16:32"
 }
