@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "구글, 이미지·편집 AI '나노 바나나 3' 출시",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-09 12:13:16"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "메타, 소형 AI 모델 '뮤즈 엠버 1.1' 출시",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-09 12:13:28"
 }
