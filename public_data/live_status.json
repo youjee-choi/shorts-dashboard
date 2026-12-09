@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
-  "topic": "구글, 이미지·편집 AI '나노 바나나 3' 출시",
-  "progress_pct": 92,
-  "updated_at_kst": "2026-12-09 12:14:02"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "주가누르기 방지법 통과...수혜 종목은",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-09 12:14:12"
 }
