@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "로봇 감속기 양산라인 구축, 국내 로봇 산업 투자 기회와 전망",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-09 21:43:31"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "일본 엔화 환율 변동, 여행·투자자 위한 현명하게 환전하는 타이밍",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-09 21:43:33"
 }
