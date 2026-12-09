@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 밝은 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "AI ‘신경어’ 대화 기술, 인간 이해 못한다?",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-09 14:50:46"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "현대 싼타페 신형 출시와 주가 반응",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-09 14:50:49"
 }
