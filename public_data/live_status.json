@@ -1,11 +1,11 @@
 {
-  "state": "idle",
+  "state": "running",
   "workflow": "check_approval",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "대기 중 (작업 완료)",
-  "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-12-09 23:16:50"
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
+  "team": "발행·그로스팀",
+  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "topic": "담배 끊으면 콩팥도 건강해진다? 6~8년 금연의 놀라운 변화",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-09 23:18:25"
 }
