@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "하루 2분 고강도 운동, 치매 예방 효과 과학적으로 검증",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-09 22:58:38"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "담배 끊으면 콩팥도 건강해진다? 6~8년 금연의 놀라운 변화",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-09 22:58:40"
 }
