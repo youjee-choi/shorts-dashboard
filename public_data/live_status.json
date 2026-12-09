@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
-  "topic": "크리스마스 시즌 소비 심리, '베스트 크리스마스 송' 트렌드 분석",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-09 23:01:24"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "코로나19 새 변이 'PJ.2.1' 확산, 겨울철 감염병 예방 수칙",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-09 23:01:26"
 }
