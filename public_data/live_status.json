@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "강남 아파트서 걸으며 돈 버는 비법, 실전 팁",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-09 19:22:20"
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 캡션·해시태그 및 스레드 대화유도 글 제작 중...",
+  "topic": "기대수명 늘어나는 이유와 건강 관리 팁",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-09 19:22:22"
 }
