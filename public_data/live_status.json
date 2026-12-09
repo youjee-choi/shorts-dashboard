@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
-  "topic": "담배 끊으면 콩팥도 건강해진다? 6~8년 금연의 놀라운 변화",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-09 22:59:05"
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 SEO 캡션·스레드 대화형 본문·토픽 태그·첫 댓글 제작 중...",
+  "topic": "하루 2분 고강도 운동, 치매 예방 효과 과학적으로 검증",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-09 22:59:07"
 }
