@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "바르는 PDRN 스티커, 바르는 시술로 노화 관리? 휴온스 신제품 효과 분석",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-09 21:39:56"
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "AI 기반 고난도 치과 임플란트 키트, 수술 시간 단축과 정밀도 향상 효과",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-09 21:39:57"
 }
