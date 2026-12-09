@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-09 20:01:57",
+  "updated_at_kst": "2026-12-09 20:03:13",
   "items": [
     {
       "job_id": "pkg_20261208_191652_69_4",
@@ -374,7 +374,7 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_191612_51_2/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_191612_51_2/slide_07.jpg"
       ],
-      "published": true
+      "published": false
     },
     {
       "job_id": "pkg_20261209_191828_36_0",
@@ -403,21 +403,6 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192141_88_6/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192141_88_6/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192141_88_6/slide_07.jpg"
-      ],
-      "published": false
-    },
-    {
-      "job_id": "pkg_20261209_192149_03_4",
-      "title": "AI 해킹 급증! 은행계좌 5가지 방어",
-      "created_at_kst": "2026-12-09 19:22:36",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192149_03_4/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192149_03_4/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192149_03_4/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192149_03_4/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192149_03_4/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192149_03_4/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_192149_03_4/slide_07.jpg"
       ],
       "published": false
     },
