@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "가정의 달? 아니, 설 앞두고 지역별 민생안정지원금 20만원 지급 현황 정리",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-09 21:41:29"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "아마데우스 장애로 항공편 지연, 탑승권 변경 및 보상 청구 꿀팁",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-09 21:41:39"
 }
