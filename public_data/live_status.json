@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
-  "topic": "라구스테이크 피자, 맛있다",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-10 14:15:18"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "양자암호, 이제는 필수",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-10 14:15:19"
 }
