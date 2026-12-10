@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
-  "topic": "AI 자산관리 앱 ‘플랜팃’ 개편, 연금·투자 관리 꿀팁",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-10 10:14:35"
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
+  "team": "기획·카피팀",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "topic": "고난도 수술 돕는 최신 임플란트 키트, 일상 의료 혁신",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-10 10:14:37"
 }
