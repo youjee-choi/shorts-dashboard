@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 SEO 캡션·스레드 대화형 본문·토픽 태그·첫 댓글 제작 중...",
   "topic": "겨울철 감기·독감 예방, 면역력 높이는 생활 습관 7가지",
-  "progress_pct": 68,
-  "updated_at_kst": "2026-12-10 10:17:03"
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-10 10:17:04"
 }
