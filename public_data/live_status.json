@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "2075년 한국 인구 3,700만",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-10 14:13:04"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "컵라면 과징금 사태",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-10 14:13:12"
 }
