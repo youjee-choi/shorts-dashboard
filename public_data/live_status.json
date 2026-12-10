@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "AI 자산관리 앱 ‘플랜팃’ 개편, 연금·투자 관리 꿀팁",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-10 10:15:49"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "겨울철 감기·독감 예방, 면역력 높이는 생활 습관 7가지",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-10 10:15:53"
 }
