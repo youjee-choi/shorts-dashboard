@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
-  "topic": "2075년 한국 인구 3,700만",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-10 14:12:02"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "NH투자증권 AI 전환 가속화",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-10 14:12:04"
 }
