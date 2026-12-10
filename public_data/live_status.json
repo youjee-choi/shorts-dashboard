@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "고난도 수술 돕는 최신 임플란트 키트, 일상 의료 혁신",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-10 10:15:34"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "겨울철 감기·독감 예방, 면역력 높이는 생활 습관 7가지",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-10 10:15:38"
 }
