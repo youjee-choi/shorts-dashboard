@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕HTML",
-  "team": "블로그·SEO팀",
-  "task": "카드뉴스·깨끗한 실사·블로그 공개 저장소 일괄 업로드 중...",
-  "topic": "엔비디아 CEO 1달러 급여·주식 보상 전액 포기, 투자자는 어떻게 반응할까?",
-  "progress_pct": 92,
-  "updated_at_kst": "2026-12-10 10:10:32"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "연준 금리 인상·미국 주택시장 위기, 한국 부동산 투자 전략은?",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-10 10:10:44"
 }
