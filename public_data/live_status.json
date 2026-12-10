@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
-  "topic": "코오롱티슈진 임상 3상 실패, 헬스케어 주식 위험 관리 방법",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-10 10:12:30"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "도심 주차 스트레스 해소! 스마트 주차 앱 5가지 활용법",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-10 10:12:33"
 }
