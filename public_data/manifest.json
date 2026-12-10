@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-10 10:39:30",
+  "updated_at_kst": "2026-12-10 10:58:02",
   "items": [
     {
       "job_id": "pkg_20261209_213812_77_2",
@@ -390,6 +390,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101704_75_9/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261210_105731_33_0",
+      "title": "엔비디아 CEO 1달러 급여·주식 보상 전액 포기, 투자자는 어떻게 반응할까?",
+      "created_at_kst": "2026-12-10 10:58:02",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_105731_33_0/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_105731_33_0/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_105731_33_0/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_105731_33_0/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_105731_33_0/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_105731_33_0/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_105731_33_0/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
