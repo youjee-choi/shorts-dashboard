@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "겨울철 감기·독감 예방, 면역력 높이는 생활 습관 7가지",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-10 10:15:40"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "청년 주거 사다리 흔들린다…청약 전략·정부 지원금 활용법",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-10 10:15:42"
 }
