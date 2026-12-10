@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "구글 AI 에이전트 ‘제미나이’·‘미니’ 출시, 일상 업무 자동화 꿀팁",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-10 10:11:07"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "비트코인 5만 달러 회복·가상자산주 급등! 초보 투자자를 위한 실전 팁",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-10 10:11:11"
 }
