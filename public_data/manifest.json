@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-10 10:15:29",
+  "updated_at_kst": "2026-12-10 10:16:17",
   "items": [
-    {
-      "job_id": "pkg_20261209_201010_12_1",
-      "title": "AI·반도체 16조 4천억 투자, 내 기업 성장 기회",
-      "created_at_kst": "2026-12-09 20:10:41",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_201010_12_1/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_201010_12_1/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_201010_12_1/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_201010_12_1/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_201010_12_1/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_201010_12_1/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_201010_12_1/slide_07.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261209_201152_51_4",
       "title": "AI 해킹 급증! 은행계좌 지키는 5가지 방법",
@@ -448,6 +433,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101454_69_6/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101454_69_6/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101454_69_6/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261210_101543_73_7",
+      "title": "청년 주거 사다리",
+      "created_at_kst": "2026-12-10 10:16:17",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101543_73_7/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101543_73_7/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101543_73_7/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101543_73_7/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101543_73_7/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101543_73_7/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_101543_73_7/slide_07.jpg"
       ],
       "published": false
     }
