@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "라구스테이크 피자, 맛있다",
-  "progress_pct": 20,
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "주택담보대출, 이렇게",
+  "progress_pct": 82,
   "updated_at_kst": "2026-12-10 14:14:51"
 }
