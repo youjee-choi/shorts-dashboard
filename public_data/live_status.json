@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
-  "topic": "AI 자산관리 앱 ‘플랜팃’ 개편, 연금·투자 관리 꿀팁",
-  "progress_pct": 68,
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "겨울철 감기·독감 예방, 면역력 높이는 생활 습관 7가지",
+  "progress_pct": 28,
   "updated_at_kst": "2026-12-10 10:15:44"
 }
