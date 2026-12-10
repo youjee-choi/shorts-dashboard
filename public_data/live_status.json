@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
-  "topic": "AI 자산관리 앱 ‘플랜팃’ 개편, 연금·투자 관리 꿀팁",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-10 10:15:04"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "고난도 수술 돕는 최신 임플란트 키트, 일상 의료 혁신",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-10 10:15:07"
 }
