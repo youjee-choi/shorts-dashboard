@@ -1,11 +1,11 @@
 {
-  "state": "idle",
+  "state": "running",
   "workflow": "check_approval",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "대기 중 (작업 완료)",
-  "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2026-12-10 10:53:31"
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
+  "team": "발행·그로스팀",
+  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "topic": "겨울철 감기 독감 예방",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-10 10:54:58"
 }
