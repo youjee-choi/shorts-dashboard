@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "코오롱티슈진 임상 3상 실패, 헬스케어 주식 위험 관리 방법",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-10 10:12:08"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "비트코인 5만 달러 회복·가상자산주 급등! 초보 투자자를 위한 실전 팁",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-10 10:12:12"
 }
