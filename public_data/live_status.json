@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "idle",
   "workflow": "check_approval",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "대표님 지시 파악 및 부서 배정 중: 지금 결과물에 자꾸 뮤즈 내용이 섞이고 있어 바로 잡아",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
   "topic": "",
-  "progress_pct": 12,
-  "updated_at_kst": "2026-12-10 14:43:14"
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-10 14:43:18"
 }
