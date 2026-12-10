@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a9",
-  "agent_nickname": "이브이아트",
-  "team": "디자인·캐러셀팀",
-  "task": "핵심정보 7개에 맞춘 실사 7장 수집·검수 중...",
-  "topic": "비트코인 5만 달러 회복·가상자산주 급등! 초보 투자자를 위한 실전 팁",
-  "progress_pct": 70,
-  "updated_at_kst": "2026-12-10 10:11:12"
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
+  "team": "기획·카피팀",
+  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
+  "topic": "구글 AI 에이전트 ‘제미나이’·‘미니’ 출시, 일상 업무 자동화 꿀팁",
+  "progress_pct": 28,
+  "updated_at_kst": "2026-12-10 10:11:14"
 }
