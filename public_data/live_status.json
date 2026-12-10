@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "연준 금리 인상·미국 주택시장 위기, 한국 부동산 투자 전략은?",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-10 10:11:16"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "구글 AI 에이전트 ‘제미나이’·‘미니’ 출시, 일상 업무 자동화 꿀팁",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-10 10:11:19"
 }
