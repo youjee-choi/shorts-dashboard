@@ -1,51 +1,6 @@
 {
-  "updated_at_kst": "2026-12-11 23:20:22",
+  "updated_at_kst": "2026-12-12 07:32:02",
   "items": [
-    {
-      "job_id": "pkg_20261210_063137_12_0",
-      "title": "뮤즈 한국 출시, 2026년 12월 AI 혁신",
-      "created_at_kst": "2026-12-10 06:32:07",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063137_12_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063137_12_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063137_12_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063137_12_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063137_12_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063137_12_0/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063137_12_0/slide_07.jpg"
-      ],
-      "published": false
-    },
-    {
-      "job_id": "pkg_20261210_063745_35_0",
-      "title": "뮤즈 한국 출시, 초대코드로 바로 들어가기",
-      "created_at_kst": "2026-12-10 06:38:15",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063745_35_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063745_35_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063745_35_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063745_35_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063745_35_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063745_35_0/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_063745_35_0/slide_07.jpg"
-      ],
-      "published": true
-    },
-    {
-      "job_id": "pkg_20261210_071716_58_0",
-      "title": "뮤즈 한국 출시 캐러셀",
-      "created_at_kst": "2026-12-10 07:17:44",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_071716_58_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_071716_58_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_071716_58_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_071716_58_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_071716_58_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_071716_58_0/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261210_071716_58_0/slide_07.jpg"
-      ],
-      "published": true
-    },
     {
       "job_id": "pkg_20261210_101052_07_2",
       "title": "연준 금리 인상과 한국 부동산",
