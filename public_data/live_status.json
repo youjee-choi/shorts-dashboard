@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
   "topic": "일상 업무를 30% 줄이는 꿀팁, 지금 바로 실천해 보세요!",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-11 23:07:08"
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-11 23:07:10"
 }
