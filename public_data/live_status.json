@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "포스코 조직개편과 산업별 인력 수요 전망",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-11 20:29:33"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "메타 뮤즈 한국 출시와 AI 챗봇 활용법",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-11 20:29:43"
 }
