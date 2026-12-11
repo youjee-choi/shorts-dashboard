@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-11 21:02:02",
+  "updated_at_kst": "2026-12-11 21:53:12",
   "items": [
-    {
-      "job_id": "pkg_20261209_222539_55_8",
-      "title": "엔화 160원 시대, 환전 타이밍 잡는 법",
-      "created_at_kst": "2026-12-09 22:26:05",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_222539_55_8/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_222539_55_8/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_222539_55_8/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_222539_55_8/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_222539_55_8/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_222539_55_8/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261209_222539_55_8/slide_07.jpg"
-      ],
-      "published": true
-    },
     {
       "job_id": "pkg_20261209_222635_17_7",
       "title": "아마데우스 장애로 항공편 지연, 탑승권 변경 및 보상 청구 꿀팁",
@@ -450,6 +435,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_210032_47_8/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261211_215200_16_2",
+      "title": "네이버 버드 AI 활용법",
+      "created_at_kst": "2026-12-11 21:53:12",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_215200_16_2/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_215200_16_2/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_215200_16_2/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_215200_16_2/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_215200_16_2/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_215200_16_2/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_215200_16_2/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
