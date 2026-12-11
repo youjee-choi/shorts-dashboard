@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
-  "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
-  "topic": "AI 모두쓰기 프로젝트, 글쓰기 시간을 70% 단축해주는 비밀!",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-11 23:06:32"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "AI가 전력망을 바꾸다, 전력 손실 30% 줄이는 혁신 기술!",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-11 23:06:40"
 }
