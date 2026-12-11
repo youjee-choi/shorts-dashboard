@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
-  "topic": "AI가 전력망을 바꾸다, 전력 손실 30% 줄이는 혁신 기술!",
-  "progress_pct": 82,
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "AI 모두쓰기 프로젝트, 글쓰기 시간을 70% 단축해주는 비밀!",
+  "progress_pct": 68,
   "updated_at_kst": "2026-12-11 23:06:40"
 }
