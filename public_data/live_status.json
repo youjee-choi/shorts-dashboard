@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
-  "topic": "AI 모두쓰기 프로젝트, 글쓰기 시간을 70% 단축해주는 비밀!",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-11 23:06:20"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "상급종합병원 최신 장비, 환자 치료를 혁신하는 5가지 기술!",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-11 23:06:21"
 }
