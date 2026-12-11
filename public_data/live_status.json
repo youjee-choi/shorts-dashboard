@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
   "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
-  "topic": "주유비 1724원! 석유 가격 인하와 절약 팁",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-11 21:00:09"
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "topic": "AI 모두쓰기 프로젝트, AI로 글쓰기 효율 2배 향상법",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-11 21:00:10"
 }
