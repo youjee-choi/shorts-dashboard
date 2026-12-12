@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "월드컵 시청 유료 되나…넷플릭스, ‘4조원’으로 미국 내 독점 중계권 확보",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-12 20:48:40"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "[그래픽] 2027 FIFA 브라질 여자 월드컵 조 편성",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-12 20:48:47"
 }
