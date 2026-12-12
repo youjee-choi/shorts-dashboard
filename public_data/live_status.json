@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "AI 영상 편집 실전 팁",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-12 18:46:14"
+  "agent_id": "a4",
+  "agent_nickname": "고라파덕트렌드",
+  "team": "리서치팀",
+  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
+  "topic": "빚투, 신용대출 4조7000억 증가 현황",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-12 18:46:16"
 }
