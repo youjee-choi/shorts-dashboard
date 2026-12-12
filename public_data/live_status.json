@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "daily_briefing",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
+  "agent_id": "a5",
+  "agent_nickname": "뮤츠스코어",
   "team": "리서치팀",
-  "task": "[스포츠] 최근 30일 유튜브 인기 이슈 분석 중...",
+  "task": "[스포츠] 특별 브리핑 6개 선별 중...",
   "topic": "",
-  "progress_pct": 50,
-  "updated_at_kst": "2026-12-12 20:42:23"
+  "progress_pct": 70,
+  "updated_at_kst": "2026-12-12 20:42:24"
 }
