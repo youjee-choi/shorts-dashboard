@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-12 11:49:12",
+  "updated_at_kst": "2026-12-12 13:38:22",
   "items": [
     {
       "job_id": "pkg_20261212_103303_30_5",
@@ -165,6 +165,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_111126_56_9/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261212_133752_90_1",
+      "title": "서울 부동산 대출 70% 수익률 비법",
+      "created_at_kst": "2026-12-12 13:38:22",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_133752_90_1/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_133752_90_1/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_133752_90_1/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_133752_90_1/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_133752_90_1/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_133752_90_1/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_133752_90_1/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
