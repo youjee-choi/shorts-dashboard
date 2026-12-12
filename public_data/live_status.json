@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-12 13:37:26"
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
+  "team": "기획·카피팀",
+  "task": "Gemini로 문맥 핵심정보 7개·장면 키워드 정밀 선별 중...",
+  "topic": "서울 부동산 대출 70% 연 12.2% 수익률 비법",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-12 13:37:28"
 }
