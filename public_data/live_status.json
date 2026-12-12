@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
   "topic": "AI가 전력망을 바꾸다, 전력 손실 30% 줄이는 혁신 기술",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-12 09:18:05"
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-12 09:18:06"
 }
