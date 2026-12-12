@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
   "team": "기획·카피팀",
-  "task": "원문에서 광고 제거 및 핵심 수치·팩트 정제 중...",
-  "topic": "청약통장 그냥 갖고 있으면 60대도 공제? 무주택자 숨겨진 혜택",
-  "progress_pct": 28,
-  "updated_at_kst": "2026-12-12 15:48:26"
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
+  "topic": "23시간 거래 첫 주, 야간 53조 원 폭증... '속슬' 투자자 주의점",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-12 15:48:30"
 }
