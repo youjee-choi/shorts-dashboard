@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
+  "agent_id": "a6",
+  "agent_nickname": "루카리오팩트",
   "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
-  "topic": "청약통장 그냥 갖고 있으면 60대도 공제? 무주택자 숨겨진 혜택",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-12 15:49:35"
+  "task": "Gemini로 문맥 핵심정보 7개·장면 키워드 정밀 선별 중...",
+  "topic": "메타 뮤즈 첫날 27만 명, 생성형 AI 영상 편집 실전 팁",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-12 15:49:42"
 }
