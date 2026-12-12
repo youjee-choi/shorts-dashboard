@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "블로그 원고에서 검증된 핵심정보 7개·근거 매칭 중...",
-  "topic": "AI 고득점 의심 싫어 수능 만점자",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-12 09:18:40"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "AI 슈퍼컴 연구가 차세대 성능을 끌어올린다",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-12 09:18:52"
 }
