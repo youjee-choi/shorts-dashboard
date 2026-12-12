@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a7",
+  "agent_nickname": "가디안작가",
   "team": "기획·카피팀",
-  "task": "Gemini로 문맥 핵심정보 7개·장면 키워드 정밀 선별 중...",
+  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
   "topic": "AI가 전력망을 바꾸다, 전력 손실 30% 줄이는 혁신 기술",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-12 10:32:13"
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-12 10:32:58"
 }
