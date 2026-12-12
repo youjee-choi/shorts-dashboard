@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-12 15:51:08",
+  "updated_at_kst": "2026-12-12 16:06:31",
   "items": [
     {
       "job_id": "pkg_20261212_103303_30_5",
@@ -268,6 +268,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_155038_60_8/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_155038_60_8/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_155038_60_8/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261212_160603_44_7",
+      "title": "차량 조수석 화면, 100만원 올린 이유... 실사용 가치 검증",
+      "created_at_kst": "2026-12-12 16:06:31",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_160603_44_7/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_160603_44_7/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_160603_44_7/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_160603_44_7/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_160603_44_7/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_160603_44_7/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_160603_44_7/slide_07.jpg"
       ],
       "published": false
     }
