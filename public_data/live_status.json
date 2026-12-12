@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a12",
-  "agent_nickname": "에브이SEO",
-  "team": "블로그·SEO팀",
-  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
-  "topic": "청약통장 그냥 갖고 있으면 60대도 공제? 무주택자 숨겨진 혜택",
-  "progress_pct": 48,
-  "updated_at_kst": "2026-12-12 15:48:30"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "23시간 거래 첫 주, 야간 53조 원 폭증... '속슬' 투자자 주의점",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-12 15:48:35"
 }
