@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "check_approval",
-  "agent_id": "a15",
-  "agent_nickname": "블래키그로스",
-  "team": "발행·그로스팀",
-  "task": "댓글·반응 수집 및 그로스 피드백 분석 중...",
-  "topic": "월세 50만원 → 102만원 연말정산 꿀팁",
-  "progress_pct": 90,
-  "updated_at_kst": "2026-12-12 11:08:25"
+  "agent_id": "a2",
+  "agent_nickname": "메타동기",
+  "team": "비서실",
+  "task": "1개 주제 조립라인 병렬 가동 시작...",
+  "topic": "",
+  "progress_pct": 8,
+  "updated_at_kst": "2026-12-12 11:09:06"
 }
