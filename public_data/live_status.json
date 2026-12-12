@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "Gemini로 문맥 핵심정보 7개·장면 키워드 정밀 선별 중...",
-  "topic": "빚투, 신용대출 4조7000억 증가 현황",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-12 18:47:18"
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "AI 코딩 실전 가이드",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-12 18:47:20"
 }
