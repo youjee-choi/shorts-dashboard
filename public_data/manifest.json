@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-12 11:12:00",
+  "updated_at_kst": "2026-12-12 11:20:16",
   "items": [
     {
       "job_id": "pkg_20261211_215200_16_2",
@@ -389,7 +389,7 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105551_37_4/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105551_37_4/slide_07.jpg"
       ],
-      "published": true
+      "published": false
     },
     {
       "job_id": "pkg_20261212_105711_11_6",
@@ -418,21 +418,6 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105824_81_7/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105824_81_7/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105824_81_7/slide_07.jpg"
-      ],
-      "published": false
-    },
-    {
-      "job_id": "pkg_20261212_105905_50_9",
-      "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
-      "created_at_kst": "2026-12-12 10:59:37",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105905_50_9/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105905_50_9/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105905_50_9/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105905_50_9/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105905_50_9/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105905_50_9/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105905_50_9/slide_07.jpg"
       ],
       "published": false
     },
