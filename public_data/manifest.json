@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-12 20:57:06",
+  "updated_at_kst": "2026-12-12 21:44:49",
   "items": [
     {
       "job_id": "pkg_20261212_103303_30_5",
@@ -375,6 +375,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_205443_88_4/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261212_214421_72_1",
+      "title": "풀무원·대형 PG사 해킹 연쇄 터졌다, 공동현관 비번·결제정보 1분 차단법",
+      "created_at_kst": "2026-12-12 21:44:49",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_214421_72_1/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_214421_72_1/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_214421_72_1/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_214421_72_1/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_214421_72_1/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_214421_72_1/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_214421_72_1/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
