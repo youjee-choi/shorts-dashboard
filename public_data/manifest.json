@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-12 18:49:04",
+  "updated_at_kst": "2026-12-12 20:48:39",
   "items": [
     {
       "job_id": "pkg_20261212_103303_30_5",
@@ -345,6 +345,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_184841_11_4/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261212_204815_68_5",
+      "title": "월드컵 유료화, 넷플릭스 4조원 독점 중계권",
+      "created_at_kst": "2026-12-12 20:48:39",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_204815_68_5/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_204815_68_5/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_204815_68_5/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_204815_68_5/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_204815_68_5/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_204815_68_5/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_204815_68_5/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
