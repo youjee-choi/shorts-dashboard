@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "Gemini로 문맥 핵심정보 7개·장면 키워드 정밀 선별 중...",
-  "topic": "AI 해킹 실업급여 시스템 비상사태 대비",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-12 10:55:37"
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
+  "topic": "국제유가 급락, 휘발유·경유 가격 인하",
+  "progress_pct": 98,
+  "updated_at_kst": "2026-12-12 10:55:40"
 }
