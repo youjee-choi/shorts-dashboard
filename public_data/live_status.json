@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "Gemini로 문맥 핵심정보 7개·장면 키워드 정밀 선별 중...",
-  "topic": "AI 코딩, 개발자 일은?",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-12 10:56:30"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 시간대 테마 매거진 카드뉴스 7장 렌더링 중...",
+  "topic": "AI 해킹 실업급여 시스템 비상사태 대비",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-12 10:56:31"
 }
