@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-12 10:37:50",
+  "updated_at_kst": "2026-12-12 10:54:15",
   "items": [
-    {
-      "job_id": "pkg_20261211_202755_61_0",
-      "title": "석유 가격 하락기에 주유비 10% 더 아끼는 법",
-      "created_at_kst": "2026-12-11 20:28:33",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_202755_61_0/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_202755_61_0/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_202755_61_0/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_202755_61_0/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_202755_61_0/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_202755_61_0/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261211_202755_61_0/slide_07.jpg"
-      ],
-      "published": true
-    },
     {
       "job_id": "pkg_20261211_202849_12_2",
       "title": "CU 개인정보 유출 사건과 보호 팁",
@@ -450,6 +435,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_103727_02_9/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261212_105342_21_2",
+      "title": "특공 당첨자 청약 추가 혜택",
+      "created_at_kst": "2026-12-12 10:54:15",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105342_21_2/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105342_21_2/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105342_21_2/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105342_21_2/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105342_21_2/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105342_21_2/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_105342_21_2/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
