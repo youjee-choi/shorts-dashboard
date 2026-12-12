@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-12 16:06:31",
+  "updated_at_kst": "2026-12-12 17:04:17",
   "items": [
     {
       "job_id": "pkg_20261212_103303_30_5",
@@ -285,6 +285,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_160603_44_7/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261212_170346_22_7",
+      "title": "대한항공 스타링크 실전 가이드",
+      "created_at_kst": "2026-12-12 17:04:17",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_170346_22_7/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_170346_22_7/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_170346_22_7/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_170346_22_7/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_170346_22_7/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_170346_22_7/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_170346_22_7/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
