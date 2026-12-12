@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a4",
-  "agent_nickname": "고라파덕트렌드",
-  "team": "리서치팀",
-  "task": "YouTube에서 고조회수 영상 제목·훅 패턴 수집 중...",
-  "topic": "메타 뮤즈 첫날 27만 명, 생성형 AI 영상 편집 실전 팁",
-  "progress_pct": 20,
-  "updated_at_kst": "2026-12-12 15:49:08"
+  "agent_id": "a11",
+  "agent_nickname": "토게피패키지",
+  "team": "디자인·캐러셀팀",
+  "task": "인스타 SEO 캡션·스레드 대화형 본문·토픽 태그·첫 댓글 제작 중...",
+  "topic": "차량 조수석 화면, 100만원 올린 이유... 실사용 가치 검증",
+  "progress_pct": 64,
+  "updated_at_kst": "2026-12-12 15:49:15"
 }
