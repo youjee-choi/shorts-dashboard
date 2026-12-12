@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-12 13:39:13",
+  "updated_at_kst": "2026-12-12 15:49:00",
   "items": [
     {
       "job_id": "pkg_20261212_103303_30_5",
@@ -210,6 +210,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_133838_18_8/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261212_154837_00_4",
+      "title": "23시간 거래, 야간 폭등 53조원",
+      "created_at_kst": "2026-12-12 15:49:00",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_154837_00_4/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_154837_00_4/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_154837_00_4/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_154837_00_4/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_154837_00_4/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_154837_00_4/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261212_154837_00_4/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
