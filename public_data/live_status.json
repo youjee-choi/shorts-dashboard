@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "23시간 거래 첫 주, 야간 53조 원 폭증... '속슬' 투자자 주의점",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-12 15:49:02"
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 중...",
+  "topic": "메타 뮤즈 첫날 27만 명, 생성형 AI 영상 편집 실전 팁",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-12 15:49:07"
 }
