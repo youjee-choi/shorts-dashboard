@@ -963,6 +963,48 @@
       gap: 8px;
     }
     .skill-row:first-child { border-top: 0; padding-top: 4px; }
+    .skill-stage-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .skill-stage-badge {
+      display: inline-flex;
+      align-items: center;
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 999px;
+      font-size: var(--fs-s);
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .skill-stage-badge.is-all {
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+      border-color: color-mix(in srgb, var(--accent) 24%, transparent);
+    }
+    .stage-check-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 32px;
+      padding: 0 10px;
+      border-radius: 999px;
+      font-size: var(--fs-s);
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+    }
+    .stage-check-chip input {
+      accent-color: var(--accent);
+      margin: 0;
+    }
     .sched-row {
       padding: 12px 0;
       border-top: 1px solid var(--border);
@@ -1585,7 +1627,7 @@
         <div class="section-head">
           <div>
             <h2 style="margin:0;font-size:var(--fs-b);font-weight:700">작성 · 디자인 스킬</h2>
-            <div class="meta">켜져 있는 스킬만 캐러셀·블로그·릴스 생성 시 반영됩니다.</div>
+            <div class="meta">말투·관점·질문 스타일만 가볍게 관리하세요(200자 이내 권장). 구조·팩트 규칙은 코드에 고정되어 있습니다.</div>
           </div>
         </div>
         <div id="skillsListGrid"></div>
@@ -1606,8 +1648,12 @@
                 <input id="skillNameInput" class="input" type="text" placeholder="예: 3040 직장인 절약 말투" />
               </div>
               <div>
-                <label class="field-label" for="skillPromptInput">지침</label>
-                <textarea id="skillPromptInput" class="textarea" rows="4" placeholder="도입부 첫 문장에 실제 금액이나 비율을 넣으세요."></textarea>
+                <label class="field-label" for="skillPromptInput">지침 (200자 이내 권장)</label>
+                <textarea id="skillPromptInput" class="textarea" rows="3" placeholder="예: 짧은 문장과 구어체(~해요, ~거든요)로 쓰고 AI 상투어를 빼세요."></textarea>
+              </div>
+              <div>
+                <span class="field-label">적용 단계</span>
+                <div id="addSkillTargetsGroup" class="skill-stage-row"></div>
               </div>
               <div style="display:flex;justify-content:flex-end">
                 <button type="button" id="addSkillBtn" class="btn btn-primary">스킬 추가</button>
@@ -1725,8 +1771,12 @@
           <input id="editSkillName" class="input" type="text" />
         </div>
         <div>
-          <label class="field-label" for="editSkillPrompt">상세 지침</label>
-          <textarea id="editSkillPrompt" class="textarea" rows="7"></textarea>
+          <label class="field-label" for="editSkillPrompt">상세 지침 (200자 이내 권장)</label>
+          <textarea id="editSkillPrompt" class="textarea" rows="5"></textarea>
+        </div>
+        <div>
+          <span class="field-label">적용 단계</span>
+          <div id="editSkillTargetsGroup" class="skill-stage-row"></div>
         </div>
       </div>
       <div class="modal-foot">
@@ -1774,15 +1824,40 @@
       cloudflare: ["@cf/meta/llama-3.3-70b-instruct-fp8-fast", "@cf/meta/llama-3.1-70b-instruct", "@cf/qwen/qwen1.5-14b-chat-awq"]
     };
 
-    const BUILTIN_SKILL_IDS = new Set(["sk1", "sk2", "sk3", "sk4", "sk5", "sk6", "sk7"]);
+    const BUILTIN_SKILL_IDS = new Set(["sk_tone", "sk_angle", "sk_engage"]);
+
+    const SKILL_STAGE_OPTIONS = [
+      { key: "all", label: "전체" },
+      { key: "briefing", label: "브리핑" },
+      { key: "carousel", label: "캐러셀" },
+      { key: "blog", label: "블로그" },
+      { key: "sns", label: "SNS" },
+      { key: "reels", label: "릴스" }
+    ];
+    const SKILL_STAGE_LABEL = Object.fromEntries(SKILL_STAGE_OPTIONS.map(o => [o.key, o.label]));
 
     const DEFAULT_SKILLS = [
-      { id: "sk1", name: "Human-Like Authentic Writing", prompt: "AI 상투어를 금지하고 한국인 에디터처럼 자연스러운 구어체와 호흡으로 작성합니다.", enabled: true },
-      { id: "sk3", name: "Instagram 7-Slide Storytelling", prompt: "1080×1350 카드뉴스 7장을 1장(훅) → 2~7장(핵심 수치·비교·단계) 구조로 구성합니다.", enabled: true },
-      { id: "sk4", name: "Threads Conversation Starter", prompt: "핵심 인사이트 2줄 + 댓글 참여를 유도하는 질문 1줄로 작성합니다.", enabled: true },
-      { id: "sk5", name: "Korean Blog SEO & GEO", prompt: "공감 도입 → 요약 → H2/H3 → 비교표 → FAQ 순으로 구성합니다.", enabled: true },
-      { id: "sk6", name: "Anti-Fluff & Fact-First", prompt: "크롤링된 원문의 실제 금액, 날짜, 비율 등 검증된 팩트만 남깁니다.", enabled: true },
-      { id: "sk7", name: "Comment Sentiment Growth Loop", prompt: "최근 발행 반응과 댓글 질문을 다음 콘텐츠에 반영합니다.", enabled: true }
+      {
+        id: "sk_tone",
+        name: "에디터 말투 (기본)",
+        targets: ["carousel", "blog", "sns", "reels"],
+        prompt: "'~에 대해 알아보겠습니다', '~가 중요합니다', '결론적으로' 같은 AI 상투어를 금지합니다. 짧은 호흡과 긴 호흡을 섞고 '~해요', '~거든요', '~더라고요' 같은 자연스러운 구어체로 사람이 직접 쓴 것처럼 작성하세요.",
+        enabled: true
+      },
+      {
+        id: "sk_angle",
+        name: "독자 관점: 내 지갑·생활 직결",
+        targets: ["briefing", "carousel", "sns"],
+        prompt: "단순 뉴스 요약 대신 '그래서 내 돈·시간·선택에 어떤 영향이 있는지'와 '오늘 바로 확인할 기준'으로 각도를 전환하세요. 추상적 조언보다 체감 수치와 현실 비교를 우선합니다.",
+        enabled: true
+      },
+      {
+        id: "sk_engage",
+        name: "선택형 질문·댓글 유도",
+        targets: ["carousel", "sns"],
+        prompt: "막연한 주관식 대신 댓글에 숫자 하나만 남겨도 참여할 수 있는 선택형·찬반형 질문을 1개 배치하세요. 저장해 두고 다시 볼 실용 기준을 강조하세요.",
+        enabled: true
+      }
     ];
 
     const DEFAULT_SCHEDULES = [
@@ -3236,9 +3311,55 @@
       showToast("workflow YAML이 복사되었습니다.");
     }
 
+    function normalizeSkillTargets(rawTargets) {
+      if (!Array.isArray(rawTargets) || !rawTargets.length) return ["all"];
+      const valid = new Set(SKILL_STAGE_OPTIONS.map(o => o.key));
+      const out = [];
+      for (const t of rawTargets) {
+        const k = String(t || "").trim().toLowerCase();
+        if (valid.has(k) && !out.includes(k)) out.push(k);
+      }
+      if (!out.length || out.includes("all")) return ["all"];
+      return out;
+    }
+
+    function renderStageTargetCheckboxes(containerId, selectedTargets) {
+      const box = document.getElementById(containerId);
+      if (!box) return;
+      const sel = new Set(normalizeSkillTargets(selectedTargets));
+      box.innerHTML = SKILL_STAGE_OPTIONS.map(opt => `
+        <label class="stage-check-chip">
+          <input type="checkbox" value="${opt.key}" ${sel.has(opt.key) ? "checked" : ""} onchange="handleStageTargetChange('${containerId}', '${opt.key}', this.checked)" />
+          <span>${opt.label}</span>
+        </label>`).join("");
+    }
+
+    function handleStageTargetChange(containerId, key, checked) {
+      const box = document.getElementById(containerId);
+      if (!box) return;
+      const inputs = Array.from(box.querySelectorAll('input[type="checkbox"]'));
+      const allInp = inputs.find(i => i.value === "all");
+      if (key === "all" && checked) {
+        inputs.forEach(i => { if (i.value !== "all") i.checked = false; });
+      } else if (key !== "all" && checked && allInp) {
+        allInp.checked = false;
+      }
+      if (!inputs.some(i => i.checked) && allInp) allInp.checked = true;
+    }
+
+    function readSelectedStageTargets(containerId) {
+      const box = document.getElementById(containerId);
+      if (!box) return ["all"];
+      const vals = Array.from(box.querySelectorAll('input[type="checkbox"]:checked')).map(i => i.value);
+      return normalizeSkillTargets(vals);
+    }
+
     function renderSkills() {
+      renderStageTargetCheckboxes("addSkillTargetsGroup", ["all"]);
       document.getElementById("skillsListGrid").innerHTML = state.skills.map(s => {
         const isCustom = !BUILTIN_SKILL_IDS.has(String(s.id || ""));
+        const targets = normalizeSkillTargets(s.targets);
+        const badges = targets.map(t => `<span class="skill-stage-badge ${t === "all" ? "is-all" : ""}">${escapeHtml(SKILL_STAGE_LABEL[t] || t)}</span>`).join("");
         return `
           <div class="skill-row">
             <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
@@ -3251,6 +3372,7 @@
                 <span class="switch-track"></span>
               </label>
             </div>
+            <div class="skill-stage-row">${badges}</div>
             <p class="meta" style="margin:0;white-space:pre-line">${escapeHtml(s.prompt)}</p>
             <div style="display:flex;justify-content:flex-end;gap:4px">
               <button type="button" class="btn btn-ghost" style="min-height:34px" onclick="openEditSkillModal('${escapeHtml(s.id)}')">수정</button>
@@ -3266,6 +3388,7 @@
       if (!s) return;
       document.getElementById("editSkillName").value = s.name;
       document.getElementById("editSkillPrompt").value = s.prompt;
+      renderStageTargetCheckboxes("editSkillTargetsGroup", s.targets);
       openModal("editSkillModal");
     }
 
@@ -3274,9 +3397,11 @@
       if (!s) return;
       const name = document.getElementById("editSkillName").value.trim();
       const prompt = document.getElementById("editSkillPrompt").value.trim();
+      const targets = readSelectedStageTargets("editSkillTargetsGroup");
       if (!name || !prompt) return showToast("스킬명과 지침을 모두 입력하세요.");
       s.name = name;
       s.prompt = prompt;
+      s.targets = targets;
       closeModal("editSkillModal");
       renderSkills();
       if (pushNow) await pushConfigToPrivate();
@@ -3423,8 +3548,9 @@
       document.getElementById("addSkillBtn").addEventListener("click", () => {
         const name = document.getElementById("skillNameInput").value.trim();
         const prompt = document.getElementById("skillPromptInput").value.trim();
+        const targets = readSelectedStageTargets("addSkillTargetsGroup");
         if (!name || !prompt) return showToast("스킬명과 지침을 모두 입력하세요.");
-        state.skills.push({ id: "sk_" + Date.now(), name, prompt, enabled: true });
+        state.skills.push({ id: "sk_" + Date.now(), name, prompt, targets, enabled: true });
         document.getElementById("skillNameInput").value = "";
         document.getElementById("skillPromptInput").value = "";
         renderSkills();
@@ -3446,9 +3572,10 @@
             return showToast("위험한 실행 구문이 감지되어 차단되었습니다.");
           }
           const heading = (md.match(/^#\s+(.+)$/m) || [])[1] || "외부 GitHub 스킬";
-          const body = md.replace(/```[\s\S]*?```/g, "").replace(/\s+/g, " ").trim().slice(0, 800);
+          const body = md.replace(/```[\s\S]*?```/g, "").replace(/\s+/g, " ").trim().slice(0, 400);
+          const targets = readSelectedStageTargets("addSkillTargetsGroup");
           if (confirm(`스킬 추가: ${heading}\n\n${body.slice(0, 160)}...`)) {
-            state.skills.push({ id: "sk_" + Date.now(), name: heading.slice(0, 50), prompt: body, enabled: true });
+            state.skills.push({ id: "sk_" + Date.now(), name: heading.slice(0, 50), prompt: body, targets, enabled: true });
             document.getElementById("skillUrlInput").value = "";
             renderSkills();
             markDirty(true);
