@@ -801,6 +801,207 @@
       border-top: 1px solid var(--border);
     }
 
+    /* Publish queue panel */
+    .pub-queue-panel {
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--warn) 34%, var(--border));
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+    .pub-q-head {
+      padding: 12px 14px;
+      background: color-mix(in srgb, var(--warn) 6%, var(--surface));
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .pub-q-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+    .pub-q-heading {
+      margin: 0;
+      font-size: var(--fs-b);
+      font-weight: 700;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .pub-q-count-pill {
+      display: inline-flex;
+      align-items: center;
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 999px;
+      font-size: var(--fs-s);
+      font-weight: 700;
+      color: var(--warn);
+      background: color-mix(in srgb, var(--warn) 12%, var(--surface));
+      border: 1px solid color-mix(in srgb, var(--warn) 28%, transparent);
+    }
+    .pub-q-sync-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 999px;
+      font-size: var(--fs-s);
+      font-weight: 600;
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+      border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+    }
+    .pub-q-list {
+      display: flex;
+      flex-direction: column;
+    }
+    .pub-q-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      transition: background-color 140ms var(--ease);
+    }
+    .pub-q-row:first-child { border-top: 0; }
+    .pub-q-row:hover { background: var(--surface-hover); }
+    .pub-q-row.is-next {
+      box-shadow: inset 3px 0 0 var(--warn);
+      background: color-mix(in srgb, var(--warn) 3.5%, var(--surface));
+    }
+    .pub-q-row.is-next:hover {
+      background: color-mix(in srgb, var(--warn) 6%, var(--surface));
+    }
+    .pub-q-main {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1;
+    }
+    .pub-q-rank {
+      flex-shrink: 0;
+      min-width: 34px;
+      height: 28px;
+      padding: 0 6px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: var(--fs-s);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--text-muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .pub-q-row.is-next .pub-q-rank {
+      color: #fff;
+      background: var(--warn);
+      border-color: var(--warn);
+    }
+    [data-theme="dark"] .pub-q-row.is-next .pub-q-rank {
+      color: #111827;
+    }
+    .pub-q-thumb {
+      flex-shrink: 0;
+      width: 34px;
+      height: 42px;
+      border-radius: 6px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+    }
+    .pub-q-info {
+      min-width: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .pub-q-title {
+      font-size: var(--fs-b);
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .pub-q-eta {
+      font-size: var(--fs-s);
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .pub-q-eta strong {
+      color: var(--warn);
+      font-weight: 700;
+    }
+    .pub-q-quiet-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: var(--fs-s);
+      color: var(--text-muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .pub-q-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+    .pub-q-order-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .pub-q-btn {
+      min-height: 34px;
+      padding: 0 9px;
+      font-size: var(--fs-s);
+    }
+    .pub-q-btn-icon {
+      width: 34px;
+      padding: 0;
+    }
+    .pub-q-card-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1 0 100%;
+      color: var(--warn);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      min-width: 0;
+      padding-bottom: 2px;
+    }
+    .pub-q-card-spacer {
+      margin-left: auto;
+    }
+    .pub-q-note {
+      padding: 8px 14px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-2);
+      font-size: var(--fs-s);
+      color: var(--text-subtle);
+    }
+
     /* Tableau Public KPI strip */
     .kpi-grid {
       display: grid;
@@ -1341,6 +1542,12 @@
         text-overflow: ellipsis;
       }
       .topic-row-actions { flex-wrap: nowrap; }
+      .pub-q-row {
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+      }
+      .pub-q-actions { flex-wrap: nowrap; }
     }
 
     @media (min-width: 1024px) {
@@ -1496,9 +1703,12 @@
           <button type="button" class="seg-btn" data-libfilter="carousel" onclick="setLibraryFilter('carousel')">캐러셀</button>
           <button type="button" class="seg-btn" data-libfilter="reels" onclick="setLibraryFilter('reels')">릴스</button>
           <button type="button" class="seg-btn" data-libfilter="unpublished" onclick="setLibraryFilter('unpublished')">미발행</button>
+          <button type="button" class="seg-btn" data-libfilter="queued" onclick="setLibraryFilter('queued')">예약됨 (<span id="libQueuedChipCount" class="tabular">0</span>)</button>
         </div>
         <span class="meta tabular" id="libraryCountMeta">0개</span>
       </div>
+
+      <div id="publishQueuePanel" class="pub-queue-panel hidden" aria-label="예약 발행 대기열"></div>
 
       <div id="libraryContainer"></div>
     </section>
@@ -1893,11 +2103,18 @@
       skills: DEFAULT_SKILLS,
       schedules: DEFAULT_SCHEDULES,
       dailyWorkflowYaml: "",
-      pipeline: { stage: "대기", briefing_id: "", candidates: [], candidate_statuses: {}, reels_statuses: {}, current_job: null },
+      approvalWorkflowYaml: "",
+      approvalCronSlotsKst: [],
+      pipeline: { stage: "대기", briefing_id: "", candidates: [], candidate_statuses: {}, reels_statuses: {}, current_job: null, publish_queue: [] },
+      publishedHistory: [],
       manifestItems: [],
       revisionNotes: [],
       pendingOrders: [],
       pendingPickIndices: new Set(),
+      pendingQueueOrder: null,
+      hasPendingReorder: false,
+      pendingCancelIds: new Set(),
+      pendingQueueAddItems: [],
       localApprovedIndices: new Set(),
       localRemakeKeys: new Set(),
       localReelsKeys: new Set(),
@@ -1920,6 +2137,7 @@
     let activeBlogData = null;
     let pollTimer = null;
     let syncTimer = null;
+    let queueEtaTimer = null;
     let lightboxSlides = [];
     let lightboxIdx = 0;
     let lightboxTitle = "";
@@ -2298,19 +2516,407 @@
       return true;
     }
 
+    const DEFAULT_APPROVAL_CRONS_UTC = [
+      "7 0,4,8,12,16,20 * * *",
+      "27 1,5,9,13,17,21 * * *",
+      "47 2,6,10,14,18,22 * * *"
+    ];
+
+    function expandCronField(expr, minVal, maxVal) {
+      const out = new Set();
+      String(expr || "").trim().split(",").forEach(part => {
+        const seg = part.trim();
+        if (!seg) return;
+        const [rangePart, stepPart] = seg.split("/");
+        const step = stepPart ? Math.max(1, parseInt(stepPart, 10) || 1) : 1;
+        let lo = minVal, hi = maxVal;
+        if (rangePart === "*") {
+          lo = minVal; hi = maxVal;
+        } else if (rangePart.includes("-")) {
+          const [a, b] = rangePart.split("-");
+          lo = Math.max(minVal, parseInt(a, 10));
+          hi = Math.min(maxVal, parseInt(b, 10));
+        } else {
+          const v = parseInt(rangePart, 10);
+          if (Number.isFinite(v) && v >= minVal && v <= maxVal) {
+            lo = v; hi = v;
+          } else {
+            return;
+          }
+        }
+        if (!Number.isFinite(lo) || !Number.isFinite(hi)) return;
+        for (let v = lo; v <= hi; v += step) out.add(v);
+      });
+      return Array.from(out).sort((a, b) => a - b);
+    }
+
+    function parseApprovalCronSlotsKst(yamlText) {
+      const cronLines = [];
+      if (yamlText) {
+        const schedMatch = yamlText.match(/(?:^|\n)\s*schedule:\s*\r?\n((?:\s*-\s*cron:.*(?:\r?\n|$))+)/);
+        if (schedMatch) {
+          const re = /-\s*cron:\s*["']?([^"'#\r\n]+)["']?/g;
+          let m;
+          while ((m = re.exec(schedMatch[1])) !== null) {
+            cronLines.push(m[1].trim());
+          }
+        }
+      }
+      const source = cronLines.length ? cronLines : DEFAULT_APPROVAL_CRONS_UTC;
+      const slots = new Set();
+      source.forEach(expr => {
+        const parts = expr.trim().split(/\s+/);
+        if (parts.length < 2) return;
+        const mins = expandCronField(parts[0], 0, 59);
+        const hours = expandCronField(parts[1], 0, 23);
+        hours.forEach(h => {
+          mins.forEach(mn => {
+            slots.add((h * 60 + mn + 540) % 1440);
+          });
+        });
+      });
+      return Array.from(slots).sort((a, b) => a - b);
+    }
+
+    function parseKstTimestampMs(tsStr) {
+      const s = String(tsStr || "").trim();
+      if (!s) return NaN;
+      const norm = s.replace(" ", "T");
+      const withTz = /[+-]\d{2}:?\d{2}|Z$/i.test(norm) ? norm : `${norm}+09:00`;
+      return Date.parse(withTz);
+    }
+
+    function getKstPartsFromMs(ms) {
+      const k = new Date(ms + 9 * 3600000);
+      return {
+        year: k.getUTCFullYear(),
+        month: k.getUTCMonth(),
+        day: k.getUTCDate(),
+        hour: k.getUTCHours(),
+        minute: k.getUTCMinutes(),
+        mod: k.getUTCHours() * 60 + k.getUTCMinutes()
+      };
+    }
+
+    function buildKstMs(year, month, day, minuteOfDay) {
+      return Date.UTC(year, month, day, 0, minuteOfDay, 0) - 9 * 3600000;
+    }
+
+    function getEffectivePublishQueue() {
+      const publishedSet = new Set(
+        (state.pipeline?.published_job_ids || []).map(String)
+      );
+      state.manifestItems.forEach(it => {
+        if (isLibraryItemPublished(it)) publishedSet.add(String(it.job_id));
+      });
+
+      const base = Array.isArray(state.pipeline?.publish_queue)
+        ? state.pipeline.publish_queue.filter(q => q && q.job_id).map(q => ({
+            job_id: String(q.job_id),
+            title: String(q.title || ""),
+            queued_at_kst: String(q.queued_at_kst || "")
+          }))
+        : [];
+      const byId = new Map(base.map(it => [it.job_id, it]));
+
+      // Add pending queue commands or local optimistic queue items not yet synced in pipeline_state.json
+      const extras = [...(state.pendingQueueAddItems || [])];
+      state.localQueuedIds.forEach(id => extras.push({ job_id: String(id), title: "", queued_at_kst: "" }));
+      extras.forEach(ex => {
+        const jid = String(ex.job_id || "");
+        if (!jid || byId.has(jid) || publishedSet.has(jid) || state.pendingCancelIds.has(jid)) return;
+        const manifestHit = state.manifestItems.find(m => String(m.job_id) === jid);
+        byId.set(jid, {
+          job_id: jid,
+          title: ex.title || manifestHit?.title || jid,
+          queued_at_kst: ex.queued_at_kst || ""
+        });
+      });
+
+      // Remove published / pending-cancelled items
+      for (const jid of Array.from(byId.keys())) {
+        if (publishedSet.has(jid) || state.pendingCancelIds.has(jid)) {
+          byId.delete(jid);
+        }
+      }
+
+      const ordered = [];
+      const seen = new Set();
+      if (Array.isArray(state.pendingQueueOrder) && state.pendingQueueOrder.length) {
+        state.pendingQueueOrder.forEach(rawId => {
+          const jid = String(rawId);
+          if (byId.has(jid) && !seen.has(jid)) {
+            ordered.push(byId.get(jid));
+            seen.add(jid);
+          }
+        });
+      }
+      base.forEach(it => {
+        if (byId.has(it.job_id) && !seen.has(it.job_id)) {
+          ordered.push(byId.get(it.job_id));
+          seen.add(it.job_id);
+        }
+      });
+      for (const [jid, it] of byId.entries()) {
+        if (!seen.has(jid)) {
+          ordered.push(it);
+          seen.add(jid);
+        }
+      }
+      return ordered;
+    }
+
+    function getLatestPublishedMs() {
+      let latest = NaN;
+      if (Array.isArray(state.publishedHistory)) {
+        state.publishedHistory.forEach(it => {
+          const ms = parseKstTimestampMs(it?.published_at_kst);
+          if (Number.isFinite(ms) && (!Number.isFinite(latest) || ms > latest)) latest = ms;
+        });
+      }
+      return latest;
+    }
+
+    function getPublishGapMin() {
+      const n = Number(state.rawConfig?.min_publish_gap_min);
+      return Number.isFinite(n) && n > 0 ? Math.round(n) : 75;
+    }
+
+    function formatRemainShort(diffMs) {
+      if (!Number.isFinite(diffMs)) return "계산 중";
+      const totalMin = Math.ceil(diffMs / 60000);
+      if (totalMin <= 1) return "곧 발행";
+      const days = Math.floor(totalMin / 1440);
+      const hrs = Math.floor((totalMin % 1440) / 60);
+      const mins = totalMin % 60;
+      if (days > 0) return hrs > 0 ? `약 ${days}일 ${hrs}시간 후` : `약 ${days}일 후`;
+      if (hrs > 0) return mins > 0 ? `약 ${hrs}시간 ${mins}분 후` : `약 ${hrs}시간 후`;
+      return `약 ${mins}분 후`;
+    }
+
+    function formatKstSlotClock(targetMs, nowMs) {
+      const t = getKstPartsFromMs(targetMs);
+      const n = getKstPartsFromMs(nowMs);
+      const hhmm = `${String(t.hour).padStart(2, "0")}:${String(t.minute).padStart(2, "0")}`;
+      const tDay = Date.UTC(t.year, t.month, t.day);
+      const nDay = Date.UTC(n.year, n.month, n.day);
+      const dayDiff = Math.round((tDay - nDay) / 86400000);
+      if (dayDiff === 0) return `${hhmm}경`;
+      if (dayDiff === 1) return `내일 ${hhmm}경`;
+      return `${t.month + 1}/${t.day} ${hhmm}경`;
+    }
+
+    function computePublishQueuePlan(nowMs = Date.now()) {
+      const queue = getEffectivePublishQueue();
+      const slots = (state.approvalCronSlotsKst && state.approvalCronSlotsKst.length)
+        ? state.approvalCronSlotsKst
+        : parseApprovalCronSlotsKst("");
+      const minGapMin = getPublishGapMin();
+      const minGapMs = minGapMin * 60000;
+      const quietEnabled = state.rawConfig?.quiet_hours_enabled !== false;
+      const latestPubMs = getLatestPublishedMs();
+
+      let lastPubMs = latestPubMs;
+      let cursorMs = nowMs;
+      const byId = new Map();
+
+      const items = queue.map((it, idx) => {
+        const startK = getKstPartsFromMs(cursorMs);
+        let etaMs = NaN;
+        let skippedQuiet = false;
+        let skippedCooldown = false;
+
+        for (let dayOffset = 0; dayOffset <= 7 && !Number.isFinite(etaMs); dayOffset++) {
+          for (const slotMod of slots) {
+            const candidateMs = buildKstMs(startK.year, startK.month, startK.day + dayOffset, slotMod);
+            if (candidateMs <= cursorMs) continue;
+            const cParts = getKstPartsFromMs(candidateMs);
+            if (quietEnabled && cParts.mod < 390) {
+              skippedQuiet = true;
+              continue;
+            }
+            if (Number.isFinite(lastPubMs) && (candidateMs - lastPubMs) >= 0 && (candidateMs - lastPubMs) < minGapMs) {
+              skippedCooldown = true;
+              continue;
+            }
+            etaMs = candidateMs;
+            break;
+          }
+        }
+
+        if (Number.isFinite(etaMs)) {
+          lastPubMs = etaMs;
+          cursorMs = etaMs + 60000;
+        }
+
+        const diffMs = Number.isFinite(etaMs) ? Math.max(0, etaMs - nowMs) : NaN;
+        const plan = {
+          ...it,
+          rank: idx + 1,
+          etaMs,
+          diffMs,
+          remainText: formatRemainShort(diffMs),
+          clockText: Number.isFinite(etaMs) ? formatKstSlotClock(etaMs, nowMs) : "",
+          skippedQuiet,
+          skippedCooldown
+        };
+        byId.set(it.job_id, plan);
+        return plan;
+      });
+
+      const intervalMin = slots.length > 1
+        ? Math.max(10, Math.round(1440 / slots.length))
+        : 80;
+
+      return { items, byId, latestPubMs, minGapMin, intervalMin, quietEnabled };
+    }
+
+    function updatePublishQueueEtaLabels() {
+      const plan = computePublishQueuePlan(Date.now());
+      document.querySelectorAll("[data-eta-job]").forEach(el => {
+        const entry = plan.byId.get(el.getAttribute("data-eta-job"));
+        if (!entry) return;
+        const clockPart = entry.clockText ? ` · ${entry.clockText}` : "";
+        el.textContent = `${entry.remainText}${clockPart}`;
+      });
+      document.querySelectorAll("[data-card-eta]").forEach(el => {
+        const entry = plan.byId.get(el.getAttribute("data-card-eta"));
+        if (!entry) return;
+        const clockPart = entry.clockText ? ` · ${entry.clockText}` : "";
+        el.textContent = `${entry.remainText}${clockPart}`;
+      });
+    }
+
+    function renderPublishQueuePanel() {
+      const panel = document.getElementById("publishQueuePanel");
+      const chipCount = document.getElementById("libQueuedChipCount");
+      const plan = computePublishQueuePlan(Date.now());
+      if (chipCount) chipCount.textContent = String(plan.items.length);
+      if (!panel) return;
+      if (!plan.items.length) {
+        panel.classList.add("hidden");
+        panel.innerHTML = "";
+        return;
+      }
+
+      const lastPubLabel = Number.isFinite(plan.latestPubMs)
+        ? (() => {
+            const p = getKstPartsFromMs(plan.latestPubMs);
+            return `최근 발행 ${String(p.hour).padStart(2, "0")}:${String(p.minute).padStart(2, "0")}`;
+          })()
+        : "최근 발행 이력 없음";
+
+      panel.classList.remove("hidden");
+      panel.innerHTML = `
+        <div class="pub-q-head">
+          <div class="pub-q-title-wrap">
+            <h2 class="pub-q-heading">
+              <span class="dot dot-warn"></span>
+              예약 대기열
+            </h2>
+            <span class="pub-q-count-pill tabular">${plan.items.length}건 대기</span>
+            ${state.hasPendingReorder ? `<span class="pub-q-sync-pill">순서 반영 대기</span>` : ""}
+          </div>
+          <span class="meta tabular">${plan.intervalMin}분 주기 · 쿨다운 ${plan.minGapMin}분 · ${lastPubLabel}</span>
+        </div>
+        <div class="pub-q-list">
+          ${plan.items.map((it, idx) => {
+            const mItem = state.manifestItems.find(m => String(m.job_id) === it.job_id);
+            const title = it.title || mItem?.title || it.job_id;
+            const rawThumb = safeUrl(mItem?.cover_url || (mItem?.slide_paths || [])[0] || "");
+            const thumb = rawThumb ? preferLocalMediaUrl(rawThumb) : "";
+            const isFirst = idx === 0;
+            const isLast = idx === plan.items.length - 1;
+            const quietNote = it.skippedQuiet
+              ? `<span class="pub-q-quiet-tag">새벽 보류 제외</span>`
+              : (it.skippedCooldown ? `<span class="pub-q-quiet-tag">쿨다운 대기</span>` : "");
+            return `
+              <div class="pub-q-row${isFirst ? " is-next" : ""}">
+                <div class="pub-q-main">
+                  <span class="pub-q-rank">#${it.rank}</span>
+                  ${thumb ? `<img class="pub-q-thumb" src="${thumb}" onerror="handleMediaError(this, '${escapeHtml(rawThumb)}')" alt="" />` : ""}
+                  <div class="pub-q-info">
+                    <div class="pub-q-title" title="${escapeHtml(title)}">${escapeHtml(title)}</div>
+                    <div class="pub-q-eta">
+                      <strong data-eta-job="${escapeHtml(it.job_id)}">${escapeHtml(it.remainText)}${it.clockText ? ` · ${escapeHtml(it.clockText)}` : ""}</strong>
+                      ${quietNote}
+                    </div>
+                  </div>
+                </div>
+                <div class="pub-q-actions">
+                  <div class="pub-q-order-group" role="group" aria-label="예약 순서 변경">
+                    <button type="button" class="btn pub-q-btn pub-q-btn-icon" ${isFirst ? "disabled" : ""} onclick="reorderPublishQueue('${escapeHtml(it.job_id)}', 'top')" title="맨 앞으로" aria-label="맨 앞으로">
+                      <i data-lucide="chevrons-up" style="width:15px;height:15px"></i>
+                    </button>
+                    <button type="button" class="btn pub-q-btn pub-q-btn-icon" ${isFirst ? "disabled" : ""} onclick="reorderPublishQueue('${escapeHtml(it.job_id)}', 'up')" title="위로 이동" aria-label="위로 이동">
+                      <i data-lucide="chevron-up" style="width:15px;height:15px"></i>
+                    </button>
+                    <button type="button" class="btn pub-q-btn pub-q-btn-icon" ${isLast ? "disabled" : ""} onclick="reorderPublishQueue('${escapeHtml(it.job_id)}', 'down')" title="아래로 이동" aria-label="아래로 이동">
+                      <i data-lucide="chevron-down" style="width:15px;height:15px"></i>
+                    </button>
+                  </div>
+                  <button type="button" class="btn pub-q-btn" onclick="publishFromLibrary('${escapeHtml(it.job_id)}', true)" title="쿨다운 무시하고 즉시 발행">즉시</button>
+                  <button type="button" class="btn btn-danger-ghost pub-q-btn" onclick="cancelQueuedPublish('${escapeHtml(it.job_id)}')" title="발행 예약 취소">취소</button>
+                </div>
+              </div>`;
+          }).join("")}
+        </div>
+        <div class="pub-q-note">GitHub Actions 실행 지연에 따라 실제 발행 시각은 예상치보다 수 분~10분 정도 늦어질 수 있습니다. (수동 실행 시 즉시 처리)</div>
+      `;
+    }
+
+    async function reorderPublishQueue(jobId, direction) {
+      const current = getEffectivePublishQueue();
+      const idx = current.findIndex(it => it.job_id === jobId);
+      if (idx === -1) return;
+      const next = current.slice();
+      const [moved] = next.splice(idx, 1);
+      if (direction === "top") {
+        if (idx === 0) return;
+        next.unshift(moved);
+      } else if (direction === "up") {
+        if (idx === 0) return;
+        next.splice(idx - 1, 0, moved);
+      } else if (direction === "down") {
+        if (idx >= current.length - 1) return;
+        next.splice(idx + 1, 0, moved);
+      } else {
+        return;
+      }
+
+      const prevOrder = state.pendingQueueOrder ? state.pendingQueueOrder.slice() : null;
+      const prevFlag = state.hasPendingReorder;
+      const nextIds = next.map(it => it.job_id);
+      state.pendingQueueOrder = nextIds;
+      state.hasPendingReorder = true;
+      renderLibrary();
+
+      const ok = await sendDashboardCommand("pub_reorder", { job_ids: nextIds });
+      if (!ok) {
+        state.pendingQueueOrder = prevOrder;
+        state.hasPendingReorder = prevFlag;
+        renderLibrary();
+      }
+    }
+
     async function fetchPendingCommandsDetails() {
-      if (!state.ghToken) return { orders: [], pickIndices: new Set() };
+      const empty = { orders: [], pickIndices: new Set(), queueOrder: null, cancelIds: new Set(), queueAddItems: [] };
+      if (!state.ghToken) return empty;
       try {
         const res = await fetch(`https://api.github.com/repos/${state.privateRepo}/contents/state/commands?t=${Date.now()}`, {
           headers: { "Authorization": `Bearer ${state.ghToken}`, "Accept": "application/vnd.github+json" },
           cache: "no-store"
         });
-        if (!res.ok) return { orders: [], pickIndices: new Set() };
+        if (!res.ok) return empty;
         const files = await res.json();
-        if (!Array.isArray(files)) return { orders: [], pickIndices: new Set() };
+        if (!Array.isArray(files)) return empty;
+        const sortedFiles = files.slice().sort((a, b) => String(a.name || "").localeCompare(String(b.name || "")));
         const orders = [];
         const pickIndices = new Set();
-        for (const f of files.slice(-15)) {
+        let queueOrder = null;
+        const cancelIds = new Set();
+        const queueAddMap = new Map();
+        for (const f of sortedFiles.slice(-20)) {
           const obj = await fetchRepoJson(state.privateRepo, f.path);
           if (!obj) continue;
           if (obj.action === "revision_note") orders.push(obj);
@@ -2318,10 +2924,41 @@
             if (Array.isArray(obj.indices)) obj.indices.forEach(i => pickIndices.add(String(i)));
             else if (obj.index !== undefined) pickIndices.add(String(obj.index));
           }
+          if (obj.action === "pub_reorder" && Array.isArray(obj.job_ids)) {
+            queueOrder = obj.job_ids.map(x => String(x).trim()).filter(Boolean);
+          }
+          if (obj.action === "pub_cancel") {
+            const cids = Array.isArray(obj.job_ids) ? obj.job_ids : (obj.job_id ? [obj.job_id] : []);
+            cids.forEach(id => {
+              const s = String(id).trim();
+              if (!s) return;
+              cancelIds.add(s);
+              queueAddMap.delete(s);
+            });
+          }
+          if (obj.action === "pub_go") {
+            const gids = Array.isArray(obj.job_ids) ? obj.job_ids : (obj.job_id ? [obj.job_id] : []);
+            const isNow = Boolean(obj.force) || String(obj.mode || "").toLowerCase() === "now";
+            if (isNow) {
+              gids.forEach(id => {
+                const s = String(id).trim();
+                if (!s) return;
+                cancelIds.add(s);
+                queueAddMap.delete(s);
+              });
+            } else if (String(obj.mode || "").toLowerCase() === "queue") {
+              gids.forEach(id => {
+                const s = String(id).trim();
+                if (!s) return;
+                cancelIds.delete(s);
+                queueAddMap.set(s, { job_id: s, title: "", queued_at_kst: String(obj.requested_at_kst || "") });
+              });
+            }
+          }
         }
-        return { orders, pickIndices };
+        return { orders, pickIndices, queueOrder, cancelIds, queueAddItems: Array.from(queueAddMap.values()) };
       } catch (_) {
-        return { orders: [], pickIndices: new Set() };
+        return empty;
       }
     }
 
@@ -2434,7 +3071,7 @@
         return;
       }
       try {
-        const [cfg, st, reg, pipe, gr, errs, revs, pendObj, wfText] = await Promise.all([
+        const [cfg, st, reg, pipe, gr, errs, revs, pendObj, wfText, pubHist, approvalWfText] = await Promise.all([
           fetchRepoJson(state.privateRepo, "config.json"),
           fetchRepoJson(state.privateRepo, "status.json"),
           fetchRepoJson(state.privateRepo, "state/model_registry.json"),
@@ -2443,7 +3080,9 @@
           fetchRepoJson(state.privateRepo, "state/error_logs.json"),
           fetchRepoJson(state.privateRepo, "state/revision_notes.json"),
           fetchPendingCommandsDetails(),
-          fetchRepoText(state.privateRepo, ".github/workflows/daily_briefing.yml")
+          fetchRepoText(state.privateRepo, ".github/workflows/daily_briefing.yml"),
+          fetchRepoJson(state.privateRepo, "state/published_history.json"),
+          fetchRepoText(state.privateRepo, ".github/workflows/check_approval.yml")
         ]);
 
         if (cfg) {
@@ -2470,8 +3109,17 @@
         if (gr) state.growthReport = gr;
         if (errs) state.errorLogs = errs;
         if (Array.isArray(revs)) state.revisionNotes = revs;
+        if (Array.isArray(pubHist)) state.publishedHistory = pubHist;
+        if (approvalWfText) {
+          state.approvalWorkflowYaml = approvalWfText;
+          state.approvalCronSlotsKst = parseApprovalCronSlotsKst(approvalWfText);
+        }
         state.pendingOrders = pendObj.orders;
         state.pendingPickIndices = pendObj.pickIndices;
+        state.pendingQueueOrder = pendObj.queueOrder;
+        state.hasPendingReorder = Array.isArray(pendObj.queueOrder) && pendObj.queueOrder.length > 0;
+        state.pendingCancelIds = pendObj.cancelIds || new Set();
+        state.pendingQueueAddItems = pendObj.queueAddItems || [];
 
         if (state.liveStatus.state !== "running") {
           const bid = state.pipeline.briefing_id || "";
@@ -2565,8 +3213,10 @@
         showToast(dispatched
           ? "즉시 실행을 요청했습니다. 진행 상태가 곧 표시됩니다."
           : "명령이 접수되었습니다. 다음 정기 점검(최대 80분 주기) 또는 수동 실행 시 처리됩니다.");
+        return true;
       } catch (e) {
         showToast(`전송 실패: ${e.message}`);
+        return false;
       }
     }
 
@@ -2848,44 +3498,63 @@
     }
 
     function renderLibrary() {
+      const checkedBefore = new Set(
+        Array.from(document.querySelectorAll(".lib-checkbox:checked")).map(el => el.value)
+      );
+      renderPublishQueuePanel();
+      const plan = computePublishQueuePlan(Date.now());
+      const queuedMap = plan.byId;
+
       const all = state.manifestItems.slice().reverse();
-      const filtered = all.filter(it => {
+      let filtered = all.filter(it => {
         const isReels = it.media_type === "reels" || Boolean(it.video_url);
         const isPub = isLibraryItemPublished(it);
         if (state.libFilter === "carousel") return !isReels;
         if (state.libFilter === "reels") return isReels;
         if (state.libFilter === "unpublished") return !isPub;
+        if (state.libFilter === "queued") return !isPub && queuedMap.has(String(it.job_id));
         return true;
       });
+      if (state.libFilter === "queued") {
+        filtered = filtered.slice().sort((a, b) => {
+          const ra = queuedMap.get(String(a.job_id))?.rank ?? 9999;
+          const rb = queuedMap.get(String(b.job_id))?.rank ?? 9999;
+          return ra - rb;
+        });
+      }
       document.getElementById("libraryCountMeta").textContent = `${filtered.length}개`;
       const container = document.getElementById("libraryContainer");
       if (!filtered.length) {
         container.innerHTML = `<div class="empty-state">조건에 맞는 콘텐츠가 없습니다.</div>`;
         updateLibSelectionCount();
+        if (window.lucide) lucide.createIcons();
         return;
       }
 
-      const queuedIdSet = new Set(
+      const rawQueueSet = new Set(
         (state.pipeline?.publish_queue || []).map(q => String(q?.job_id || "")).filter(Boolean)
       );
       container.innerHTML = `<div class="library-grid">${filtered.map(item => {
         const isReels = item.media_type === "reels" || Boolean(item.video_url);
         const isPub = isLibraryItemPublished(item);
-        const isQueued = !isPub && (queuedIdSet.has(item.job_id) || state.localQueuedIds.has(item.job_id));
+        const qEntry = !isPub ? queuedMap.get(String(item.job_id)) : null;
+        const isQueued = Boolean(qEntry);
         if (isPub) {
           state.localPublishingIds.delete(item.job_id);
           state.localQueuedIds.delete(item.job_id);
-        } else if (queuedIdSet.has(item.job_id)) {
+        } else if (rawQueueSet.has(item.job_id)) {
           state.localPublishingIds.delete(item.job_id);
         }
         const isPublishingNow = !isPub && !isQueued && state.localPublishingIds.has(item.job_id);
+        const isChecked = checkedBefore.has(item.job_id) ? "checked" : "";
 
         const pubBtn = isPub
           ? `<span class="meta" style="display:inline-flex;align-items:center;gap:5px;color:var(--ok);font-weight:700;margin-right:auto"><span class="dot dot-ok"></span>발행됨</span>`
           : (isQueued
-            ? `<span class="meta" style="display:inline-flex;align-items:center;gap:5px;color:var(--warn);font-weight:700;margin-right:auto"><span class="dot dot-warn"></span>예약됨</span>
-               <button type="button" class="btn btn-danger-ghost" style="min-height:36px;padding:0 9px" title="발행 예약 취소" onclick="cancelQueuedPublish('${escapeHtml(item.job_id)}')">취소</button>
-               <button type="button" class="btn" style="min-height:36px;padding:0 10px" title="쿨다운 무시하고 즉시 발행" onclick="publishFromLibrary('${escapeHtml(item.job_id)}', true)">즉시</button>`
+            ? `<span class="meta pub-q-card-badge"><span class="dot dot-warn"></span>예약 #${qEntry.rank} · <span data-card-eta="${escapeHtml(item.job_id)}">${escapeHtml(qEntry.remainText)}${qEntry.clockText ? ` · ${escapeHtml(qEntry.clockText)}` : ""}</span></span>
+               <button type="button" class="btn btn-danger-ghost" style="min-height:36px;padding:0 10px" title="발행 예약 취소" onclick="cancelQueuedPublish('${escapeHtml(item.job_id)}')">취소</button>
+               <button type="button" class="btn" style="min-height:36px;padding:0 12px" title="쿨다운 무시하고 즉시 발행" onclick="publishFromLibrary('${escapeHtml(item.job_id)}', true)">즉시</button>
+               <span class="pub-q-card-spacer"></span>`
             : (isPublishingNow
               ? `<button type="button" class="btn" style="flex:1" disabled>발행 중...</button>`
               : `<button type="button" class="btn btn-primary" style="flex:1" onclick="publishFromLibrary('${escapeHtml(item.job_id)}', false)">발행</button>
@@ -2900,7 +3569,7 @@
             <article class="media-card">
               <div class="media-stage ratio-reel">
                 <label class="media-check-wrap" onclick="event.stopPropagation()">
-                  <input type="checkbox" class="topic-check lib-checkbox" value="${escapeHtml(item.job_id)}" onchange="updateLibSelectionCount()" aria-label="항목 선택" />
+                  <input type="checkbox" class="topic-check lib-checkbox" value="${escapeHtml(item.job_id)}" ${isChecked} onchange="updateLibSelectionCount()" aria-label="항목 선택" />
                 </label>
                 ${vUrl ? `<video controls playsinline preload="metadata" poster="${poster}"><source src="${vUrl}" type="video/mp4" /></video>` : (poster ? `<img src="${poster}" onerror="handleMediaError(this, '${escapeHtml(rawPoster)}')" alt="릴스 커버" />` : "")}
                 <span class="media-slide-count">${durLabel} · 24fps</span>
@@ -2931,7 +3600,7 @@
           <article class="media-card">
             <div class="media-stage ratio-carousel" onclick="openLibraryViewer('${escapeHtml(item.job_id)}', 0)">
               <label class="media-check-wrap" onclick="event.stopPropagation()">
-                <input type="checkbox" class="topic-check lib-checkbox" value="${escapeHtml(item.job_id)}" onchange="updateLibSelectionCount()" aria-label="항목 선택" />
+                <input type="checkbox" class="topic-check lib-checkbox" value="${escapeHtml(item.job_id)}" ${isChecked} onchange="updateLibSelectionCount()" aria-label="항목 선택" />
               </label>
               ${cover ? `<img src="${cover}" onerror="handleMediaError(this, '${escapeHtml(rawCover)}')" alt="${escapeHtml(item.title)}" />` : ""}
               <span class="media-slide-count">${slides.length}장</span>
@@ -2965,6 +3634,16 @@
         : `'${label}' 콘텐츠를 인스타그램과 스레드에 발행할까요?\n(쿨다운 중이면 자동으로 예약 대기열에 들어갑니다)`;
       if (!confirm(msg)) return;
       state.localQueuedIds.delete(jobId);
+      state.pendingQueueAddItems = state.pendingQueueAddItems.filter(it => String(it.job_id) !== jobId);
+      if (force) {
+        state.pendingCancelIds.add(jobId);
+        if (Array.isArray(state.pendingQueueOrder)) {
+          state.pendingQueueOrder = state.pendingQueueOrder.filter(id => id !== jobId);
+        }
+        if (Array.isArray(state.pipeline?.publish_queue)) {
+          state.pipeline.publish_queue = state.pipeline.publish_queue.filter(q => String(q?.job_id || "") !== jobId);
+        }
+      }
       state.localPublishingIds.add(jobId);
       renderLibrary();
       await sendDashboardCommand("pub_go", { job_id: jobId, force: Boolean(force), mode: force ? "now" : "auto" });
@@ -2974,6 +3653,11 @@
       const target = state.manifestItems.find(x => x.job_id === jobId);
       if (!confirm(`'${target?.title || jobId}'의 발행 예약을 취소할까요?`)) return;
       state.localQueuedIds.delete(jobId);
+      state.pendingCancelIds.add(jobId);
+      state.pendingQueueAddItems = state.pendingQueueAddItems.filter(it => String(it.job_id) !== jobId);
+      if (Array.isArray(state.pendingQueueOrder)) {
+        state.pendingQueueOrder = state.pendingQueueOrder.filter(id => id !== jobId);
+      }
       if (Array.isArray(state.pipeline?.publish_queue)) {
         state.pipeline.publish_queue = state.pipeline.publish_queue.filter(q => String(q?.job_id || "") !== jobId);
       }
@@ -2998,9 +3682,24 @@
         : `선택한 ${validIds.length}건을 예약 발행 대기열에 추가할까요?\n(쿨다운 간격으로 1건씩 순차 발행됩니다)`;
       if (!confirm(confirmMsg)) return;
       if (isNow) {
-        validIds.forEach(id => { state.localQueuedIds.delete(id); state.localPublishingIds.add(id); });
+        validIds.forEach(id => {
+          state.localQueuedIds.delete(id);
+          state.pendingCancelIds.add(id);
+          state.pendingQueueAddItems = state.pendingQueueAddItems.filter(it => String(it.job_id) !== id);
+          if (Array.isArray(state.pendingQueueOrder)) {
+            state.pendingQueueOrder = state.pendingQueueOrder.filter(x => x !== id);
+          }
+          if (Array.isArray(state.pipeline?.publish_queue)) {
+            state.pipeline.publish_queue = state.pipeline.publish_queue.filter(q => String(q?.job_id || "") !== id);
+          }
+          state.localPublishingIds.add(id);
+        });
       } else {
-        validIds.forEach(id => { state.localPublishingIds.delete(id); state.localQueuedIds.add(id); });
+        validIds.forEach(id => {
+          state.localPublishingIds.delete(id);
+          state.pendingCancelIds.delete(id);
+          state.localQueuedIds.add(id);
+        });
       }
       renderLibrary();
       await sendDashboardCommand("pub_go", { job_ids: validIds, force: isNow, mode: isNow ? "now" : "queue" });
@@ -3709,6 +4408,9 @@
       syncTimer = setInterval(() => {
         if (!document.hidden) syncFromGitHub();
       }, 180000);
+      queueEtaTimer = setInterval(() => {
+        if (!document.hidden) updatePublishQueueEtaLabels();
+      }, 30000);
     });
   </script>
 </body>
