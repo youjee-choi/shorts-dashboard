@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-19 21:13:48",
+  "updated_at_kst": "2026-12-19 21:14:23",
   "items": [
     {
       "job_id": "pkg_20261218_212518_63_4",
@@ -313,6 +313,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261219_211324_80_4",
+      "title": "마이크론 호실적에도 코스피 하락, 실적 발표날 주가 떨어지는 진짜 이유와 매매 타이밍",
+      "created_at_kst": "2026-12-19 21:14:23",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211324_80_4/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211324_80_4/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211324_80_4/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211324_80_4/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211324_80_4/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211324_80_4/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211324_80_4/slide_07.jpg"
       ],
       "published": false
     }
