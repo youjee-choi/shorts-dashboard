@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "check_approval",
-  "agent_id": "a2",
-  "agent_nickname": "메타동기",
-  "team": "비서실",
-  "task": "2개 주제 조립라인 병렬 가동 시작...",
-  "topic": "",
-  "progress_pct": 8,
-  "updated_at_kst": "2026-12-19 21:09:18"
+  "workflow": "produce_package",
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 및 실제 검색 질문 수집 중...",
+  "topic": "전국 청약 3,929가구 공급, 서울·인천 숨고르기 때 노려볼 알짜 청약 기준",
+  "progress_pct": 14,
+  "updated_at_kst": "2026-12-19 21:09:21"
 }
