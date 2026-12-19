@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "check_approval",
-  "agent_id": "a15",
-  "agent_nickname": "블래키그로스",
-  "team": "발행·그로스팀",
-  "task": "댓글·반응 수집 및 그로스 피드백 분석 중...",
-  "topic": "집값 34만원 차이, 보유세 역설! 서울·제주 비교",
-  "progress_pct": 90,
-  "updated_at_kst": "2026-12-19 15:57:18"
+  "workflow": "daily_briefing",
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "최근 7~14일 내 돈·재테크 & AI·생산성·빅테크 핵심 뉴스 및 트렌드 수집 중...",
+  "topic": "",
+  "progress_pct": 20,
+  "updated_at_kst": "2026-12-19 15:59:07"
 }
