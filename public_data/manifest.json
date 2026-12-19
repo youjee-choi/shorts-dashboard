@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-19 21:00:26",
+  "updated_at_kst": "2026-12-19 21:13:48",
   "items": [
     {
       "job_id": "pkg_20261218_212518_63_4",
@@ -298,6 +298,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_205910_13_0/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_205910_13_0/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_205910_13_0/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261219_211305_48_5",
+      "title": "전국 청약 3,929가구 공급, 서울·인천 숨고르기 때 노려볼 알짜 청약 기준",
+      "created_at_kst": "2026-12-19 21:13:48",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211305_48_5/slide_07.jpg"
       ],
       "published": false
     }
