@@ -1,0 +1,11 @@
+{
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-19 09:17:46"
+}
