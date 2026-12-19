@@ -419,33 +419,200 @@
       gap: 16px;
     }
 
-    /* Approval cards (Ant Design clarity) */
-    .approval-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-    .topic-card {
+    /* Approval horizontal list (scannable full-width queue) */
+    .approval-list {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+    .topic-row {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-      box-shadow: var(--shadow-card);
-      transition: border-color 160ms var(--ease), transform 160ms var(--ease);
+      gap: 10px;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      transition: background 140ms var(--ease);
     }
-    .topic-card:hover { border-color: var(--border-strong); }
-    .topic-card.is-done { border-color: color-mix(in srgb, var(--ok) 45%, var(--border)); }
-    .topic-card.is-producing { border-color: color-mix(in srgb, var(--accent) 55%, var(--border)); }
-    .topic-card.is-error { border-color: color-mix(in srgb, var(--danger) 45%, var(--border)); }
-    .topic-top {
+    .topic-row:last-child { border-bottom: 0; }
+    .topic-row:hover { background: var(--surface-2); }
+    .topic-row.is-done {
+      background: color-mix(in srgb, var(--ok-soft) 65%, var(--surface));
+      box-shadow: inset 3px 0 0 var(--ok);
+    }
+    html[data-theme="dark"] .topic-row.is-done {
+      background: color-mix(in srgb, var(--ok) 11%, var(--surface));
+    }
+    .topic-row.is-done:hover {
+      background: color-mix(in srgb, var(--ok-soft) 90%, var(--surface));
+    }
+    html[data-theme="dark"] .topic-row.is-done:hover {
+      background: color-mix(in srgb, var(--ok) 16%, var(--surface));
+    }
+    .topic-row.is-producing {
+      background: color-mix(in srgb, var(--accent) 5%, var(--surface));
+      box-shadow: inset 3px 0 0 var(--accent);
+    }
+    .topic-row.is-error {
+      background: color-mix(in srgb, var(--danger) 5%, var(--surface));
+      box-shadow: inset 3px 0 0 var(--danger);
+    }
+    .topic-row-main {
       display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 6px;
+      min-width: 0;
+      flex: 1;
+    }
+    .topic-row-lead {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .topic-check {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      cursor: pointer;
+      flex-shrink: 0;
+      margin: 0;
+    }
+    .topic-state-icon {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .topic-state-icon.is-done {
+      background: var(--ok);
+      color: #ffffff;
+    }
+    .topic-state-icon.is-producing {
+      background: color-mix(in srgb, var(--accent) 16%, transparent);
+    }
+    .topic-state-icon.is-error {
+      background: var(--danger);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1;
+    }
+    .topic-score-pill {
+      min-width: 34px;
+      height: 26px;
+      padding: 0 7px;
+      border-radius: 7px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: var(--fs-s);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 9%, var(--surface));
+      border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+      flex-shrink: 0;
+    }
+    .topic-row.is-done .topic-score-pill {
+      color: var(--ok);
+      background: var(--ok-soft);
+      border-color: color-mix(in srgb, var(--ok) 28%, transparent);
+    }
+    .topic-row.is-error .topic-score-pill {
+      color: var(--danger);
+      background: color-mix(in srgb, var(--danger) 10%, var(--surface));
+      border-color: color-mix(in srgb, var(--danger) 28%, transparent);
+    }
+    .topic-status-pill {
+      width: 62px;
+      height: 26px;
+      padding: 0 6px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      font-size: var(--fs-s);
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .topic-status-pill.is-pending {
+      color: var(--text-muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .topic-status-pill.is-producing {
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+      border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    }
+    .topic-status-pill.is-done {
+      color: var(--ok);
+      background: var(--ok-soft);
+      border: 1px solid color-mix(in srgb, var(--ok) 38%, transparent);
+    }
+    .topic-status-pill.is-error {
+      color: var(--danger);
+      background: color-mix(in srgb, var(--danger) 10%, var(--surface));
+      border: 1px solid color-mix(in srgb, var(--danger) 35%, transparent);
+    }
+    .topic-row-text {
+      min-width: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .topic-title {
+      font-size: var(--fs-b);
+      font-weight: 700;
+      line-height: 1.38;
+      color: var(--text);
+      margin: 0;
+    }
+    .topic-row.is-done .topic-title {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .topic-hook {
+      font-size: var(--fs-s);
+      color: var(--text-muted);
+      line-height: 1.4;
+      margin: 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .topic-row.is-done .topic-hook {
+      color: var(--text-subtle);
+    }
+    .topic-idx {
+      font-size: var(--fs-s);
+      color: var(--text-subtle);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      margin-right: 4px;
+    }
+    .topic-row-actions {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+    .topic-row-actions .btn {
+      min-height: 36px;
+      padding: 0 11px;
+      white-space: nowrap;
     }
     .score-ring {
       width: 44px;
@@ -462,46 +629,6 @@
       font-weight: 700;
       color: var(--text);
       font-variant-numeric: tabular-nums;
-    }
-    .topic-title {
-      font-size: var(--fs-b);
-      font-weight: 700;
-      line-height: 1.4;
-      color: var(--text);
-      margin: 2px 0 4px;
-    }
-    .topic-hook {
-      font-size: var(--fs-s);
-      color: var(--text-muted);
-      line-height: 1.5;
-      margin: 0;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-    .topic-meta-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      font-size: var(--fs-s);
-      color: var(--text-subtle);
-    }
-    .topic-actions {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-    }
-    .topic-check {
-      width: 18px;
-      height: 18px;
-      accent-color: var(--accent);
-      cursor: pointer;
-      flex-shrink: 0;
     }
 
     /* Recent editorial preview card (Dribbble Soft Dark accent) */
@@ -1135,7 +1262,6 @@
       .btn { min-height: 38px; }
       .btn-icon { width: 38px; }
       .btn-label-sm { display: inline; }
-      .approval-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .library-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .model-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .status-sep { display: inline-block; }
@@ -1153,6 +1279,26 @@
       .kpi-cell { border-bottom: 0; }
       .kpi-cell:last-child { border-right: 0; }
       .settings-grid { grid-template-columns: 1fr 1fr; }
+      .topic-row {
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+        padding: 10px 14px;
+      }
+      .topic-row-main { flex-direction: row; align-items: center; gap: 12px; }
+      .topic-row-lead { padding-top: 0; }
+      .topic-title {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .topic-hook {
+        display: block;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .topic-row-actions { flex-wrap: nowrap; }
     }
 
     @media (min-width: 1024px) {
@@ -2409,7 +2555,8 @@
         return;
       }
 
-      container.innerHTML = `<div class="approval-grid">${cands.map((c, idx) => {
+      let countPending = 0, countDone = 0, countProducing = 0, countError = 0;
+      const rowsHtml = cands.map((c, idx) => {
         const sKey = String(idx);
         const key = `${bid}:${idx}`;
         let cState = statuses[sKey] || (producedKeys.has(key) ? "done" : "");
@@ -2419,57 +2566,74 @@
         let rState = reelsStatuses[sKey] || "";
         if (state.localReelsKeys.has(key) && rState !== "done" && rState !== "error") rState = "producing";
 
-        let dotClass = "dot";
+        if (cState === "producing") countProducing++;
+        else if (cState === "done") countDone++;
+        else if (cState === "error") countError++;
+        else countPending++;
+
         let stateLabel = "대기";
-        let cardCls = "";
-        let primaryBtn = `<button type="button" class="btn btn-primary" style="flex:1" onclick="sendDashboardCommand('pick_topic', {briefing_id:'${escapeHtml(bid)}', index:${idx}})">캐러셀 제작</button>`;
+        let statePillCls = "is-pending";
+        let rowCls = "";
+        let leadControl = `<input type="checkbox" class="topic-check cand-checkbox" value="${idx}" aria-label="주제 ${idx + 1} 선택" onchange="updateCheckedCandCount()" />`;
+        let primaryBtn = `<button type="button" class="btn btn-primary" onclick="sendDashboardCommand('pick_topic', {briefing_id:'${escapeHtml(bid)}', index:${idx}})">캐러셀 제작</button>`;
 
         if (cState === "producing") {
-          dotClass = "dot dot-accent"; stateLabel = "제작 중"; cardCls = "is-producing";
-          primaryBtn = `<button type="button" class="btn" style="flex:1" disabled>제작 진행 중</button>`;
+          stateLabel = "제작 중"; statePillCls = "is-producing"; rowCls = "is-producing";
+          leadControl = `<span class="topic-state-icon is-producing" title="제작 중"><span class="dot dot-accent"></span></span>`;
+          primaryBtn = `<button type="button" class="btn" disabled>제작 중...</button>`;
         } else if (cState === "done") {
-          dotClass = "dot dot-ok"; stateLabel = "완료"; cardCls = "is-done";
-          primaryBtn = `<button type="button" class="btn" style="flex:1" onclick="switchTab('library')">보관함 보기</button>`;
+          stateLabel = "완료"; statePillCls = "is-done"; rowCls = "is-done";
+          leadControl = `<span class="topic-state-icon is-done" title="제작 완료"><i data-lucide="check" style="width:12px;height:12px;stroke-width:3"></i></span>`;
+          primaryBtn = `<button type="button" class="btn" onclick="switchTab('library')">보관함</button>`;
         } else if (cState === "error") {
-          dotClass = "dot dot-danger"; stateLabel = "오류"; cardCls = "is-error";
-          primaryBtn = `<button type="button" class="btn btn-primary" style="flex:1" onclick="sendDashboardCommand('pick_topic', {briefing_id:'${escapeHtml(bid)}', index:${idx}, force:true})">다시 시도</button>`;
+          stateLabel = "오류"; statePillCls = "is-error"; rowCls = "is-error";
+          leadControl = `<span class="topic-state-icon is-error" title="제작 오류">!</span>`;
+          primaryBtn = `<button type="button" class="btn btn-primary" onclick="sendDashboardCommand('pick_topic', {briefing_id:'${escapeHtml(bid)}', index:${idx}, force:true})">다시 시도</button>`;
         }
 
         let reelsBtn = `<button type="button" class="btn btn-ghost" onclick="makeReelsTopic('${escapeHtml(bid)}', ${idx}, false)">릴스</button>`;
         if (rState === "producing") reelsBtn = `<button type="button" class="btn btn-ghost" disabled>릴스 중</button>`;
-        else if (rState === "done") reelsBtn = `<button type="button" class="btn btn-ghost" onclick="makeReelsTopic('${escapeHtml(bid)}', ${idx}, true)">릴스 재제작</button>`;
+        else if (rState === "done") reelsBtn = `<button type="button" class="btn btn-ghost" style="color:var(--ok)" onclick="makeReelsTopic('${escapeHtml(bid)}', ${idx}, true)">릴스 완료</button>`;
         else if (rState === "error") reelsBtn = `<button type="button" class="btn btn-danger-ghost" onclick="makeReelsTopic('${escapeHtml(bid)}', ${idx}, true)">릴스 재시도</button>`;
 
         const remakeBtn = cState === "done"
           ? `<button type="button" class="btn btn-ghost" onclick="remakeTopic('${escapeHtml(bid)}', ${idx})">재제작</button>`
           : "";
 
+        const fullTopic = String(c.topic || "");
+        const fullHook = String(c.hook_idea || "");
+
         return `
-          <article class="topic-card ${cardCls}">
-            <div>
-              <div class="topic-top">
-                <div style="min-width:0;flex:1">
-                  <div class="topic-meta-row">
-                    <span class="${dotClass}"></span>
-                    <span>${stateLabel}</span>
-                    <span>후보 ${idx + 1}</span>
-                    ${rState === "done" ? `<span>· 릴스 완료</span>` : ""}
-                  </div>
-                  <h3 class="topic-title">${escapeHtml(c.topic)}</h3>
-                  <p class="topic-hook">${escapeHtml(c.hook_idea || "")}</p>
-                </div>
-                ${scoreRingSvg(c.score || 90)}
+          <article class="topic-row ${rowCls}">
+            <div class="topic-row-main">
+              <div class="topic-row-lead">
+                ${leadControl}
+                <span class="topic-status-pill ${statePillCls}">${stateLabel}</span>
+                <span class="topic-score-pill" title="점수 ${Number(c.score || 90)}점">${Number(c.score || 90)}</span>
+              </div>
+              <div class="topic-row-text">
+                <h3 class="topic-title" title="${escapeHtml(fullTopic)}"><span class="topic-idx">${idx + 1}.</span>${escapeHtml(fullTopic)}</h3>
+                <p class="topic-hook" title="${escapeHtml(fullHook)}">${escapeHtml(fullHook)}</p>
               </div>
             </div>
-            <div class="topic-actions">
-              ${cState === "" ? `<input type="checkbox" class="topic-check cand-checkbox" value="${idx}" aria-label="주제 ${idx + 1} 선택" onchange="updateCheckedCandCount()" />` : ""}
+            <div class="topic-row-actions">
               ${primaryBtn}
               ${remakeBtn}
               ${reelsBtn}
             </div>
           </article>`;
-      }).join("")}</div>`;
+      }).join("");
+
+      const summaryParts = [];
+      if (countPending) summaryParts.push(`대기 ${countPending}`);
+      if (countProducing) summaryParts.push(`제작 중 ${countProducing}`);
+      if (countDone) summaryParts.push(`완료 ${countDone}`);
+      if (countError) summaryParts.push(`오류 ${countError}`);
+      meta.textContent = `${state.pipeline.briefing_at_kst || "최근 브리핑"} · 후보 ${cands.length}건${summaryParts.length ? ` (${summaryParts.join(" · ")})` : ""}`;
+
+      container.innerHTML = `<div class="approval-list">${rowsHtml}</div>`;
       updateCheckedCandCount();
+      if (window.lucide) lucide.createIcons();
     }
 
     function renderRecentPreview() {
