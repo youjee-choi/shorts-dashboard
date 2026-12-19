@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 및 실제 검색 질문 수집 중...",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
   "topic": "비트코인 538조 평가손실, 4년 전 폭락장 2배인데 지금 물타기 vs 손절?",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-19 20:51:36"
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-19 20:53:30"
 }
