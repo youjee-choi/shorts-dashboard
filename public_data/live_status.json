@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "check_approval",
-  "agent_id": "a14",
-  "agent_nickname": "님피아발행",
+  "agent_id": "a15",
+  "agent_nickname": "블래키그로스",
   "team": "발행·그로스팀",
-  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "task": "댓글·반응 수집 및 그로스 피드백 분석 중...",
   "topic": "마이크론 호실적에도 코스피 하락, 실적 발표날 주가 떨어지는 진짜 이유와 매매 타이밍",
-  "progress_pct": 60,
-  "updated_at_kst": "2026-12-19 22:42:34"
+  "progress_pct": 90,
+  "updated_at_kst": "2026-12-19 22:44:41"
 }
