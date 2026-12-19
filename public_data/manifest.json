@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-19 09:17:37",
+  "updated_at_kst": "2026-12-19 10:51:01",
   "items": [
-    {
-      "job_id": "pkg_20261218_212707_81_1",
-      "title": "SK하이닉스 탄소제거 MOU, 친환경 투자 30% 늘리면 전기요금 절감?",
-      "created_at_kst": "2026-12-18 21:27:47",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212707_81_1/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212707_81_1/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212707_81_1/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212707_81_1/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212707_81_1/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212707_81_1/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212707_81_1/slide_07.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261218_212518_63_4",
       "title": "BOJ 총재 '금리 인상 기조 유지…환율, 과거보다 물가에 더 큰 영향'(상보)",
@@ -448,6 +433,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_091650_06_8/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_091650_06_8/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_091650_06_8/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261219_105027_35_9",
+      "title": "5년 참으니 연금 50% 늘었다…월 554만원 받는 부부의 베팅",
+      "created_at_kst": "2026-12-19 10:51:01",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_105027_35_9/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_105027_35_9/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_105027_35_9/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_105027_35_9/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_105027_35_9/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_105027_35_9/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_105027_35_9/slide_07.jpg"
       ],
       "published": false
     }
