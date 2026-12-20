@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "AI 시대 사무직 vs 현장직, 2030 몸값 갈리는 직업표",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-20 09:11:48"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 풀-블리드 매거진 인포그래픽 카드뉴스 7장 렌더링 중...",
+  "topic": "한컴위드 2.6만건 유출, 내 정보 털렸는지 1분 점검표",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-20 09:12:35"
 }
