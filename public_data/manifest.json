@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-20 09:11:46",
+  "updated_at_kst": "2026-12-20 09:13:00",
   "items": [
     {
       "job_id": "pkg_20261218_212518_63_4",
@@ -343,6 +343,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261220_091033_78_5",
+      "title": "한컴위드 2.6만건 유출, 내 정보 털렸는지 1분 점검표",
+      "created_at_kst": "2026-12-20 09:13:00",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_091033_78_5/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_091033_78_5/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_091033_78_5/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_091033_78_5/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_091033_78_5/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_091033_78_5/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_091033_78_5/slide_07.jpg"
       ],
       "published": false
     }
