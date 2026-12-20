@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-19 21:14:23",
+  "updated_at_kst": "2026-12-20 09:11:46",
   "items": [
     {
       "job_id": "pkg_20261218_212518_63_4",
@@ -330,6 +330,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261219_211324_80_4/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261220_090846_23_4",
+      "title": "AI·현장직 2030 몸값 차이",
+      "created_at_kst": "2026-12-20 09:11:46",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_090846_23_4/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
