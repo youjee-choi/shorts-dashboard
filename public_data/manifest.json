@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-20 09:23:06",
+  "updated_at_kst": "2026-12-20 16:18:27",
   "items": [
     {
       "job_id": "pkg_20261218_212518_63_4",
@@ -390,6 +390,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_092000_02_9/slide_07.jpg"
       ],
       "published": true
+    },
+    {
+      "job_id": "pkg_20261220_161750_83_3",
+      "title": "경기서 다음주 2천265가구 청약…평택 고덕·성남 금광동 분양",
+      "created_at_kst": "2026-12-20 16:18:27",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_161750_83_3/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_161750_83_3/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_161750_83_3/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_161750_83_3/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_161750_83_3/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_161750_83_3/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_161750_83_3/slide_07.jpg"
+      ],
+      "published": false
     }
   ]
 }
