@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 풀-블리드 매거진 인포그래픽 카드뉴스 7장 렌더링 중...",
-  "topic": "한컴위드 2.6만건 유출, 내 정보 털렸는지 1분 점검표",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-20 09:12:35"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "디자이너 대신 현장 노동…AI시대 청년 일자리는? [AI:너머]",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-20 09:12:37"
 }
