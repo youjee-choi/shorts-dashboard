@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 풀-블리드 매거진 인포그래픽 카드뉴스 7장 렌더링 중...",
-  "topic": "AI 투자붐 역설, 금리 인하 막히면 내 주식 얼마 빠질까",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-20 09:13:34"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "디자이너 대신 현장 노동…AI시대 청년 일자리는? [AI:너머]",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-20 09:15:34"
 }
