@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-20 16:22:30",
+  "updated_at_kst": "2026-12-20 16:24:02",
   "items": [
-    {
-      "job_id": "pkg_20261218_212518_63_4",
-      "title": "BOJ 총재 '금리 인상 기조 유지…환율, 과거보다 물가에 더 큰 영향'(상보)",
-      "created_at_kst": "2026-12-18 21:29:03",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212518_63_4/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212518_63_4/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212518_63_4/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212518_63_4/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212518_63_4/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212518_63_4/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_212518_63_4/slide_07.jpg"
-      ],
-      "published": true
-    },
     {
       "job_id": "pkg_20261218_212926_41_9",
       "title": "집값 다시 오를라…수도권 토허제 6개월 연장",
@@ -448,6 +433,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162145_62_7/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162145_62_7/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162145_62_7/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261220_162331_08_8",
+      "title": "미국 초소형원전, 외부 전력망 없이 엔비디아 AI 가동",
+      "created_at_kst": "2026-12-20 16:24:02",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162331_08_8/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162331_08_8/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162331_08_8/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162331_08_8/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162331_08_8/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162331_08_8/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261220_162331_08_8/slide_07.jpg"
       ],
       "published": false
     }
