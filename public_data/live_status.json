@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a1",
-  "agent_nickname": "피카실장",
-  "team": "비서실",
-  "task": "2차 승인 카드뉴스 앨범 텔레그램 발송 중...",
-  "topic": "외국인 230조 팔 때 기타법인 90조 샀다…삼성전자 추가 자사주 매입 주목",
-  "progress_pct": 98,
-  "updated_at_kst": "2026-12-20 16:25:39"
+  "workflow": "check_approval",
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
+  "team": "발행·그로스팀",
+  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "topic": "한컴위드 2.6만건 유출, 내 정보 털렸는지 1분 점검표",
+  "progress_pct": 60,
+  "updated_at_kst": "2026-12-20 16:25:52"
 }
