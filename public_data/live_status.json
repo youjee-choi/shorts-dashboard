@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
-  "team": "기획·카피팀",
-  "task": "블로그 핵심 내용을 7장 스토리라인 캐러셀 카피로 압축 중...",
-  "topic": "SK하이닉스 13.4조 펀드 올인, 삼전 팔고 닉스 몰빵 전 확인할 핵심 지표",
-  "progress_pct": 64,
-  "updated_at_kst": "2026-12-24 11:03:30"
+  "agent_id": "a12",
+  "agent_nickname": "에브이SEO",
+  "team": "블로그·SEO팀",
+  "task": "출처를 붙여 권장 분량의 블로그 작성 중...",
+  "topic": "NYT 주목한 한국 무료 AI 돌풍, 직장인 월 3만원 아껴주는 생산성 툴 비교",
+  "progress_pct": 48,
+  "updated_at_kst": "2026-12-24 11:03:32"
 }
