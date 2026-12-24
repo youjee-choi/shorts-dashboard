@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 및 실제 검색 질문 수집 중...",
-  "topic": "여권 사본으로 알뜰폰 뚫렸다, 내 폰 털리기 전 엠세이퍼 1분 차단법",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-24 10:40:24"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "비트맥스 비트코인 전량 매도 쇼크, 고래 털고 나갈 때 개미 생존법",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-24 10:43:47"
 }
