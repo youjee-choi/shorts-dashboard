@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 풀-블리드 매거진 인포그래픽 카드뉴스 7장 렌더링 중...",
-  "topic": "반포 30억 로또 청약, 한 집에서 3번 넣는 합법 중복 전략",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-24 10:56:26"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "블로그 문체·완결성·분량 최종 검수 중...",
+  "topic": "엔비디아 AI 칩 334조원 싹쓸이한 기업, 서학개미 포트폴리오 재편법",
+  "progress_pct": 58,
+  "updated_at_kst": "2026-12-24 10:57:28"
 }
