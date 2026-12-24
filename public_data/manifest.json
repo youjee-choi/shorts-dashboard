@@ -1,21 +1,6 @@
 {
-  "updated_at_kst": "2026-12-24 11:05:13",
+  "updated_at_kst": "2026-12-24 11:06:03",
   "items": [
-    {
-      "job_id": "pkg_20261218_223045_42_5",
-      "title": "미국 주식 'tulsa king episode 10' 급상승, 한국 투자자가 지금 사야 할 이유는?",
-      "created_at_kst": "2026-12-18 22:32:20",
-      "slide_paths": [
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_223045_42_5/slide_01.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_223045_42_5/slide_02.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_223045_42_5/slide_03.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_223045_42_5/slide_04.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_223045_42_5/slide_05.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_223045_42_5/slide_06.jpg",
-        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261218_223045_42_5/slide_07.jpg"
-      ],
-      "published": false
-    },
     {
       "job_id": "pkg_20261218_232027_56_7",
       "title": "연말연시 연금·세금 5% 인상, 연간 300만원 손실",
@@ -448,6 +433,21 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110338_51_8/slide_05.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110338_51_8/slide_06.jpg",
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110338_51_8/slide_07.jpg"
+      ],
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261224_110533_39_9",
+      "title": "NYT 주목한 한국 무료 AI 돌풍, 직장인 월 3만원 아껴주는 생산성 툴 비교",
+      "created_at_kst": "2026-12-24 11:06:03",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110533_39_9/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110533_39_9/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110533_39_9/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110533_39_9/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110533_39_9/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110533_39_9/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261224_110533_39_9/slide_07.jpg"
       ],
       "published": false
     }
