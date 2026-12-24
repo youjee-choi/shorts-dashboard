@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 심층 크롤링 및 실제 검색 질문 수집 중...",
-  "topic": "금리 0.75%p 오르면 서울 집값 11% 폭락? 무주택자 매수 타이밍 기준",
-  "progress_pct": 14,
-  "updated_at_kst": "2026-12-24 10:53:37"
+  "agent_id": "a10",
+  "agent_nickname": "리자몽조판",
+  "team": "디자인·캐러셀팀",
+  "task": "1080×1350 풀-블리드 매거진 인포그래픽 카드뉴스 7장 렌더링 중...",
+  "topic": "비트맥스 비트코인 전량 매도 쇼크, 고래 털고 나갈 때 개미 생존법",
+  "progress_pct": 82,
+  "updated_at_kst": "2026-12-24 10:55:04"
 }
