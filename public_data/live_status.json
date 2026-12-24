@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 풀-블리드 매거진 인포그래픽 카드뉴스 7장 렌더링 중...",
-  "topic": "NYT 주목한 한국 무료 AI 돌풍, 직장인 월 3만원 아껴주는 생산성 툴 비교",
-  "progress_pct": 82,
-  "updated_at_kst": "2026-12-24 11:05:42"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "캐러셀 핵심정보·표현 최종 검수 중...",
+  "topic": "美 11월 PCE 물가 3.8% 쇼크, 2027년 금리인하 물건너가며 대출이자 비상",
+  "progress_pct": 68,
+  "updated_at_kst": "2026-12-24 11:07:30"
 }
