@@ -1,11 +1,11 @@
 {
-  "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a13",
-  "agent_nickname": "거북왕업로더",
-  "team": "디자인·캐러셀팀",
-  "task": "애플 B 캐러셀 7장 및 접합본 공개 저장소 업로드 중...",
-  "topic": "AI 시험 부정 8,901명, 내 시험 대비 대비법은?",
-  "progress_pct": 92,
-  "updated_at_kst": "2026-12-25 21:58:46"
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-25 21:59:08"
 }
