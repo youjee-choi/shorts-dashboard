@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "팩트시트에서 애플 B 7장 + 인스타·스레드 캡션 동시 작성 중...",
+  "task": "1차 코드 규칙 검수 중 (시도 1)...",
   "topic": "AI 시험 부정 8,901명, 내 시험 대비 대비법은?",
-  "progress_pct": 46,
-  "updated_at_kst": "2026-12-25 20:46:11"
+  "progress_pct": 56,
+  "updated_at_kst": "2026-12-25 20:47:21"
 }
