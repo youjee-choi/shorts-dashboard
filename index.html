@@ -3,66 +3,113 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#F4F6F9" id="metaThemeColor" />
+  <meta name="theme-color" content="#F5F6F8" id="metaThemeColor" />
   <title>@youjee1004 Studio — AI 콘텐츠 대시보드</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    /* Better Icons instant SVG sprite hydrator (drop-in compatible with data-lucide) */
+    (function () {
+      function hydrateBetterIcons(root) {
+        const scope = root && root.querySelectorAll ? root : document;
+        const nodes = scope.querySelectorAll("i[data-lucide]");
+        nodes.forEach((el) => {
+          const name = (el.getAttribute("data-lucide") || "").trim();
+          if (!name) return;
+          const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+          svg.setAttribute("viewBox", "0 0 24 24");
+          svg.setAttribute("aria-hidden", "true");
+          svg.setAttribute("data-bi-icon", name);
+          const extraCls = el.getAttribute("class") || "";
+          svg.setAttribute("class", ("bi-icon " + extraCls).trim());
+          const styleAttr = el.getAttribute("style");
+          if (styleAttr) svg.setAttribute("style", styleAttr);
+          const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
+          use.setAttribute("href", "#bi-" + name);
+          svg.appendChild(use);
+          el.replaceWith(svg);
+        });
+      }
+      window.lucide = { createIcons: hydrateBetterIcons };
+      window.hydrateBetterIcons = hydrateBetterIcons;
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", () => hydrateBetterIcons());
+      } else {
+        hydrateBetterIcons();
+      }
+    })();
+  </script>
   <style>
     :root {
-      --bg: #f4f6f9;
+      --bg: #f5f6f8;
       --surface: #ffffff;
       --surface-2: #f8fafc;
       --surface-hover: #f1f5f9;
-      --border: #e2e8f0;
-      --border-strong: #cbd5e1;
+      --border: rgba(15, 23, 42, 0.085);
+      --border-strong: rgba(15, 23, 42, 0.16);
       --text: #0f172a;
       --text-muted: #475569;
       --text-subtle: #64748b;
-      --accent: #1d4ed8;
-      --accent-hover: #1e40af;
-      --accent-soft: #eff6ff;
-      --accent-text: #1e40af;
-      --ok: #0f766e;
-      --ok-soft: #f0fdfa;
-      --warn: #b45309;
-      --warn-soft: #fffbeb;
+      --accent: #0066cc;
+      --accent-hover: #0052a3;
+      --accent-soft: rgba(0, 102, 204, 0.09);
+      --accent-text: #0052a3;
+      --ok: #0d9488;
+      --ok-soft: rgba(13, 148, 136, 0.10);
+      --warn: #d97706;
+      --warn-soft: rgba(217, 119, 6, 0.10);
+      --rose: #e11d48;
+      --rose-soft: rgba(225, 29, 72, 0.09);
       --danger: #dc2626;
-      --danger-soft: #fef2f2;
-      --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04);
-      --shadow-pop: 0 12px 32px rgba(15, 23, 42, 0.14);
-      --fs-h: 18px;
+      --danger-soft: rgba(220, 38, 38, 0.09);
+      --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.025);
+      --shadow-hover: 0 8px 24px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow-pop: 0 18px 44px rgba(15, 23, 42, 0.16);
+      --fs-h: 19px;
       --fs-b: 15px;
       --fs-s: 13px;
-      --radius: 14px;
+      --radius: 16px;
       --radius-sm: 10px;
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     [data-theme="dark"] {
-      --bg: #0b0f14;
-      --surface: #121821;
-      --surface-2: #171f2b;
-      --surface-hover: #1e2837;
-      --border: #233041;
-      --border-strong: #334155;
+      --bg: #090c10;
+      --surface: #11161e;
+      --surface-2: #161d28;
+      --surface-hover: #1d2635;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.25);
       --text: #f1f5f9;
       --text-muted: #cbd5e1;
       --text-subtle: #94a3b8;
-      --accent: #60a5fa;
-      --accent-hover: #93c5fd;
-      --accent-soft: rgba(96, 165, 250, 0.14);
+      --accent: #4da3ff;
+      --accent-hover: #74b9ff;
+      --accent-soft: rgba(77, 163, 255, 0.14);
       --accent-text: #bfdbfe;
       --ok: #2dd4bf;
-      --ok-soft: rgba(45, 212, 191, 0.12);
+      --ok-soft: rgba(45, 212, 191, 0.13);
       --warn: #fbbf24;
-      --warn-soft: rgba(251, 191, 36, 0.12);
+      --warn-soft: rgba(251, 191, 36, 0.13);
+      --rose: #fb7185;
+      --rose-soft: rgba(251, 113, 133, 0.13);
       --danger: #f87171;
-      --danger-soft: rgba(248, 113, 113, 0.12);
-      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25);
-      --shadow-pop: 0 16px 40px rgba(0, 0, 0, 0.45);
+      --danger-soft: rgba(248, 113, 113, 0.13);
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28), 0 6px 18px rgba(0, 0, 0, 0.18);
+      --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.42);
+      --shadow-pop: 0 20px 48px rgba(0, 0, 0, 0.56);
+    }
+
+    .bi-icon {
+      display: inline-block;
+      fill: none;
+      stroke: currentColor;
+      vertical-align: middle;
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -1563,25 +1610,241 @@
         transition-duration: 0.01ms !important;
       }
     }
+
+    /* Redesigned Brand, Nav Pills, Icon Badges & Bento KPIs */
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #0066cc 0%, #004c99 100%);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 102, 204, 0.28);
+    }
+    [data-theme="dark"] .brand-mark {
+      background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+      color: #ffffff;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      height: 20px;
+      padding: 0 7px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+    .desktop-nav {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 3px;
+      height: auto;
+      gap: 2px;
+    }
+    .desktop-tab {
+      height: 34px;
+      padding: 0 13px;
+      border-radius: 9px;
+      color: var(--text-muted);
+      transition: background-color 160ms var(--ease), color 160ms var(--ease), box-shadow 160ms var(--ease);
+    }
+    .desktop-tab:hover {
+      background: color-mix(in srgb, var(--surface) 60%, transparent);
+      color: var(--text);
+    }
+    .desktop-tab.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+    .desktop-tab.active::after { display: none; }
+    .desktop-tab.active .bi-icon { color: var(--accent); }
+
+    .status-strip {
+      padding: 10px 16px;
+      gap: 8px 14px;
+    }
+    .status-item {
+      gap: 6px;
+      color: var(--text-muted);
+    }
+    .status-item .bi-icon {
+      width: 14px;
+      height: 14px;
+      color: var(--text-subtle);
+    }
+    .status-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .status-right .bi-icon {
+      width: 14px;
+      height: 14px;
+      color: var(--ok);
+    }
+
+    .command-form {
+      padding: 6px 6px 6px 10px;
+      transition: border-color 160ms var(--ease), box-shadow 160ms var(--ease);
+    }
+    .command-form:focus-within {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    .command-icon-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .heading-with-icon {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .sec-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: inline-grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .sec-icon.sm {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+    }
+    .sec-icon.ok { background: var(--ok-soft); color: var(--ok); }
+    .sec-icon.warn { background: var(--warn-soft); color: var(--warn); }
+    .sec-icon.rose { background: var(--rose-soft); color: var(--rose); }
+
+    .media-card {
+      transition: border-color 180ms var(--ease), transform 180ms var(--ease), box-shadow 180ms var(--ease);
+    }
+    .media-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    /* Upgraded Bento KPI Cards */
+    .kpi-grid {
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+      gap: 12px;
+      overflow: visible;
+    }
+    .kpi-cell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-card);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 160ms var(--ease), box-shadow 160ms var(--ease);
+    }
+    .kpi-cell:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-hover);
+    }
+    .kpi-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .kpi-label { margin-bottom: 0; }
+    .kpi-value { font-size: 28px; }
+
   </style>
 </head>
 <body>
+<!-- Better Icons (verified Lucide SVG sprite — zero external CDN dependency) -->
+<svg id="betterIconsSprite" xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="bi-alert-triangle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="m21.73 18l-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3M12 9v4m0 4h.01"/></symbol>
+  <symbol id="bi-arrow-up-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M7 7h10v10M7 17L17 7"/></symbol>
+  <symbol id="bi-bar-chart-2" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M5 21v-6m7 6V3m7 18V9"/></symbol>
+  <symbol id="bi-bookmark" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="bi-calendar-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M16 2v3m1 10.5v1.7l1 .625m3-8.889V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935M3 9h9.873M8 2v3"/><circle fill="none" cx="17" cy="17" r="5"/></g></symbol>
+  <symbol id="bi-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M20 6L9 17l-5-5"/></symbol>
+  <symbol id="bi-check-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M18 6L7 17l-5-5m20-2l-7.5 7.5L13 16"/></symbol>
+  <symbol id="bi-check-square" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"/><path fill="none" d="m9 11l3 3L22 4"/></g></symbol>
+  <symbol id="bi-chevron-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="m6 9l6 6l6-6"/></symbol>
+  <symbol id="bi-chevron-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="m15 18l-6-6l6-6"/></symbol>
+  <symbol id="bi-chevron-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="m9 18l6-6l-6-6"/></symbol>
+  <symbol id="bi-chevron-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="m18 15l-6-6l-6 6"/></symbol>
+  <symbol id="bi-chevrons-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="m17 11l-5-5l-5 5m10 7l-5-5l-5 5"/></symbol>
+  <symbol id="bi-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><circle fill="none" cx="12" cy="12" r="10"/><path fill="none" d="M12 6v6l4 2"/></g></symbol>
+  <symbol id="bi-cloud-upload" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M12 13v8m-7-4.25A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742"/><path fill="none" d="m9 16l3-3l3 3"/></g></symbol>
+  <symbol id="bi-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><rect fill="none" width="14" height="14" x="8" y="8" rx="2" ry="2"/><path fill="none" d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></g></symbol>
+  <symbol id="bi-cpu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M12 20v2m0-20v2m5 16v2m0-20v2M2 12h2m-2 5h2M2 7h2m16 5h2m-2 5h2M20 7h2M7 20v2M7 2v2"/><rect fill="none" width="16" height="16" x="4" y="4" rx="2"/><rect fill="none" width="8" height="8" x="8" y="8" rx="1"/></g></symbol>
+  <symbol id="bi-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path fill="none" d="m7 10l5 5l5-5"/></g></symbol>
+  <symbol id="bi-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M2.062 12.348a1 1 0 0 1 0-.696a10.75 10.75 0 0 1 19.876 0a1 1 0 0 1 0 .696a10.75 10.75 0 0 1-19.876 0"/><circle fill="none" cx="12" cy="12" r="3"/></g></symbol>
+  <symbol id="bi-file-text" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path fill="none" d="M14 2v5a1 1 0 0 0 1 1h5M10 9H8m8 4H8m8 4H8"/></g></symbol>
+  <symbol id="bi-git-branch" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M15 6a9 9 0 0 0-9 9V3"/><circle fill="none" cx="18" cy="6" r="3"/><circle fill="none" cx="6" cy="18" r="3"/></g></symbol>
+  <symbol id="bi-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676a.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+  <symbol id="bi-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path fill="none" d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g></symbol>
+  <symbol id="bi-images" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="m22 11l-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16"/><path fill="none" d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2"/><circle cx="13" cy="7" r="1" fill="none"/><rect fill="none" width="14" height="14" x="8" y="2" rx="2"/></g></symbol>
+  <symbol id="bi-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path fill="none" d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path fill="none" d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></g></symbol>
+  <symbol id="bi-layout-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><rect fill="none" width="7" height="7" x="3" y="3" rx="1"/><rect fill="none" width="7" height="7" x="14" y="3" rx="1"/><rect fill="none" width="7" height="7" x="14" y="14" rx="1"/><rect fill="none" width="7" height="7" x="3" y="14" rx="1"/></g></symbol>
+  <symbol id="bi-list-checks" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M13 5h8m-8 7h8m-8 7h8M3 17l2 2l4-4M3 7l2 2l4-4"/></symbol>
+  <symbol id="bi-message-square-text" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2zM7 11h10M7 15h6M7 7h8"/></symbol>
+  <symbol id="bi-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+  <symbol id="bi-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M5 12h14m-7-7v14"/></symbol>
+  <symbol id="bi-radio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M16.247 7.761a6 6 0 0 1 0 8.478m2.828-11.306a10 10 0 0 1 0 14.134m-14.15 0a10 10 0 0 1 0-14.134m2.828 11.306a6 6 0 0 1 0-8.478"/><circle fill="none" cx="12" cy="12" r="2"/></g></symbol>
+  <symbol id="bi-refresh-cw" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M3 12a9 9 0 0 1 9-9a9.75 9.75 0 0 1 6.74 2.74L21 8"/><path fill="none" d="M21 3v5h-5m5 4a9 9 0 0 1-9 9a9.75 9.75 0 0 1-6.74-2.74L3 16"/><path fill="none" d="M8 16H3v5"/></g></symbol>
+  <symbol id="bi-rocket" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path fill="none" d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path fill="none" d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></g></symbol>
+  <symbol id="bi-send" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04zM20.7 3.3L9.34 14.66"/></symbol>
+  <symbol id="bi-settings" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0a2.34 2.34 0 0 0 3.319 1.915a2.34 2.34 0 0 1 2.33 4.033a2.34 2.34 0 0 0 0 3.831a2.34 2.34 0 0 1-2.33 4.033a2.34 2.34 0 0 0-3.319 1.915a2.34 2.34 0 0 1-4.659 0a2.34 2.34 0 0 0-3.32-1.915a2.34 2.34 0 0 1-2.33-4.033a2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle fill="none" cx="12" cy="12" r="3"/></g></symbol>
+  <symbol id="bi-sliders-horizontal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M10 5H3m9 14H3M14 3v4m2 10v4m5-9h-9m9 7h-5m5-14h-7m-6 5v4m0-2H3"/></symbol>
+  <symbol id="bi-sparkles" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4m2-2h-4"/><circle fill="none" cx="4" cy="20" r="2"/></g></symbol>
+  <symbol id="bi-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><circle fill="none" cx="12" cy="12" r="4"/><path fill="none" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></g></symbol>
+  <symbol id="bi-trash-2" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M10 11v6m4-6v6m5-11v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+  <symbol id="bi-trending-up" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path fill="none" d="M16 7h6v6"/><path fill="none" d="m22 7l-8.5 8.5l-5-5L2 17"/></g></symbol>
+  <symbol id="bi-wand-sparkles" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="m21.64 3.64l-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72M14 7l3 3M5 6v4m14 4v4M10 2v2M7 8H3m18 8h-4M11 3H9"/></symbol>
+  <symbol id="bi-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" d="M18 6L6 18M6 6l12 12"/></symbol>
+</svg>
   <header class="app-header">
     <div class="header-inner">
       <a href="#home" class="brand" onclick="event.preventDefault();switchTab('home')">
-        <div class="brand-mark">Y</div>
+        <div class="brand-mark"><i data-lucide="layers" style="width:18px;height:18px"></i></div>
         <span class="brand-title" id="brandWordmark">@youjee1004</span>
+        <span class="brand-pill">STUDIO</span>
       </a>
 
       <nav class="desktop-nav" aria-label="주요 메뉴">
         <button type="button" class="desktop-tab active" data-tab="home" onclick="switchTab('home')">
-          홈 <span id="deskApprovalBadge" class="nav-count hidden">0</span>
+          <i data-lucide="home" style="width:15px;height:15px"></i>
+          <span>홈</span>
+          <span id="deskApprovalBadge" class="nav-count hidden">0</span>
         </button>
-        <button type="button" class="desktop-tab" data-tab="library" onclick="switchTab('library')">보관함</button>
+        <button type="button" class="desktop-tab" data-tab="library" onclick="switchTab('library')">
+          <i data-lucide="layout-grid" style="width:15px;height:15px"></i>
+          <span>보관함</span>
+        </button>
         <button type="button" class="desktop-tab" data-tab="growth" onclick="switchTab('growth')">
-          성장 <span id="deskErrorBadge" class="nav-count danger hidden">0</span>
+          <i data-lucide="trending-up" style="width:15px;height:15px"></i>
+          <span>성장</span>
+          <span id="deskErrorBadge" class="nav-count danger hidden">0</span>
         </button>
-        <button type="button" class="desktop-tab" data-tab="settings" onclick="switchTab('settings')">설정</button>
+        <button type="button" class="desktop-tab" data-tab="settings" onclick="switchTab('settings')">
+          <i data-lucide="sliders-horizontal" style="width:15px;height:15px"></i>
+          <span>설정</span>
+        </button>
       </nav>
 
       <div class="header-actions">
@@ -1593,6 +1856,7 @@
         </button>
         <button type="button" id="pushQuickBtn" class="btn btn-primary" title="config.json 반영">
           <span id="dirtyDot" class="dirty-dot hidden"></span>
+          <i data-lucide="cloud-upload" style="width:15px;height:15px"></i>
           <span>반영</span>
         </button>
       </div>
@@ -1602,14 +1866,14 @@
   <main class="main-wrap">
     <!-- Slim Status Strip -->
     <section class="panel status-strip" aria-label="시스템 요약">
-      <span class="status-item">Groq <strong id="groqPctText" class="tabular">0%</strong></span>
+      <span class="status-item"><i data-lucide="cpu"></i> Groq <strong id="groqPctText" class="tabular">0%</strong></span>
       <span class="status-sep"></span>
-      <span class="status-item">Gemini <strong id="geminiPctText" class="tabular">0%</strong></span>
+      <span class="status-item"><i data-lucide="sparkles"></i> Gemini <strong id="geminiPctText" class="tabular">0%</strong></span>
       <span class="status-sep"></span>
-      <span class="status-item">오늘 제작 <strong id="prodCountText" class="tabular">0건</strong></span>
+      <span class="status-item"><i data-lucide="layers"></i> 오늘 제작 <strong id="prodCountText" class="tabular">0건</strong></span>
       <span class="status-sep"></span>
-      <span class="status-item" id="schedSummaryText">스케줄 확인 중</span>
-      <span class="status-right" id="lastSyncLabel">동기화 대기</span>
+      <span class="status-item"><i data-lucide="clock"></i> <span id="schedSummaryText">스케줄 확인 중</span></span>
+      <span class="status-right"><i data-lucide="radio"></i> <span id="lastSyncLabel">동기화 대기</span></span>
     </section>
 
     <!-- Live Job Progress -->
@@ -1628,23 +1892,26 @@
 
     <!-- Unresolved Error Strip -->
     <div id="topErrorBanner" class="alert-strip hidden">
-      <span id="topErrorBannerText">미해결 오류가 있습니다.</span>
+      <span style="display:inline-flex;align-items:center;gap:8px"><i data-lucide="alert-triangle" style="width:16px;height:16px"></i><span id="topErrorBannerText">미해결 오류가 있습니다.</span></span>
       <button type="button" class="btn" style="min-height:36px;color:var(--danger);border-color:color-mix(in srgb, var(--danger) 35%, transparent)" onclick="openGrowthErrors()">알림 보기</button>
     </div>
 
     <!-- TAB 1: 홈 (승인 큐 + 지시창 + 최근 미리보기) -->
     <section id="tab-home" class="tab-panel" style="display:flex;flex-direction:column;gap:16px">
       <form id="orderForm" class="panel command-form">
-        <i data-lucide="sparkles" style="width:18px;height:18px;color:var(--text-subtle);flex-shrink:0"></i>
+        <span class="command-icon-badge"><i data-lucide="sparkles" style="width:17px;height:17px"></i></span>
         <input id="orderInput" class="command-input" type="text" placeholder="지시 입력 (예: 청년월세지원 바로 제작 / 말투 부드럽게 / 주제 새로 뽑아줘)" />
-        <button id="orderSubmitBtn" type="submit" class="btn btn-primary" style="min-height:40px">전송</button>
+        <button id="orderSubmitBtn" type="submit" class="btn btn-primary" style="min-height:40px">
+          <i data-lucide="send" style="width:15px;height:15px"></i>
+          <span>전송</span>
+        </button>
       </form>
 
       <div class="home-grid">
         <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
           <div class="section-head">
             <div>
-              <h1 class="h-title">주제 승인 큐</h1>
+              <h1 class="h-title heading-with-icon"><span class="sec-icon"><i data-lucide="list-checks" style="width:16px;height:16px"></i></span><span>주제 승인 큐</span></h1>
               <div class="meta" id="briefingMetaText">대기 중인 브리핑을 확인하고 제작을 시작하세요.</div>
             </div>
             <div style="display:flex;align-items:center;gap:8px">
@@ -1659,7 +1926,7 @@
         <aside class="home-side">
           <div class="panel panel-pad" style="display:flex;flex-direction:column;gap:12px">
             <div class="section-head">
-              <h2 style="margin:0;font-size:var(--fs-b);font-weight:700">최근 결과물</h2>
+              <h2 class="heading-with-icon" style="margin:0;font-size:var(--fs-b);font-weight:700"><span class="sec-icon sm"><i data-lucide="images" style="width:14px;height:14px"></i></span><span>최근 결과물</span></h2>
               <button type="button" class="btn btn-ghost" style="min-height:32px;padding:0 8px" onclick="switchTab('library')">전체 보기</button>
             </div>
             <div id="recentPreviewBox"></div>
@@ -1667,7 +1934,7 @@
 
           <div class="panel panel-pad" style="display:flex;flex-direction:column;gap:8px">
             <div class="section-head">
-              <h2 style="margin:0;font-size:var(--fs-b);font-weight:700">지시 · 답변 현황</h2>
+              <h2 class="heading-with-icon" style="margin:0;font-size:var(--fs-b);font-weight:700"><span class="sec-icon sm ok"><i data-lucide="message-square-text" style="width:14px;height:14px"></i></span><span>지시 · 답변 현황</span></h2>
               <span class="meta tabular" id="revisionCountText">0건</span>
             </div>
             <ul id="revisionHistoryList" class="hairline-list"></ul>
@@ -1680,19 +1947,19 @@
     <section id="tab-library" class="tab-panel hidden" style="display:flex;flex-direction:column;gap:16px">
       <div class="section-head">
         <div>
-          <h1 class="h-title">보관함</h1>
+          <h1 class="h-title heading-with-icon"><span class="sec-icon"><i data-lucide="layout-grid" style="width:16px;height:16px"></i></span><span>보관함</span></h1>
           <div class="meta">48시간 경과 시 자동 정리됩니다. 캐러셀을 눌러 스와이프로 확인하세요.</div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-          <button type="button" class="btn" onclick="toggleAllLibraryCheckboxes()">전체 선택</button>
+          <button type="button" class="btn" onclick="toggleAllLibraryCheckboxes()"><i data-lucide="check-check" style="width:15px;height:15px"></i><span>전체 선택</span></button>
           <button type="button" id="batchQueueLibBtn" class="btn" onclick="publishSelectedPackages('queue')" disabled>
-            예약 발행
+            <i data-lucide="clock" style="width:15px;height:15px"></i><span>예약 발행</span>
           </button>
           <button type="button" id="batchPublishNowLibBtn" class="btn btn-primary" onclick="publishSelectedPackages('now')" disabled>
-            즉시 발행
+            <i data-lucide="rocket" style="width:15px;height:15px"></i><span>즉시 발행</span>
           </button>
           <button type="button" id="batchDeleteLibBtn" class="btn btn-danger-ghost" style="border-color:color-mix(in srgb, var(--danger) 30%, transparent)" onclick="deleteSelectedPackagesFromRepo()" disabled>
-            삭제 (<span id="libSelectedCount" class="tabular">0</span>)
+            <i data-lucide="trash-2" style="width:15px;height:15px"></i><span>삭제 (<span id="libSelectedCount" class="tabular">0</span>)</span>
           </button>
         </div>
       </div>
@@ -1717,7 +1984,7 @@
     <section id="tab-growth" class="tab-panel hidden" style="display:flex;flex-direction:column;gap:16px">
       <div class="section-head">
         <div>
-          <h1 class="h-title">성장 · 알림</h1>
+          <h1 class="h-title heading-with-icon"><span class="sec-icon ok"><i data-lucide="trending-up" style="width:16px;height:16px"></i></span><span>성장 · 알림</span></h1>
           <div class="meta" id="growthUpdatedMeta">인스타그램·스레드 성과와 시스템 오류를 확인합니다.</div>
         </div>
         <div class="segmented" role="tablist" aria-label="성장 탭 전환">
@@ -1730,19 +1997,31 @@
       <div id="growthInsightsPane" style="display:flex;flex-direction:column;gap:16px">
         <div class="kpi-grid">
           <div class="kpi-cell">
-            <div class="kpi-label">누적 발행</div>
+            <div class="kpi-head">
+              <div class="kpi-label">누적 발행</div>
+              <span class="sec-icon sm"><i data-lucide="send" style="width:14px;height:14px"></i></span>
+            </div>
             <div class="kpi-value" id="growthPublishedCount">0건</div>
           </div>
           <div class="kpi-cell">
-            <div class="kpi-label">평균 도달</div>
+            <div class="kpi-head">
+              <div class="kpi-label">평균 도달</div>
+              <span class="sec-icon sm ok"><i data-lucide="eye" style="width:14px;height:14px"></i></span>
+            </div>
             <div class="kpi-value" id="growthAvgReach">0</div>
           </div>
           <div class="kpi-cell">
-            <div class="kpi-label">참여율</div>
+            <div class="kpi-head">
+              <div class="kpi-label">참여율</div>
+              <span class="sec-icon sm rose"><i data-lucide="heart" style="width:14px;height:14px"></i></span>
+            </div>
             <div class="kpi-value" id="growthEngagementRate">0%</div>
           </div>
           <div class="kpi-cell">
-            <div class="kpi-label">총 저장</div>
+            <div class="kpi-head">
+              <div class="kpi-label">총 저장</div>
+              <span class="sec-icon sm warn"><i data-lucide="bookmark" style="width:14px;height:14px"></i></span>
+            </div>
             <div class="kpi-value" id="growthTotalSaved">0</div>
           </div>
         </div>
@@ -1781,7 +2060,7 @@
     <section id="tab-settings" class="tab-panel hidden" style="display:flex;flex-direction:column;gap:16px">
       <div class="section-head">
         <div>
-          <h1 class="h-title">설정</h1>
+          <h1 class="h-title heading-with-icon"><span class="sec-icon"><i data-lucide="sliders-horizontal" style="width:16px;height:16px"></i></span><span>설정</span></h1>
           <div class="meta">저장소 연동, 정기 브리핑 시간표, 작성 스킬 및 모델 현황을 관리합니다.</div>
         </div>
       </div>
@@ -1789,7 +2068,7 @@
       <div class="settings-grid">
         <!-- GitHub Sync -->
         <div class="panel panel-pad" style="display:flex;flex-direction:column;gap:12px">
-          <h2 style="margin:0;font-size:var(--fs-b);font-weight:700">GitHub 연동</h2>
+          <h2 class="heading-with-icon" style="margin:0;font-size:var(--fs-b);font-weight:700"><span class="sec-icon sm"><i data-lucide="git-branch" style="width:14px;height:14px"></i></span><span>GitHub 연동</span></h2>
           <div>
             <label class="field-label" for="ghPrivateRepoField">비공개 실행 저장소</label>
             <input id="ghPrivateRepoField" class="input" type="text" placeholder="youjee-choi/shorts-agency" />
@@ -1811,7 +2090,7 @@
         <!-- Schedules -->
         <div class="panel panel-pad" style="display:flex;flex-direction:column;gap:12px">
           <div class="section-head">
-            <h2 style="margin:0;font-size:var(--fs-b);font-weight:700">정기 브리핑 시간표 (KST)</h2>
+            <h2 class="heading-with-icon" style="margin:0;font-size:var(--fs-b);font-weight:700"><span class="sec-icon sm warn"><i data-lucide="calendar-clock" style="width:14px;height:14px"></i></span><span>정기 브리핑 시간표 (KST)</span></h2>
             <button type="button" class="btn" onclick="syncCalendarToGitHub()">GitHub 반영</button>
           </div>
           <div id="scheduleListView"></div>
@@ -1842,7 +2121,7 @@
       <div class="panel panel-pad" style="display:flex;flex-direction:column;gap:12px">
         <div class="section-head">
           <div>
-            <h2 style="margin:0;font-size:var(--fs-b);font-weight:700">작성 · 디자인 스킬</h2>
+            <h2 class="heading-with-icon" style="margin:0;font-size:var(--fs-b);font-weight:700"><span class="sec-icon sm ok"><i data-lucide="wand-sparkles" style="width:14px;height:14px"></i></span><span>작성 · 디자인 스킬</span></h2>
             <div class="meta">말투·관점·질문 스타일만 가볍게 관리하세요(200자 이내 권장). 구조·팩트 규칙은 코드에 고정되어 있습니다.</div>
           </div>
         </div>
@@ -1883,7 +2162,7 @@
       <div class="panel panel-pad">
         <details>
           <summary>
-            <span>고급: AI 모델 현황 및 수동 점검 <span class="meta" id="modelLastSyncInline" style="font-weight:500;margin-left:6px"></span></span>
+            <span class="heading-with-icon"><span class="sec-icon sm"><i data-lucide="cpu" style="width:14px;height:14px"></i></span><span>고급: AI 모델 현황 및 수동 점검 <span class="meta" id="modelLastSyncInline" style="font-weight:500;margin-left:6px"></span></span></span>
             <i data-lucide="chevron-down" class="chev" style="width:18px;height:18px"></i>
           </summary>
           <div style="display:flex;flex-direction:column;gap:14px;padding-top:10px">
@@ -2150,7 +2429,7 @@
       document.documentElement.setAttribute("data-theme", next);
       localStorage.setItem("studio_theme", next);
       const meta = document.getElementById("metaThemeColor");
-      if (meta) meta.setAttribute("content", next === "dark" ? "#0B0F14" : "#F4F6F9");
+      if (meta) meta.setAttribute("content", next === "dark" ? "#090C10" : "#F5F6F8");
       const btn = document.getElementById("themeToggleBtn");
       if (btn) btn.innerHTML = `<i data-lucide="${next === "dark" ? "sun" : "moon"}" style="width:18px;height:18px"></i>`;
       if (window.lucide) lucide.createIcons();
