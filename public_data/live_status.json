@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 크롤링 및 실제 검색 질문 수집 중...",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "1차 코드 규칙 검수 중 (시도 1)...",
   "topic": "AI 시험 부정 8,901명, 내 시험 대비 대비법은?",
-  "progress_pct": 15,
-  "updated_at_kst": "2026-12-25 21:12:39"
+  "progress_pct": 56,
+  "updated_at_kst": "2026-12-25 21:14:00"
 }
