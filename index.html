@@ -3612,9 +3612,9 @@
               </div>
               <div class="media-footer">
                 ${pubBtn}
-                <button type="button" class="btn btn-ghost btn-icon" onclick="openBlogModal('${escapeHtml(item.job_id)}')" title="블로그 원고" aria-label="블로그 원고">
+                ${item.has_blog !== false ? `<button type="button" class="btn btn-ghost btn-icon" onclick="openBlogModal('${escapeHtml(item.job_id)}')" title="블로그 원고" aria-label="블로그 원고">
                   <i data-lucide="file-text" style="width:16px;height:16px"></i>
-                </button>
+                </button>` : ""}
                 <button type="button" class="btn btn-danger-ghost btn-icon" onclick="deletePackagesByIds(['${escapeHtml(item.job_id)}'])" title="삭제" aria-label="삭제">
                   <i data-lucide="trash-2" style="width:16px;height:16px"></i>
                 </button>
