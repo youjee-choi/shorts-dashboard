@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-26 10:06:03",
+  "updated_at_kst": "2026-12-26 10:07:11",
   "items": [
     {
       "job_id": "pkg_20261224_104822_33_1",
@@ -271,6 +271,23 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/slide_07.jpg"
       ],
       "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/contact_sheet.jpg",
+      "has_blog": false,
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261226_100602_55_4",
+      "title": "국민연금 국내주식 상한 26.8% 축소, 내 지갑은?",
+      "created_at_kst": "2026-12-26 10:07:11",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100602_55_4/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100602_55_4/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100602_55_4/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100602_55_4/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100602_55_4/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100602_55_4/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100602_55_4/slide_07.jpg"
+      ],
+      "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100602_55_4/contact_sheet.jpg",
       "has_blog": false,
       "published": false
     }
