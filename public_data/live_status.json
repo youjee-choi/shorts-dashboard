@@ -1,11 +1,11 @@
 {
-  "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a10",
-  "agent_nickname": "리자몽조판",
-  "team": "디자인·캐러셀팀",
-  "task": "1080×1350 애플 B 화이트 톤 7장 및 접합본 렌더링 중...",
-  "topic": "삼성전자 1월에 75조 푼다? 주주라면 꼭 챙겨야 할 ‘돈 보따리’ 수령법",
-  "progress_pct": 78,
-  "updated_at_kst": "2026-12-26 16:46:43"
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-26 16:47:21"
 }
