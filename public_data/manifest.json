@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-26 10:05:47",
+  "updated_at_kst": "2026-12-26 10:06:03",
   "items": [
     {
       "job_id": "pkg_20261224_104822_33_1",
@@ -254,6 +254,23 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_82_3/slide_07.jpg"
       ],
       "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_82_3/contact_sheet.jpg",
+      "has_blog": false,
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261226_100502_78_2",
+      "title": "AI 사주 열풍",
+      "created_at_kst": "2026-12-26 10:06:03",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/slide_07.jpg"
+      ],
+      "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_100502_78_2/contact_sheet.jpg",
       "has_blog": false,
       "published": false
     }
