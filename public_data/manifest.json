@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-26 10:12:38",
+  "updated_at_kst": "2026-12-26 16:22:45",
   "items": [
     {
       "job_id": "pkg_20261224_104822_33_1",
@@ -356,6 +356,23 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101207_58_5/slide_07.jpg"
       ],
       "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101207_58_5/contact_sheet.jpg",
+      "has_blog": false,
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261226_162208_73_3",
+      "title": "삼성전자 1월에 75조 푼다? 주주라면 꼭 챙겨야 할 '돈 보따리' 수령법",
+      "created_at_kst": "2026-12-26 16:22:45",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_162208_73_3/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_162208_73_3/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_162208_73_3/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_162208_73_3/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_162208_73_3/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_162208_73_3/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_162208_73_3/slide_07.jpg"
+      ],
+      "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_162208_73_3/contact_sheet.jpg",
       "has_blog": false,
       "published": false
     }
