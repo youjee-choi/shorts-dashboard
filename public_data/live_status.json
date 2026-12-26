@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "check_approval",
-  "agent_id": "a2",
-  "agent_nickname": "메타동기",
-  "team": "비서실",
-  "task": "1개 주제 조립라인 병렬 가동 시작...",
-  "topic": "",
-  "progress_pct": 8,
-  "updated_at_kst": "2026-12-26 20:02:32"
+  "workflow": "produce_package",
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "네이버·구글 다각도 원문 본문 및 신뢰 출처 수집 중...",
+  "topic": "삼성전자 1월에 75조 푼다? 주주라면 꼭 챙겨야 할 ‘돈 보따리’ 수령법",
+  "progress_pct": 15,
+  "updated_at_kst": "2026-12-26 20:02:35"
 }
