@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-26 10:11:16",
+  "updated_at_kst": "2026-12-26 10:12:04",
   "items": [
     {
       "job_id": "pkg_20261224_104822_33_1",
@@ -322,6 +322,23 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101039_52_8/slide_07.jpg"
       ],
       "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101039_52_8/contact_sheet.jpg",
+      "has_blog": false,
+      "published": false
+    },
+    {
+      "job_id": "pkg_20261226_101126_46_9",
+      "title": "AI 사내연애 전말",
+      "created_at_kst": "2026-12-26 10:12:04",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101126_46_9/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101126_46_9/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101126_46_9/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101126_46_9/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101126_46_9/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101126_46_9/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101126_46_9/slide_07.jpg"
+      ],
+      "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20261226_101126_46_9/contact_sheet.jpg",
       "has_blog": false,
       "published": false
     }
