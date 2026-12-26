@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "Crawl4AI로 뉴스 원문 크롤링 및 실제 검색 질문 수집 중...",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "1차 코드 규칙 검수 중 (시도 1)...",
   "topic": "비트코인 연이틀 상한가·DAT 기업 딜레마·투자 손실 15% 회피법",
-  "progress_pct": 15,
-  "updated_at_kst": "2026-12-26 09:56:21"
+  "progress_pct": 56,
+  "updated_at_kst": "2026-12-26 09:59:27"
 }
