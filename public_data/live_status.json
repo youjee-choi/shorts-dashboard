@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a6",
-  "agent_nickname": "루카리오팩트",
-  "team": "기획·카피팀",
-  "task": "다중 원문 교차 검증 후 JSON 구조화 팩트시트 생성 중...",
+  "agent_id": "a13",
+  "agent_nickname": "거북왕업로더",
+  "team": "디자인·캐러셀팀",
+  "task": "애플 B 캐러셀 7장 및 접합본 공개 저장소 업로드 중...",
   "topic": "국민연금 투자 상한 28.8%→26.8% 축소·연금 수익률 0.5% 감소 대비 전략",
-  "progress_pct": 32,
-  "updated_at_kst": "2026-12-26 10:05:45"
+  "progress_pct": 92,
+  "updated_at_kst": "2026-12-26 10:06:58"
 }
