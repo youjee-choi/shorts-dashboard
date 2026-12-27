@@ -3793,7 +3793,7 @@
 
     async function remakeTopic(bid, idx) {
       const c = state.pipeline.candidates?.[idx];
-      if (!confirm(`'${c?.topic || `#${idx + 1}`}' 캐러셀·블로그를 다시 제작할까요?`)) return;
+      if (!confirm(`'${c?.topic || `#${idx + 1}`}' 캐러셀을 다시 제작할까요?`)) return;
       state.localRemakeKeys.add(`${bid}:${idx}`);
       renderApprovals();
       await sendDashboardCommand("pick_topic", { briefing_id: bid, index: idx, force: true });
@@ -3815,7 +3815,7 @@
     async function produceCheckedTopics() {
       const indices = Array.from(document.querySelectorAll(".cand-checkbox:checked")).map(el => parseInt(el.value, 10));
       if (!indices.length) return showToast("제작할 주제를 선택하세요.");
-      if (!confirm(`선택한 ${indices.length}개 주제의 캐러셀·블로그를 일괄 제작할까요?`)) return;
+      if (!confirm(`선택한 ${indices.length}개 주제의 캐러셀을 일괄 제작할까요?`)) return;
       await sendDashboardCommand("pick_topic", { briefing_id: state.pipeline.briefing_id || "", indices });
     }
 
@@ -4093,7 +4093,6 @@
 
     async function cancelQueuedPublish(jobId) {
       const target = state.manifestItems.find(x => x.job_id === jobId);
-      if (!confirm(`'${target?.title || jobId}'의 발행 예약을 취소할까요?`)) return;
       const prevQueued = new Set(state.localQueuedIds);
       const prevCancel = new Set(state.pendingCancelIds);
       state.localQueuedIds.delete(jobId);
@@ -4128,10 +4127,10 @@
       });
       if (!validIds.length) return showToast("발행 가능한 미발행 항목이 없습니다.");
       const isNow = mode === "now";
-      const confirmMsg = isNow
-        ? `선택한 ${validIds.length}건을 쿨다운 무시하고 즉시 연속 발행할까요?\n(짧은 간격 대량 발행 시 도달률이 떨어질 수 있습니다)`
-        : `선택한 ${validIds.length}건을 예약 발행 대기열에 추가할까요?\n(쿨다운 간격으로 1건씩 순차 발행됩니다)`;
-      if (!confirm(confirmMsg)) return;
+      if (isNow) {
+        const confirmMsg = `선택한 ${validIds.length}건을 쿨다운 무시하고 즉시 연속 발행할까요?\n(짧은 간격 대량 발행 시 도달률이 떨어질 수 있습니다)`;
+        if (!confirm(confirmMsg)) return;
+      }
       const prevQueued = new Set(state.localQueuedIds);
       const prevPublishing = new Set(state.localPublishingIds);
       const prevCancel = new Set(state.pendingCancelIds);
