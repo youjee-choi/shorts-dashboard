@@ -1770,6 +1770,75 @@
     .kpi-label { margin-bottom: 0; }
     .kpi-value { font-size: 28px; }
 
+    /* Floating bulk action bar (research-backed: Linear / shadcn pattern) */
+    .floating-action-bar {
+      position: fixed;
+      left: 50%;
+      bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+      transform: translate(-50%, 16px);
+      z-index: 45;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: nowrap;
+      max-width: calc(100vw - 24px);
+      padding: 8px 10px 8px 14px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--surface) 95%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-pop);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 200ms var(--ease), opacity 180ms var(--ease);
+    }
+    .floating-action-bar.visible {
+      transform: translate(-50%, 0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    @media (min-width: 768px) {
+      .floating-action-bar { bottom: 24px; }
+    }
+    .fab-count {
+      font-size: var(--fs-s);
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .fab-divider {
+      width: 1px;
+      height: 18px;
+      background: var(--border-strong);
+      flex-shrink: 0;
+    }
+    .floating-action-bar .btn {
+      min-height: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .kbd-hint {
+      display: none;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 1px 5px;
+      line-height: 1.4;
+      background: var(--surface-2);
+    }
+    @media (min-width: 768px) {
+      .kbd-hint { display: inline-flex; align-items: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .floating-action-bar { transition: none; }
+    }
+
   </style>
 </head>
 <body>
@@ -2308,6 +2377,7 @@
     </div>
   </div>
 
+  <div id="floatingActionBar" class="floating-action-bar" role="toolbar" aria-label="선택 항목 일괄 작업" aria-hidden="true"></div>
   <div id="toastContainer" class="toast-wrap" aria-live="polite"></div>
 
   <script>
@@ -2521,6 +2591,7 @@
         btn.classList.toggle("active", btn.dataset.tab === tab);
       });
       syncTopErrorBannerVisibility();
+      if (typeof syncFloatingActionBar === "function") syncFloatingActionBar();
       window.scrollTo({ top: 0, behavior: "auto" });
       if (window.lucide) lucide.createIcons();
     }
@@ -3538,6 +3609,7 @@
       const span = document.getElementById("checkedCandCount");
       if (span) span.textContent = n;
       if (btn) btn.classList.toggle("hidden", n === 0);
+      syncFloatingActionBar();
     }
 
     function renderApprovals() {
@@ -3766,6 +3838,86 @@
       if (delBtn) delBtn.disabled = n === 0;
       if (qBtn) qBtn.disabled = n === 0;
       if (nowBtn) nowBtn.disabled = n === 0;
+      syncFloatingActionBar();
+    }
+
+    function clearActiveSelection() {
+      if (state.activeTab === "library") {
+        document.querySelectorAll(".lib-checkbox:checked").forEach(b => { b.checked = false; });
+        updateLibSelectionCount();
+      } else if (state.activeTab === "home") {
+        document.querySelectorAll(".cand-checkbox:checked").forEach(b => { b.checked = false; });
+        updateCheckedCandCount();
+      }
+    }
+
+    function syncFloatingActionBar() {
+      const bar = document.getElementById("floatingActionBar");
+      if (!bar) return;
+      if (state.activeTab === "library") {
+        const n = document.querySelectorAll(".lib-checkbox:checked").length;
+        if (n === 0) {
+          bar.classList.remove("visible");
+          bar.setAttribute("aria-hidden", "true");
+          return;
+        }
+        bar.innerHTML = `
+          <span class="fab-count">${n}개 선택</span>
+          <span class="fab-divider" aria-hidden="true"></span>
+          <button type="button" class="btn" onclick="publishSelectedPackages('queue')">
+            <i data-lucide="clock" style="width:14px;height:14px"></i><span>예약</span>
+          </button>
+          <button type="button" class="btn btn-primary" onclick="publishSelectedPackages('now')">
+            <i data-lucide="rocket" style="width:14px;height:14px"></i><span>즉시 발행</span>
+          </button>
+          <button type="button" class="btn btn-danger-ghost" onclick="deleteSelectedPackagesFromRepo()">
+            <i data-lucide="trash-2" style="width:14px;height:14px"></i><span>삭제</span>
+          </button>
+          <button type="button" class="btn btn-ghost" onclick="clearActiveSelection()" aria-label="선택 해제" title="선택 해제 (Esc)">
+            <i data-lucide="x" style="width:15px;height:15px"></i><span class="kbd-hint">Esc</span>
+          </button>
+        `;
+        bar.classList.add("visible");
+        bar.setAttribute("aria-hidden", "false");
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+      if (state.activeTab === "home") {
+        const n = document.querySelectorAll(".cand-checkbox:checked").length;
+        if (n === 0) {
+          bar.classList.remove("visible");
+          bar.setAttribute("aria-hidden", "true");
+          return;
+        }
+        bar.innerHTML = `
+          <span class="fab-count">주제 ${n}개 선택</span>
+          <span class="fab-divider" aria-hidden="true"></span>
+          <button type="button" class="btn btn-primary" onclick="produceCheckedTopics()">
+            <i data-lucide="sparkles" style="width:14px;height:14px"></i><span>선택 제작</span>
+          </button>
+          <button type="button" class="btn btn-ghost" onclick="clearActiveSelection()" aria-label="선택 해제" title="선택 해제 (Esc)">
+            <i data-lucide="x" style="width:15px;height:15px"></i><span class="kbd-hint">Esc</span>
+          </button>
+        `;
+        bar.classList.add("visible");
+        bar.setAttribute("aria-hidden", "false");
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+      bar.classList.remove("visible");
+      bar.setAttribute("aria-hidden", "true");
+    }
+
+    function closeTopmostModal() {
+      const order = ["carouselLightboxModal", "editSchedModal", "editSkillModal", "blogModal"];
+      for (const id of order) {
+        const el = document.getElementById(id);
+        if (el && !el.classList.contains("hidden")) {
+          closeModal(id);
+          return true;
+        }
+      }
+      return false;
     }
 
     function toggleAllLibraryCheckboxes() {
@@ -4669,6 +4821,62 @@
       stage.addEventListener("touchend", () => {
         if (Math.abs(touchDeltaX) > 45) stepLightbox(touchDeltaX < 0 ? 1 : -1);
         touchDeltaX = 0;
+      });
+
+      /* Keyboard shortcuts (WAI-ARIA APG Dialog/Tabs + Quick Look pattern) */
+      document.addEventListener("keydown", (e) => {
+        const target = e.target;
+        const isTyping = target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.tagName === "SELECT" || target.isContentEditable);
+
+        if (e.key === "Escape") {
+          if (closeTopmostModal()) {
+            e.preventDefault();
+            return;
+          }
+          clearActiveSelection();
+          return;
+        }
+
+        const lb = document.getElementById("carouselLightboxModal");
+        if (lb && !lb.classList.contains("hidden")) {
+          if (e.key === "ArrowLeft") {
+            e.preventDefault();
+            stepLightbox(-1);
+            return;
+          }
+          if (e.key === "ArrowRight") {
+            e.preventDefault();
+            stepLightbox(1);
+            return;
+          }
+        }
+
+        if (!isTyping && e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          e.preventDefault();
+          if (state.activeTab !== "home") switchTab("home");
+          const inp = document.getElementById("orderInput");
+          if (inp) {
+            inp.focus();
+            inp.select();
+          }
+          return;
+        }
+
+        const tabGroup = target && target.closest ? target.closest(".desktop-nav, .segmented") : null;
+        if (tabGroup && (e.key === "ArrowLeft" || e.key === "ArrowRight" || e.key === "Home" || e.key === "End")) {
+          const items = Array.from(tabGroup.querySelectorAll("button:not([disabled])"));
+          const idx = items.indexOf(target);
+          if (idx >= 0 && items.length > 1) {
+            e.preventDefault();
+            let nextIdx = idx;
+            if (e.key === "ArrowRight") nextIdx = (idx + 1) % items.length;
+            else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + items.length) % items.length;
+            else if (e.key === "Home") nextIdx = 0;
+            else if (e.key === "End") nextIdx = items.length - 1;
+            items[nextIdx].focus();
+            items[nextIdx].click();
+          }
+        }
       });
 
       /* Pause polling when tab hidden, resume when visible */
