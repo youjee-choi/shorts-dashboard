@@ -4064,6 +4064,9 @@
         ? `'${label}' 콘텐츠를 쿨다운 무시하고 지금 즉시 발행할까요?`
         : `'${label}' 콘텐츠를 인스타그램과 스레드에 발행할까요?\n(쿨다운 중이면 자동으로 예약 대기열에 들어갑니다)`;
       if (!confirm(msg)) return;
+      const prevQueued = new Set(state.localQueuedIds);
+      const prevPublishing = new Set(state.localPublishingIds);
+      const prevCancel = new Set(state.pendingCancelIds);
       state.localQueuedIds.delete(jobId);
       state.pendingQueueAddItems = state.pendingQueueAddItems.filter(it => String(it.job_id) !== jobId);
       if (force) {
@@ -4077,12 +4080,22 @@
       }
       state.localPublishingIds.add(jobId);
       renderLibrary();
-      await sendDashboardCommand("pub_go", { job_id: jobId, force: Boolean(force), mode: force ? "now" : "auto" });
+      showToast(force ? "즉시 발행 요청됨 — 처리 상태를 확인하고 있어요." : "발행 요청됨 — 대기열/발행 상태로 반영 중이에요.");
+      const ok = await sendDashboardCommand("pub_go", { job_id: jobId, force: Boolean(force), mode: force ? "now" : "auto" });
+      if (ok === false) {
+        state.localQueuedIds = prevQueued;
+        state.localPublishingIds = prevPublishing;
+        state.pendingCancelIds = prevCancel;
+        renderLibrary();
+        showToast("요청 전송에 실패해 상태를 되돌렸습니다.");
+      }
     }
 
     async function cancelQueuedPublish(jobId) {
       const target = state.manifestItems.find(x => x.job_id === jobId);
       if (!confirm(`'${target?.title || jobId}'의 발행 예약을 취소할까요?`)) return;
+      const prevQueued = new Set(state.localQueuedIds);
+      const prevCancel = new Set(state.pendingCancelIds);
       state.localQueuedIds.delete(jobId);
       state.pendingCancelIds.add(jobId);
       state.pendingQueueAddItems = state.pendingQueueAddItems.filter(it => String(it.job_id) !== jobId);
@@ -4093,7 +4106,14 @@
         state.pipeline.publish_queue = state.pipeline.publish_queue.filter(q => String(q?.job_id || "") !== jobId);
       }
       renderLibrary();
-      await sendDashboardCommand("pub_cancel", { job_id: jobId });
+      showToast("예약 취소 요청됨 — 대기열에서 먼저 제거했어요.");
+      const ok = await sendDashboardCommand("pub_cancel", { job_id: jobId });
+      if (ok === false) {
+        state.localQueuedIds = prevQueued;
+        state.pendingCancelIds = prevCancel;
+        renderLibrary();
+        showToast("취소 요청 전송에 실패해 상태를 되돌렸습니다.");
+      }
     }
 
     async function publishSelectedPackages(mode) {
@@ -4112,6 +4132,9 @@
         ? `선택한 ${validIds.length}건을 쿨다운 무시하고 즉시 연속 발행할까요?\n(짧은 간격 대량 발행 시 도달률이 떨어질 수 있습니다)`
         : `선택한 ${validIds.length}건을 예약 발행 대기열에 추가할까요?\n(쿨다운 간격으로 1건씩 순차 발행됩니다)`;
       if (!confirm(confirmMsg)) return;
+      const prevQueued = new Set(state.localQueuedIds);
+      const prevPublishing = new Set(state.localPublishingIds);
+      const prevCancel = new Set(state.pendingCancelIds);
       if (isNow) {
         validIds.forEach(id => {
           state.localQueuedIds.delete(id);
@@ -4132,8 +4155,17 @@
           state.localQueuedIds.add(id);
         });
       }
+      document.querySelectorAll(".lib-checkbox:checked").forEach(el => { el.checked = false; });
       renderLibrary();
-      await sendDashboardCommand("pub_go", { job_ids: validIds, force: isNow, mode: isNow ? "now" : "queue" });
+      showToast(isNow ? `${validIds.length}건 즉시 발행 요청됨` : `${validIds.length}건 예약 대기열에 즉시 반영 중`);
+      const ok = await sendDashboardCommand("pub_go", { job_ids: validIds, force: isNow, mode: isNow ? "now" : "queue" });
+      if (ok === false) {
+        state.localQueuedIds = prevQueued;
+        state.localPublishingIds = prevPublishing;
+        state.pendingCancelIds = prevCancel;
+        renderLibrary();
+        showToast("일괄 발행 요청 전송에 실패해 상태를 되돌렸습니다.");
+      }
     }
 
     async function copyReelsCaption(jobId, field) {
