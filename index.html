@@ -4798,17 +4798,7 @@
         await syncCalendarToGitHub();
       });
 
-      /* Keyboard & touch swipe for lightbox */
-      document.addEventListener("keydown", (e) => {
-        const lb = document.getElementById("carouselLightboxModal");
-        if (!lb.classList.contains("hidden")) {
-          if (e.key === "ArrowLeft") stepLightbox(-1);
-          else if (e.key === "ArrowRight") stepLightbox(1);
-          else if (e.key === "Escape") closeModal("carouselLightboxModal");
-        } else if (e.key === "Escape") {
-          ["blogModal", "editSkillModal", "editSchedModal"].forEach(closeModal);
-        }
-      });
+      /* Touch swipe for lightbox (keyboard handled in unified keydown listener below) */
 
       const stage = document.getElementById("lightboxStage");
       stage.addEventListener("touchstart", (e) => {
