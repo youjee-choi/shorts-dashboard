@@ -1,11 +1,11 @@
 {
-  "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "1차 정보 밀도·동어반복 검수 중 (시도 2)...",
-  "topic": "하이닉스·엔비디아 자사주 매입의 함정, 내 주식 가치 안 오른 이유",
-  "progress_pct": 58,
-  "updated_at_kst": "2026-12-27 19:53:13"
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2026-12-27 19:54:55"
 }
