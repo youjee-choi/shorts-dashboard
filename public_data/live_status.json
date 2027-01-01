@@ -1,11 +1,11 @@
 {
-  "state": "running",
-  "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "1차 정보 밀도·동어반복 검수 중 (시도 2)...",
-  "topic": "2027년 묻어둘 ETF 3선, 로봇·보안·고배당 수익률 비교",
-  "progress_pct": 58,
-  "updated_at_kst": "2027-01-01 16:59:00"
+  "state": "idle",
+  "workflow": "check_approval",
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2027-01-01 16:59:22"
 }
