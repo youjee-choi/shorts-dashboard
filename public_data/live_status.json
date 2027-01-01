@@ -1,11 +1,11 @@
 {
   "state": "running",
-  "workflow": "check_approval",
-  "agent_id": "a2",
-  "agent_nickname": "메타동기",
-  "team": "비서실",
-  "task": "4개 주제 조립라인 병렬 가동 시작...",
-  "topic": "",
-  "progress_pct": 8,
-  "updated_at_kst": "2027-01-01 16:48:07"
+  "workflow": "produce_package",
+  "agent_id": "a3",
+  "agent_nickname": "개굴탐정",
+  "team": "리서치팀",
+  "task": "네이버·구글 다각도 원문 본문 및 신뢰 출처 수집 중...",
+  "topic": "월세 공제 늘고 원천징수 줄고, 1월 월급봉투 00만원 바뀐다",
+  "progress_pct": 15,
+  "updated_at_kst": "2027-01-01 16:48:10"
 }
