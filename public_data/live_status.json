@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a7",
-  "agent_nickname": "가디안작가",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
   "team": "기획·카피팀",
-  "task": "팩트시트 기반 애플 B 정보 카드 스토리보드 + 캡션 동시 집필 중...",
+  "task": "1차 정보 밀도·동어반복 검수 중 (시도 1)...",
   "topic": "2027년 묻어둘 ETF 3선, 로봇·보안·고배당 수익률 비교",
-  "progress_pct": 48,
-  "updated_at_kst": "2027-01-01 16:53:24"
+  "progress_pct": 58,
+  "updated_at_kst": "2027-01-01 16:56:13"
 }
