@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2027-01-01 16:52:58",
+  "updated_at_kst": "2027-01-01 16:53:43",
   "items": [
     {
       "job_id": "pkg_20270101_165010_03_0",
@@ -32,6 +32,23 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/slide_07.jpg"
       ],
       "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/contact_sheet.jpg",
+      "has_blog": false,
+      "published": false
+    },
+    {
+      "job_id": "pkg_20270101_165327_52_3",
+      "title": "미국 국채 금리 5%를 넘었어요, 예금 대신 담기 전 손실부터 보세요",
+      "created_at_kst": "2027-01-01 16:53:43",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165327_52_3/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165327_52_3/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165327_52_3/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165327_52_3/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165327_52_3/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165327_52_3/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165327_52_3/slide_07.jpg"
+      ],
+      "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165327_52_3/contact_sheet.jpg",
       "has_blog": false,
       "published": false
     }
