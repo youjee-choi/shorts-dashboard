@@ -1,11 +1,11 @@
 {
-  "state": "running",
+  "state": "idle",
   "workflow": "check_approval",
-  "agent_id": "a15",
-  "agent_nickname": "블래키그로스",
-  "team": "발행·그로스팀",
-  "task": "댓글·반응 수집 및 그로스 피드백 분석 중...",
-  "topic": "월세 공제 늘고 원천징수 줄고, 1월 월급봉투 00만원 바뀐다",
-  "progress_pct": 90,
-  "updated_at_kst": "2027-01-02 07:08:46"
+  "agent_id": "",
+  "agent_nickname": "",
+  "team": "",
+  "task": "대기 중 (작업 완료)",
+  "topic": "",
+  "progress_pct": 100,
+  "updated_at_kst": "2027-01-02 07:09:08"
 }
