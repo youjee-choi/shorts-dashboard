@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2027-01-01 16:50:34",
+  "updated_at_kst": "2027-01-01 16:52:58",
   "items": [
     {
       "job_id": "pkg_20270101_165010_03_0",
@@ -15,6 +15,23 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165010_03_0/slide_07.jpg"
       ],
       "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165010_03_0/contact_sheet.jpg",
+      "has_blog": false,
+      "published": false
+    },
+    {
+      "job_id": "pkg_20270101_165237_16_1",
+      "title": "1주택자 종부세 인상 비상, 내 집 세놓으면 대출까지 막힌다",
+      "created_at_kst": "2027-01-01 16:52:58",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/slide_07.jpg"
+      ],
+      "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165237_16_1/contact_sheet.jpg",
       "has_blog": false,
       "published": false
     }
