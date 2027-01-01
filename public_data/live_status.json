@@ -1,11 +1,11 @@
 {
-  "state": "idle",
-  "workflow": "daily_briefing",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "1차 승인 요청 발송 완료",
-  "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2027-01-01 20:45:02"
+  "state": "running",
+  "workflow": "check_approval",
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
+  "team": "발행·그로스팀",
+  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "topic": "1주택자 종부세 인상 비상, 내 집 세놓으면 대출까지 막힌다",
+  "progress_pct": 60,
+  "updated_at_kst": "2027-01-01 21:35:47"
 }
