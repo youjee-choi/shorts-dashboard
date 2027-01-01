@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2027-01-01 16:59:18",
+  "updated_at_kst": "2027-01-02 01:26:08",
   "items": [
     {
       "job_id": "pkg_20270101_165010_03_0",
@@ -68,6 +68,23 @@
       "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270101_165902_05_7/contact_sheet.jpg",
       "has_blog": false,
       "published": true
+    },
+    {
+      "job_id": "pkg_20270102_012548_53_3",
+      "title": "'나홀로 사장' 30%가 월 200만원 미만, 창업 전 반드시 볼 수익 지표",
+      "created_at_kst": "2027-01-02 01:26:08",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_012548_53_3/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_012548_53_3/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_012548_53_3/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_012548_53_3/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_012548_53_3/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_012548_53_3/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_012548_53_3/slide_07.jpg"
+      ],
+      "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_012548_53_3/contact_sheet.jpg",
+      "has_blog": false,
+      "published": false
     }
   ]
 }
