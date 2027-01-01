@@ -1,11 +1,11 @@
 {
-  "state": "idle",
+  "state": "running",
   "workflow": "check_approval",
-  "agent_id": "",
-  "agent_nickname": "",
-  "team": "",
-  "task": "대기 중 (작업 완료)",
-  "topic": "",
-  "progress_pct": 100,
-  "updated_at_kst": "2027-01-01 16:59:22"
+  "agent_id": "a14",
+  "agent_nickname": "님피아발행",
+  "team": "발행·그로스팀",
+  "task": "인스타그램 & 스레드 캐러셀 발행 중...",
+  "topic": "2027년 묻어둘 ETF 3선, 로봇·보안·고배당 수익률 비교",
+  "progress_pct": 60,
+  "updated_at_kst": "2027-01-01 17:08:40"
 }
