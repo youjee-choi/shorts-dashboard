@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "네이버·구글 다각도 원문 본문 및 신뢰 출처 수집 중...",
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "1차 정보 밀도·동어반복 검수 중 (시도 1)...",
   "topic": "'나홀로 사장' 30%가 월 200만원 미만, 창업 전 반드시 볼 수익 지표",
-  "progress_pct": 15,
-  "updated_at_kst": "2027-01-02 01:21:44"
+  "progress_pct": 58,
+  "updated_at_kst": "2027-01-02 01:24:32"
 }
