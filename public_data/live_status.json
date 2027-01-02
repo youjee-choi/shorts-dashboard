@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a3",
-  "agent_nickname": "개굴탐정",
-  "team": "리서치팀",
-  "task": "네이버·구글 다각도 원문 본문 및 신뢰 출처 수집 중...",
-  "topic": "전문가 95% 예측 실패, 2년 만에 꺾인 서울 집값 하락 신호탄일까?",
-  "progress_pct": 15,
-  "updated_at_kst": "2027-01-02 10:10:51"
+  "agent_id": "a8",
+  "agent_nickname": "팬텀검수",
+  "team": "기획·카피팀",
+  "task": "1차 정보 밀도·동어반복 검수 중 (시도 1)...",
+  "topic": "테슬라 모델3·Y 170만원 인상, 보조금 전액 사수하는 모델은?",
+  "progress_pct": 58,
+  "updated_at_kst": "2027-01-02 10:14:15"
 }
