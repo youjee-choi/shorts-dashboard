@@ -1,11 +1,11 @@
 {
   "state": "running",
   "workflow": "produce_package",
-  "agent_id": "a8",
-  "agent_nickname": "팬텀검수",
-  "team": "기획·카피팀",
-  "task": "1차 정보 밀도·동어반복 검수 중 (시도 2)...",
+  "agent_id": "a1",
+  "agent_nickname": "피카실장",
+  "team": "비서실",
+  "task": "2차 승인 애플 B 캐러셀 앨범 텔레그램 발송 중...",
   "topic": "모기지 금리 7% 돌파와 서울 집값 하락, 2027년 내 집 마련 적기일까?",
-  "progress_pct": 58,
-  "updated_at_kst": "2027-01-02 12:39:12"
+  "progress_pct": 98,
+  "updated_at_kst": "2027-01-02 12:39:58"
 }
