@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2027-01-02 10:17:33",
+  "updated_at_kst": "2027-01-02 12:39:57",
   "items": [
     {
       "job_id": "pkg_20270101_165010_03_0",
@@ -117,6 +117,23 @@
       "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101714_80_2/contact_sheet.jpg",
       "has_blog": false,
       "published": true
+    },
+    {
+      "job_id": "pkg_20270102_123913_78_0",
+      "title": "모기지 금리 7% 돌파와 서울 집값 하락, 2027년 내 집 마련 적기일까?",
+      "created_at_kst": "2027-01-02 12:39:57",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_123913_78_0/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_123913_78_0/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_123913_78_0/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_123913_78_0/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_123913_78_0/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_123913_78_0/slide_06.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_123913_78_0/slide_07.jpg"
+      ],
+      "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_123913_78_0/contact_sheet.jpg",
+      "has_blog": false,
+      "published": false
     }
   ]
 }
