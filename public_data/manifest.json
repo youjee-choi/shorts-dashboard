@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2027-01-02 10:17:24",
+  "updated_at_kst": "2027-01-02 10:17:33",
   "items": [
     {
       "job_id": "pkg_20270101_165010_03_0",
@@ -99,6 +99,22 @@
         "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101655_43_0/slide_06.jpg"
       ],
       "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101655_43_0/contact_sheet.jpg",
+      "has_blog": false,
+      "published": false
+    },
+    {
+      "job_id": "pkg_20270102_101714_80_2",
+      "title": "테슬라 2027 가격 인상 및 보조금 가이드",
+      "created_at_kst": "2027-01-02 10:17:33",
+      "slide_paths": [
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101714_80_2/slide_01.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101714_80_2/slide_02.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101714_80_2/slide_03.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101714_80_2/slide_04.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101714_80_2/slide_05.jpg",
+        "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101714_80_2/slide_06.jpg"
+      ],
+      "contact_sheet_path": "https://raw.githubusercontent.com/youjee-choi/shorts-dashboard/main/public_data/carousels/pkg_20270102_101714_80_2/contact_sheet.jpg",
       "has_blog": false,
       "published": false
     }
